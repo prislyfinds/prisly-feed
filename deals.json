@@ -4342,8 +4342,8 @@
       "size": "1",
       "source": "Kohl's",
       "stock": {
-        "checkedDate": "2026-11-20",
-        "status": "in_stock"
+        "checkedDate": "2026-11-29",
+        "status": "sold"
       },
       "title": "Nike Pacific Little Kids Lace-Up Sneakers",
       "url": "https://www.kohls.com/product/prd-7886643/nike-pacific-little-kids-lace-up-sneakers.jsp?topSkuId=59299977"
@@ -6765,7 +6765,7 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-28",
+        "checkedDate": "2026-11-29",
         "status": "in_stock"
       },
       "title": "Vibrant Life Medium Tufted Pillow Pet Bed, Black and White Checkered, 35 in x 27 in",

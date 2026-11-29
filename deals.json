@@ -5672,7 +5672,7 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-28",
+        "checkedDate": "2026-11-29",
         "status": "in_stock"
       },
       "title": "Fujifilm Instax Mini SE Instant Camera, Purple, 10pk Film",
@@ -6127,8 +6127,8 @@
       "size": "M",
       "source": "Kohl's",
       "stock": {
-        "checkedDate": "2026-11-25",
-        "status": "in_stock"
+        "checkedDate": "2026-11-29",
+        "status": "sold"
       },
       "title": "Men's Lands' End Sherpa Lined Rain Defense Flannel Shirt Jacket",
       "url": "https://www.kohls.com/product/prd-8755607/mens-lands-end-sherpa-lined-rain-defense-flannel-shirt-jacket.jsp"
@@ -6578,7 +6578,7 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-28",
+        "checkedDate": "2026-11-29",
         "status": "in_stock"
       },
       "title": "PUTARE Induction Speaker, 5-in-1 Bluetooth Speaker with Phone Stand, Black",
@@ -6602,7 +6602,7 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-28",
+        "checkedDate": "2026-11-29",
         "status": "in_stock"
       },
       "title": "COSRX PDRN Exosome Skinplaning Glaze Mask for Face, Peel-Off Mask (1.69 fl. Oz)",

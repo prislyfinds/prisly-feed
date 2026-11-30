@@ -5546,17 +5546,21 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Hot-Wheels-Monster-Trucks-Neon-Smashers-Multipack-with-4-Toy-Trucks-5-Die-Cast-Cars_049cb8d9-3931-45cf-8f3f-44e5f65650d6.a31109a3e73fc293029c7dd7688d11ec.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 29.99,
-      "price": 15.0,
+      "price": 33.95,
       "priceHistory": [
         {
           "date": "2026-11-23",
           "price": 15.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 33.95
         }
       ],
       "source": "Walmart",
       "stock": {
         "checkedDate": "2026-11-29",
-        "status": "sold"
+        "status": "in_stock"
       },
       "title": "Hot Wheels Monster Trucks Neon Smashers Multipack with 4 Toy Trucks & 5 Die-Cast Cars",
       "url": "https://www.walmart.com/ip/Hot-Wheels-Monster-Trucks-Neon-Smashers-Multipack-with-4-Toy-Trucks-5-Die-Cast-Cars/18589160164"
@@ -5696,18 +5700,22 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Wrangler-Men-s-and-Big-Men-s-Relaxed-Fit-Jeans-with-Flex_59f99613-4495-4743-a5ed-4a774b5980db.d535098134df6f05f91b7aaa209df34e.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 21.98,
-      "price": 13.0,
+      "price": 25.89,
       "priceHistory": [
         {
           "date": "2026-11-23",
           "price": 13.0
+        },
+        {
+          "date": "2026-11-29",
+          "price": 25.89
         }
       ],
       "size": "34X29",
       "source": "Walmart",
       "stock": {
         "checkedDate": "2026-11-29",
-        "status": "sold"
+        "status": "in_stock"
       },
       "title": "Wrangler Men's and Big Men's Relaxed Fit Jeans with Flex",
       "url": "https://www.walmart.com/ip/Wrangler-Men-s-and-Big-Men-s-Relaxed-Fit-Jeans-with-Flex/269223668"

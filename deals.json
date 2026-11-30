@@ -5730,18 +5730,22 @@
       "imageUrl": "https://i5.walmartimages.com/seo/MOSHU-Two-Piece-Womens-Pajama-Sets-Button-Down-Shirts-and-Drawstring-Pants-with-Pockets-Solid-Lounge-Sets-for-Women_77171737-9ff6-4c68-aed0-0315834bd1f4.b800d3b50271cab7736ff0d9b0725e6a.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 34.99,
-      "price": 18.14,
+      "price": 17.99,
       "priceHistory": [
         {
           "date": "2026-11-23",
           "price": 18.14
+        },
+        {
+          "date": "2026-11-30",
+          "price": 17.99
         }
       ],
       "size": "L",
       "source": "Walmart",
       "stock": {
         "checkedDate": "2026-11-30",
-        "status": "sold"
+        "status": "in_stock"
       },
       "title": "MOSHU Two Piece Womens Pajama Sets Button Down Shirts and Drawstring Pants with Pockets Solid Lounge Sets for Women",
       "url": "https://www.walmart.com/ip/MOSHU-Two-Piece-Womens-Pajama-Sets-Button-Down-Shirts-and-Drawstring-Pants-with-Pockets-Solid-Lounge-Sets-for-Women/7144558898"

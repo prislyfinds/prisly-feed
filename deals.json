@@ -2161,7 +2161,7 @@
       "imageUrl": "https://di2ponv0v5otw.cloudfront.net/posts/2026/05/16/6a08b940c71ba1f1db29377a/s_6a08b944006e4335b5b6a0.jpg",
       "kind": "secondhand",
       "originalPrice": null,
-      "price": 90,
+      "price": 75.0,
       "priceHistory": [
         {
           "date": "2026-11-13",
@@ -2170,6 +2170,10 @@
         {
           "date": "2026-11-18",
           "price": 90
+        },
+        {
+          "date": "2026-12-03",
+          "price": 75.0
         }
       ],
       "source": "Poshmark",

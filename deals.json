@@ -9136,7 +9136,239 @@
       },
       "title": "Shark Beauty Depuffi Warm Black FH220UKBK Cooling Heating Device Gua Sha",
       "url": "https://www.ebay.com/itm/287721800218"
+    },
+    {
+      "brand": "Nike",
+      "category": "Kids",
+      "condition": "New",
+      "dealReason": "25% off the regular Kohl's price.",
+      "foundDate": "2026-12-04",
+      "id": "kohls-boys-nike-club-fleece-joggers",
+      "imageUrl": "https://media.kohlsimg.com/is/image/kohls/6119948_Black?wid=800&hei=800&op_sharpen=1",
+      "kind": "new",
+      "originalPrice": 45.0,
+      "price": 33.75,
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 33.75
+        }
+      ],
+      "size": "MEDIUM",
+      "sizeGroup": "Kids",
+      "source": "Kohl's",
+      "stock": {
+        "checkedDate": "2026-12-04",
+        "status": "in_stock"
+      },
+      "title": "Boys 8-20 Nike Club Fleece Joggers",
+      "url": "https://www.kohls.com/product/prd-6119948/boys-8-20-nike-club-fleece-joggers.jsp?color=Black&topSkuId=29263350"
+    },
+    {
+      "brand": "Carter's",
+      "category": "Kids",
+      "condition": "New",
+      "dealReason": "50% off the original Kohl's price.",
+      "foundDate": "2026-12-04",
+      "id": "kohls-baby-boy-carters-bodysuit-pant-set-18-months",
+      "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8102683_Navy_Space?wid=800&hei=800&op_sharpen=1",
+      "kind": "new",
+      "originalPrice": 24.0,
+      "price": 12.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 12.0
+        }
+      ],
+      "size": "18 MONTHS",
+      "sizeGroup": "Baby",
+      "source": "Kohl's",
+      "stock": {
+        "checkedDate": "2026-12-04",
+        "status": "in_stock"
+      },
+      "title": "Baby Boy Carter's 2-Piece Long-Sleeve Bodysuit & Pant Set",
+      "url": "https://www.kohls.com/product/prd-8102683/baby-boy-carters-2-pc-long-sleeve-bodysuit-pant-set.jsp?color=Navy%20Space&topSkuId=53182650"
+    },
+    {
+      "brand": "Nike",
+      "category": "Men",
+      "condition": "New",
+      "dealReason": "30% off the regular Kohl's price.",
+      "foundDate": "2026-12-04",
+      "id": "kohls-mens-nike-club-pullover-fleece-hoodie",
+      "imageUrl": "https://media.kohlsimg.com/is/image/kohls/7659648_Black?wid=800&hei=800&op_sharpen=1",
+      "kind": "new",
+      "originalPrice": 70.0,
+      "price": 49.0,
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 49.0
+        }
+      ],
+      "size": "L",
+      "source": "Kohl's",
+      "stock": {
+        "checkedDate": "2026-12-04",
+        "status": "in_stock"
+      },
+      "title": "Men's Nike Club Pullover Fleece Hoodie",
+      "url": "https://www.kohls.com/product/prd-7659648/mens-nike-club-pullover-fleece-hoodie.jsp?color=Black&topSkuId=20146546"
+    },
+    {
+      "brand": "Nike",
+      "category": "Men",
+      "condition": "New",
+      "dealReason": "25% off the regular Kohl's price.",
+      "foundDate": "2026-12-04",
+      "id": "kohls-mens-nike-6-pack-everyday-cushioned-crew-socks",
+      "imageUrl": "https://media.kohlsimg.com/is/image/kohls/3570402_White?wid=800&hei=800&op_sharpen=1",
+      "kind": "new",
+      "originalPrice": 26.0,
+      "price": 19.5,
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 19.5
+        }
+      ],
+      "size": "8-12",
+      "source": "Kohl's",
+      "stock": {
+        "checkedDate": "2026-12-04",
+        "status": "in_stock"
+      },
+      "title": "Men's Nike 6-Pack Everyday Cushioned Crew Training Socks",
+      "url": "https://www.kohls.com/product/prd-3570402/mens-nike-6-pair-everyday-cushion-crew-training-socks.jsp?color=White&topSkuId=73549527"
+    },
+    {
+      "brand": "Cuddl Duds",
+      "category": "Men",
+      "condition": "New",
+      "dealReason": "50% off the original Kohl's price.",
+      "foundDate": "2026-12-04",
+      "id": "kohls-mens-cuddl-duds-fleece-pajama-pants",
+      "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8452053_Grey_Plaid?wid=800&hei=800&op_sharpen=1",
+      "kind": "new",
+      "originalPrice": 30.0,
+      "price": 14.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 14.99
+        }
+      ],
+      "size": "S",
+      "source": "Kohl's",
+      "stock": {
+        "checkedDate": "2026-12-04",
+        "status": "in_stock"
+      },
+      "title": "Men's Cuddl Duds\u00ae Fleece Pajama Pants",
+      "url": "https://www.kohls.com/product/prd-8452053/mens-cuddl-duds-fleece-pajama-pants.jsp?topSkuId=49557093"
+    },
+    {
+      "brand": "Spin Master",
+      "category": "Toys",
+      "condition": "New",
+      "dealReason": "50% off the regular Kohl's price.",
+      "foundDate": "2026-12-04",
+      "id": "kohls-spin-master-hatchin-yoshi-egg",
+      "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8262395?wid=800&hei=800&op_sharpen=1",
+      "kind": "new",
+      "originalPrice": 59.99,
+      "price": 29.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 29.99
+        }
+      ],
+      "source": "Kohl's",
+      "stock": {
+        "checkedDate": "2026-12-04",
+        "status": "in_stock"
+      },
+      "title": "Spin Master Hatchin' Yoshi Interactive Egg Action Figure",
+      "url": "https://www.kohls.com/product/prd-8262395/spin-master-hatchin-yoshi-interactive-egg-action-figure.jsp?topSkuId=46747722"
+    },
+    {
+      "brand": "LEGO",
+      "category": "Toys",
+      "condition": "New",
+      "dealReason": "30% off the regular Kohl's price.",
+      "foundDate": "2026-12-04",
+      "id": "kohls-lego-kpop-demon-hunters-derpy-tiger-sussie-bird-72537",
+      "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8386166?wid=800&hei=800&op_sharpen=1",
+      "kind": "new",
+      "originalPrice": 69.99,
+      "price": 48.99,
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 48.99
+        }
+      ],
+      "source": "Kohl's",
+      "stock": {
+        "checkedDate": "2026-12-04",
+        "status": "in_stock"
+      },
+      "title": "LEGO KPop Demon Hunters Derpy Tiger & Sussie Bird 72537 Building Kit (825 Pieces)",
+      "url": "https://www.kohls.com/product/prd-8386166/lego-kpop-demon-hunters-derpy-tiger-sussie-bird-72537-building-kit-825-pieces.jsp?topSkuId=79079513"
+    },
+    {
+      "brand": "Mattel",
+      "category": "Toys",
+      "condition": "New",
+      "dealReason": "25% off the regular Kohl's price.",
+      "foundDate": "2026-12-04",
+      "id": "kohls-mattel-kpop-demon-hunters-saja-jinu-doll",
+      "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8301093?wid=800&hei=800&op_sharpen=1",
+      "kind": "new",
+      "originalPrice": 26.99,
+      "price": 20.24,
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 20.24
+        }
+      ],
+      "source": "Kohl's",
+      "stock": {
+        "checkedDate": "2026-12-04",
+        "status": "in_stock"
+      },
+      "title": "Mattel K-Pop Demon Hunters Saja Jinu Fashion Doll with Themed Movie Accessories",
+      "url": "https://www.kohls.com/product/prd-8301093/mattel-k-pop-demon-hunters-saja-jinu-fashion-doll-with-themed-movie-accessories.jsp?topSkuId=64615594"
+    },
+    {
+      "brand": "Little Tikes",
+      "category": "Toys",
+      "condition": "New",
+      "dealReason": "20% off the regular Kohl's price.",
+      "foundDate": "2026-12-04",
+      "id": "kohls-little-tikes-easy-score-basketball-set",
+      "imageUrl": "https://media.kohlsimg.com/is/image/kohls/1146846?wid=800&hei=800&op_sharpen=1",
+      "kind": "new",
+      "originalPrice": 32.99,
+      "price": 26.39,
+      "priceHistory": [
+        {
+          "date": "2026-12-04",
+          "price": 26.39
+        }
+      ],
+      "source": "Kohl's",
+      "stock": {
+        "checkedDate": "2026-12-04",
+        "status": "in_stock"
+      },
+      "title": "Little Tikes Easy Score Basketball Set",
+      "url": "https://www.kohls.com/product/prd-1146846/little-tikes-easy-score-basketball-hoop-set.jsp?topSkuId=93120506"
     }
   ],
-  "gatheredOn": "2026-12-03"
+  "gatheredOn": "2026-12-04"
 }

@@ -197,11 +197,15 @@
    "imageUrl": "https://images.urbndata.com/is/image/FreePeople/48057301_004_a/?$a15-pdp-detail-shot$&fit=constrain&fmt=webp&qlt=80&wid=720",
    "kind": "secondhand",
    "originalPrice": 148.0,
-   "price": 78.0,
+   "price": 62.0,
    "priceHistory": [
     {
      "date": "2026-11-06",
      "price": 78.0
+    },
+    {
+     "date": "2026-12-06",
+     "price": 62.0
     }
    ],
    "size": "XL",

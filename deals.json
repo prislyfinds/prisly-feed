@@ -891,35 +891,6 @@
    "brand": "LEGO",
    "category": "Toys",
    "condition": "New",
-   "dealReason": "30% off the regular Target price.",
-   "foundDate": "2026-11-11",
-   "id": "target-lego-city-advent-60510",
-   "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_88b203c8-2a82-49f2-9b28-3ac25a6e4ef9?wid=800&hei=800&qlt=80&fmt=pjpeg",
-   "kind": "new",
-   "originalPrice": 34.99,
-   "price": 34.99,
-   "priceHistory": [
-    {
-     "date": "2026-11-11",
-     "price": 24.49
-    },
-    {
-     "date": "2026-11-15",
-     "price": 34.99
-    }
-   ],
-   "source": "Target",
-   "stock": {
-    "checkedDate": "2026-11-11",
-    "status": "in_stock"
-   },
-   "title": "LEGO City Advent Calendar 2026 60510",
-   "url": "https://www.target.com/p/lego-city-advent-calendar-2026-60510/-/A-95046332"
-  },
-  {
-   "brand": "LEGO",
-   "category": "Toys",
-   "condition": "New",
    "dealReason": "44% off the regular Walmart price.",
    "foundDate": "2026-11-11",
    "id": "walmart-lego-classic-brick-box-10698",
@@ -1057,7 +1028,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_45932937-4281-4dc5-bfc5-0d2d732e9cd3?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 40.0,
-   "price": 16.0,
+   "price": 23.99,
    "priceHistory": [
     {
      "date": "2026-11-12",
@@ -1066,11 +1037,15 @@
     {
      "date": "2026-11-26",
      "price": 16.0
+    },
+    {
+     "date": "2026-12-07",
+     "price": 23.99
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-11-26",
+    "checkedDate": "2026-12-07",
     "status": "in_stock"
    },
    "title": "Wrangler Men's Genuine Leather Bifold Wallet, Brown",
@@ -2596,16 +2571,20 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_f975c65b-e40d-4593-9faa-df24ce5c6790?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 21.65,
-   "price": 12.99,
+   "price": 14.99,
    "priceHistory": [
     {
      "date": "2026-11-15",
      "price": 12.99
+    },
+    {
+     "date": "2026-12-07",
+     "price": 14.99
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-11-15",
+    "checkedDate": "2026-12-07",
     "status": "in_stock"
    },
    "title": "Joyfy 6 Pack Butter Slime Non-Sticky Mess-Free Stress Relief Slime Toys Party Favors For Kids Classroom Boys and Girls Birthday Gift Education Putty",
@@ -3002,31 +2981,6 @@
    },
    "title": "Motion Sand Dino Discovery Dinosaur Kinetic Sand Box",
    "url": "https://www.mercari.com/us/item/m17177465232/"
-  },
-  {
-   "brand": "Fuggler",
-   "category": "Toys",
-   "condition": "New",
-   "dealReason": "Viral blind box collectible, the creepy-cute hit of the 2026 holiday toy guides. Target exclusive, 38 characters to collect.",
-   "foundDate": "2026-11-16",
-   "id": "target-fuggler-special-edition-blind-box",
-   "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_b71c20ba-12f0-4441-8141-ca38f27b5b8a?wid=800&hei=800&qlt=80&fmt=pjpeg",
-   "kind": "new",
-   "price": 3.99,
-   "priceHistory": [
-    {
-     "date": "2026-11-16",
-     "price": 3.99
-    }
-   ],
-   "source": "Target",
-   "stock": {
-    "checkedDate": "2026-11-26",
-    "count": 1,
-    "status": "low_stock"
-   },
-   "title": "Fuggler Special Edition Figures Blind Box",
-   "url": "https://www.target.com/p/fuggler-special-edition-figures-in-a-blind-box/-/A-1011390435"
   },
   {
    "brand": "Gui Gui",
@@ -4355,7 +4309,7 @@
    "source": "Kohl's",
    "stock": {
     "checkedDate": "2026-12-07",
-    "status": "sold"
+    "status": "in_stock"
    },
    "title": "Nike Pacific Little Kids Lace-Up Sneakers",
    "url": "https://www.kohls.com/product/prd-7886643/nike-pacific-little-kids-lace-up-sneakers.jsp?topSkuId=59299977"
@@ -5958,16 +5912,20 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_5a0e2d66-dbb9-4e1a-a708-7fb8eab2e1b0?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 90.0,
-   "price": 63.0,
+   "price": 90.0,
    "priceHistory": [
     {
      "date": "2026-11-24",
      "price": 63.0
+    },
+    {
+     "date": "2026-12-07",
+     "price": 90.0
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-11-25",
+    "checkedDate": "2026-12-07",
     "count": 3,
     "status": "low_stock"
    },
@@ -6062,18 +6020,22 @@
    "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8755607?wid=800&hei=800&op_sharpen=1",
    "kind": "new",
    "originalPrice": 129.95,
-   "price": 64.97,
+   "price": 77.97,
    "priceHistory": [
     {
      "date": "2026-11-25",
      "price": 64.97
+    },
+    {
+     "date": "2026-12-07",
+     "price": 77.97
     }
    ],
    "size": "M",
    "source": "Kohl's",
    "stock": {
     "checkedDate": "2026-12-07",
-    "status": "sold"
+    "status": "in_stock"
    },
    "title": "Men's Lands' End Sherpa Lined Rain Defense Flannel Shirt Jacket",
    "url": "https://www.kohls.com/product/prd-8755607/mens-lands-end-sherpa-lined-rain-defense-flannel-shirt-jacket.jsp"

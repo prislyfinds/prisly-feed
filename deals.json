@@ -2277,7 +2277,11 @@
    ],
    "source": "Target",
    "title": "Zeus & Ruta XL Elevated Dog Bed with Washable Pillow, Steel Frame Raised Pet Cot, Breathable Mesh for Indoor Outdoor, Gray",
-   "url": "https://www.target.com/p/zeus-ruta-xl-elevated-dog-bed-with-washable-pillow-steel-frame-raised-pet-cot-breathable-mesh-for-indoor-outdoor-gray/-/A-1011006611"
+   "url": "https://www.target.com/p/zeus-ruta-xl-elevated-dog-bed-with-washable-pillow-steel-frame-raised-pet-cot-breathable-mesh-for-indoor-outdoor-gray/-/A-1011006611",
+   "stock": {
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
+   }
   },
   {
    "brand": "Soundcore",
@@ -2289,7 +2293,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_4ac96aec-29f4-4d15-9513-f633b4e33fa5?wid=300&hei=300&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 49.99,
-   "price": 26.19,
+   "price": 24.99,
    "priceHistory": [
     {
      "date": "2026-11-13",
@@ -2302,11 +2306,19 @@
     {
      "date": "2026-11-19",
      "price": 26.19
+    },
+    {
+     "date": "2026-12-07",
+     "price": 24.99
     }
    ],
    "source": "Target",
    "title": "Soundcore - by Anker P30i True Wireless Noise Cancelling Earbuds",
-   "url": "https://www.target.com/p/soundcore-by-anker-p30i-true-wireless-noise-cancelling-earbuds/-/A-1010152311"
+   "url": "https://www.target.com/p/soundcore-by-anker-p30i-true-wireless-noise-cancelling-earbuds/-/A-1010152311",
+   "stock": {
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
+   }
   },
   {
    "brand": "All for Paws",
@@ -2318,7 +2330,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_b7cf1f50-dde6-444c-a154-8d6b14ceeac9?wid=300&hei=300&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 26.99,
-   "price": 23.99,
+   "price": 25.99,
    "priceHistory": [
     {
      "date": "2026-11-13",
@@ -2331,11 +2343,19 @@
     {
      "date": "2026-11-18",
      "price": 23.99
+    },
+    {
+     "date": "2026-12-07",
+     "price": 25.99
     }
    ],
    "source": "Target",
    "title": "Allforpaws Interactive Dog Toy, Motion Activated Action Ball",
-   "url": "https://www.target.com/p/allforpaws-interactive-dog-toy-motion-activated-action-ball/-/A-1006987195"
+   "url": "https://www.target.com/p/allforpaws-interactive-dog-toy-motion-activated-action-ball/-/A-1006987195",
+   "stock": {
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
+   }
   },
   {
    "brand": "Picasso Tiles",
@@ -2356,7 +2376,11 @@
    ],
    "source": "Target",
    "title": "PICASSO-TILES 82PCS Magnetic Tiles for Kids \u2013 STEM Construction Building Blocks Set, Educational Creative Learning Toy for Boys & Girls",
-   "url": "https://www.target.com/p/picasso-tiles-82pcs-magnetic-tiles-for-kids-stem-construction-building-blocks-set-educational-creative-learning-toy-for-boys-girls/-/A-1010857125"
+   "url": "https://www.target.com/p/picasso-tiles-82pcs-magnetic-tiles-for-kids-stem-construction-building-blocks-set-educational-creative-learning-toy-for-boys-girls/-/A-1010857125",
+   "stock": {
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
+   }
   },
   {
    "brand": "Costway",
@@ -2377,7 +2401,11 @@
    ],
    "source": "Target",
    "title": "Costway Gaming Chair Massage Reclining Racing Office Computer Chair with Footrest Pink",
-   "url": "https://www.target.com/p/costway-gaming-chair-massage-reclining-racing-office-computer-chair-with-footrest-pink/-/A-86845065"
+   "url": "https://www.target.com/p/costway-gaming-chair-massage-reclining-racing-office-computer-chair-with-footrest-pink/-/A-86845065",
+   "stock": {
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
+   }
   },
   {
    "brand": "CUSHIONAIRE",
@@ -2402,7 +2430,11 @@
    ],
    "source": "Target",
    "title": "CUSHIONAIRE Heddy Kids' Genuine Suede Clogs - Boys' and Girls' Slip On Round Toe Potato Shoes with Adjustable Buckle Strap and Cushioned Footbed",
-   "url": "https://www.target.com/p/cushionaire-heddy-kids-genuine-suede-clogs-boys-and-girls-slip-on-round-toe-potato-shoes-with-adjustable-buckle-strap-and-cushioned-footbed/-/A-1013708410"
+   "url": "https://www.target.com/p/cushionaire-heddy-kids-genuine-suede-clogs-boys-and-girls-slip-on-round-toe-potato-shoes-with-adjustable-buckle-strap-and-cushioned-footbed/-/A-1013708410",
+   "stock": {
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
+   }
   },
   {
    "brand": "Slime Life",
@@ -2625,17 +2657,21 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_b12cfea1-b9f4-4d78-a6ae-e52d9177c15f?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 34.99,
-   "price": 24.99,
+   "price": 34.99,
    "priceHistory": [
     {
      "date": "2026-11-15",
      "price": 24.99
+    },
+    {
+     "date": "2026-12-07",
+     "price": 34.99
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-11-15",
-    "status": "in_stock"
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
    },
    "title": "WWE 2K26 - PlayStation 5",
    "url": "https://www.target.com/p/wwe-2k26-playstation-5/-/A-95228713"
@@ -2650,17 +2686,21 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_c89f307b-0dcf-44b7-b426-7c841d989f2f?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 67.99,
-   "price": 29.99,
+   "price": 53.99,
    "priceHistory": [
     {
      "date": "2026-11-15",
      "price": 29.99
+    },
+    {
+     "date": "2026-12-07",
+     "price": 53.99
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-11-15",
-    "status": "in_stock"
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
    },
    "title": "NBA 2K27 - PlayStation 5",
    "url": "https://www.target.com/p/mcb-27-playstation-5/-/A-1012695231"
@@ -2725,17 +2765,21 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_e7e4bac1-6815-46a9-a9f2-0c07946fec2d?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 50.0,
-   "price": 25.5,
+   "price": 25.0,
    "priceHistory": [
     {
      "date": "2026-11-15",
      "price": 25.5
+    },
+    {
+     "date": "2026-12-07",
+     "price": 25.0
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-11-15",
-    "status": "in_stock"
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
    },
    "title": "Crayo Festival Unisex Watch w/ Date Teal",
    "url": "https://www.target.com/p/crayo-festival-unisex-watch-w-date/-/A-1004779393?preselect=1004779395"
@@ -2983,34 +3027,6 @@
    "url": "https://www.mercari.com/us/item/m17177465232/"
   },
   {
-   "brand": "Gui Gui",
-   "category": "ASMR",
-   "condition": "New",
-   "dealReason": "Viral slime kit named on 2026 holiday sellout watch lists. 50-piece set with 5 slimes.",
-   "foundDate": "2026-11-16",
-   "id": "target-gui-gui-mega-slime-haul",
-   "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_1d5e5a64-a392-4b7e-8e64-36c70f6ea462?wid=800&hei=800&qlt=80&fmt=pjpeg",
-   "kind": "new",
-   "price": 20.99,
-   "priceHistory": [
-    {
-     "date": "2026-11-16",
-     "price": 29.99
-    },
-    {
-     "date": "2026-11-21",
-     "price": 20.99
-    }
-   ],
-   "source": "Target",
-   "stock": {
-    "checkedDate": "2026-11-21",
-    "status": "in_stock"
-   },
-   "title": "Gui Gui Mega Slime Haul",
-   "url": "https://www.target.com/p/gui-gui-mega-slime-haul/-/A-94991898"
-  },
-  {
    "brand": "Sesame Street",
    "category": "Toys",
    "condition": "New",
@@ -3044,7 +3060,7 @@
    "id": "target-pokemon-pikachu-puppetronic",
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_68102b6c-c559-472e-bf0c-dde320c24147?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
-   "price": 47.99,
+   "price": 79.99,
    "priceHistory": [
     {
      "date": "2026-11-16",
@@ -3053,12 +3069,16 @@
     {
      "date": "2026-11-22",
      "price": 47.99
+    },
+    {
+     "date": "2026-12-07",
+     "price": 79.99
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-11-28",
-    "status": "in_stock"
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
    },
    "title": "Pok\u00e9mon Pikachu Puppetronic by RealFX - 16\" Interactive Plush with 120+ Animations of Movement, Lights, and Sounds",
    "url": "https://www.target.com/p/pok-233-mon-20-34-puppetronic-plush-toy/-/A-94972309"
@@ -3086,30 +3106,6 @@
    },
    "title": "medicube PDRN Pink Peptide Serum",
    "url": "https://www.target.com/p/medicube-pdrn-pink-peptide-serum-korean-skincare-dark-spot-reduction-contains-peptides-contains-niacinamide-face-serum/-/A-95087440"
-  },
-  {
-   "brand": "Polly Pocket",
-   "category": "Toys",
-   "condition": "New",
-   "dealReason": "Viral Grinch compact: preorders sold out fast at multiple retailers, and reviewers are already calling it a collectible. Shipping is sold out at Target right now; pickup is the way to get one.",
-   "foundDate": "2026-11-16",
-   "id": "target-polly-pocket-grinch-compact",
-   "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_5faa2891-b64a-4716-944f-ebba0b1ae69f?wid=800&hei=800&qlt=80&fmt=pjpeg",
-   "kind": "new",
-   "price": 9.99,
-   "priceHistory": [
-    {
-     "date": "2026-11-16",
-     "price": 9.99
-    }
-   ],
-   "source": "Target",
-   "stock": {
-    "checkedDate": "2026-11-28",
-    "status": "in_stock"
-   },
-   "title": "Polly Pocket Micro Dolls and Playset The Grinch Compact with 6 Accessories Winter Holiday Themed",
-   "url": "https://www.target.com/p/polly-pocket-micro-dolls-and-playset-the-grinch-compact-with-6-accessories-winter-holiday-themed/-/A-94992283"
   },
   {
    "brand": "medicube",
@@ -4389,8 +4385,8 @@
    "sizeGroup": "Kids",
    "source": "Kohl's",
    "stock": {
-    "checkedDate": "2026-12-07",
-    "status": "sold"
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
    },
    "title": "Boys 8-20 Levi's\u00ae Patch Pocket Short Sleeve T-shirt",
    "url": "https://www.kohls.com/product/prd-8472223/boys-8-20-levis-patch-pocket-short-sleeve-t-shirt.jsp?topSkuId=55371045"
@@ -5686,17 +5682,21 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_8acf5b99-c636-4cf1-b5db-c80b2d2d0e5f?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 47.99,
-   "price": 35.99,
+   "price": 47.99,
    "priceHistory": [
     {
      "date": "2026-11-23",
      "price": 35.99
+    },
+    {
+     "date": "2026-12-07",
+     "price": 47.99
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-11-23",
-    "status": "in_stock"
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
    },
    "title": "BruMate 40 fl oz Stainless Steel Era Flip Straw Tumbler - Java",
    "url": "https://www.target.com/p/brumate-era-flip-40fl-oz-100-leak-proof-straw-tumbler/-/A-1011054780"
@@ -7089,17 +7089,21 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_92039627-2bef-4958-a556-95ce76883969?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 39.99,
-   "price": 31.99,
+   "price": 36.56,
    "priceHistory": [
     {
      "date": "2026-11-27",
      "price": 31.99
+    },
+    {
+     "date": "2026-12-07",
+     "price": 36.56
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-11-27",
-    "status": "in_stock"
+    "status": "in_stock",
+    "checkedDate": "2026-12-07"
    },
    "title": "Frost Buddy To-Go Buddy | Cotton Candy - Insulated Stainless Steel Cup Holder Tumbler for Iced Coffee, Hot & Cold Drinks",
    "url": "https://www.target.com/p/frost-buddy-to-go-buddy-cotton-candy-insulated-stainless-steel-cup-holder-tumbler-for-iced-coffee-hot-cold-drinks/-/A-1015748541"
@@ -7353,30 +7357,6 @@
    },
    "title": "Bare Anatomy Rosemary & Rice Water Hair Spray 200ml (Clear) - 3 PACK",
    "url": "https://www.ebay.com/itm/407364058959"
-  },
-  {
-   "category": "Home",
-   "condition": "New",
-   "dealReason": "Viral weighted sleep mask: No. 25 on TokConnect's rising TikTok Shop US list, revenue up 168% with 5.7K sold in the 7 days to Nov 25, 2026 ($215.2K). Target shows 4.6 stars with 7 reviews; in stock for shipping arriving by Thu, Dec 3, pickup not available at the checked store.",
-   "foundDate": "2026-11-28",
-   "id": "target-nodpod-weighted-eye-mask-midnight",
-   "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_0355581e-b188-4ab3-b8c0-5a037f0a35ea?wid=800&hei=800&qlt=80&fmt=pjpeg",
-   "kind": "new",
-   "originalPrice": 38.49,
-   "price": 30.79,
-   "priceHistory": [
-    {
-     "date": "2026-11-28",
-     "price": 30.79
-    }
-   ],
-   "source": "Target",
-   "stock": {
-    "checkedDate": "2026-11-28",
-    "status": "in_stock"
-   },
-   "title": "nodpod Weighted Eye Mask - Midnight",
-   "url": "https://www.target.com/p/nodpod-weighted-eye-mask-midnight/-/A-1011979387"
   },
   {
    "brand": "Schylling",

@@ -2620,8 +2620,8 @@
    ],
    "source": "Target",
    "stock": {
-    "status": "in_stock",
-    "checkedDate": "2026-12-08"
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
    },
    "title": "Joyfy 6 Pack Butter Slime Non-Sticky Mess-Free Stress Relief Slime Toys Party Favors For Kids Classroom Boys and Girls Birthday Gift Education Putty",
    "url": "https://www.target.com/p/joyfy-6-pack-butter-slime-non-sticky-mess-free-stress-relief-slime-toys-party-favors-for-kids-classroom-boys-and-girls-birthday-gift-education-putty/-/A-1003247127"
@@ -4286,8 +4286,8 @@
    ],
    "source": "Kohl's",
    "stock": {
-    "status": "in_stock",
-    "checkedDate": "2026-12-08"
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
    },
    "title": "Nine West Luela Crossbody Bag",
    "url": "https://www.kohls.com/product/prd-7914719/nine-west-luela-crossbody-bag.jsp?color=Black&topSkuId=73466971"
@@ -10565,7 +10565,258 @@
    },
    "title": "HydroJug Ease2o Insulated Stainless Steel Water Bottle with Straw & Chug Lid, Leak-Resistant, Cup Holder Friendly - 32oz, Brown Leopard",
    "url": "https://www.walmart.com/ip/20232019019"
+  },
+  {
+   "brand": "tonies",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "40% off the regular Kohl's price.",
+   "foundDate": "2026-12-08",
+   "id": "kohls-tonies-toniebox-lite-my-story",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8435622?wid=800&hei=800&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 79.99,
+   "price": 47.99,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 47.99
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "tonies Toniebox Lite My Story Interactive Audio Player",
+   "url": "https://www.kohls.com/product/prd-8435622/tonies-toniebox-lite-my-story-interactive-audio-player.jsp?topSkuId=28842059"
+  },
+  {
+   "brand": "Fisher-Price",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "30% off the regular Kohl's price.",
+   "foundDate": "2026-12-08",
+   "id": "kohls-fisher-price-little-people-animal-farm",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8301286?wid=800&hei=800&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 75.99,
+   "price": 53.19,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 53.19
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "Fisher-Price Little People 7-Piece Caring Fun Animal Farm Playset",
+   "url": "https://www.kohls.com/product/prd-8301286/fisher-price-little-people-7-pc-caring-fun-animal-farm-playset.jsp?topSkuId=51137630"
+  },
+  {
+   "brand": "Melissa & Doug",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "30% off the regular Kohl's price.",
+   "foundDate": "2026-12-08",
+   "id": "kohls-melissa-doug-magnetic-car-loader",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/1742885?wid=800&hei=800&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 26.99,
+   "price": 18.89,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 18.89
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "Melissa & Doug Magnetic Car Loader Set",
+   "url": "https://www.kohls.com/product/prd-1742885/melissa-doug-magnetic-car-loader-set.jsp?topSkuId=95252584"
+  },
+  {
+   "brand": "Step2",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "30% off the regular Kohl's price.",
+   "foundDate": "2026-12-08",
+   "id": "kohls-step2-modern-cook-stove-set",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/6939775_Pink?wid=800&hei=800&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 99.99,
+   "price": 69.99,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 69.99
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "Step2 Modern Cook Stove Set",
+   "url": "https://www.kohls.com/product/prd-6939775/step2-modern-cook-stove-set.jsp?topSkuId=66003829"
+  },
+  {
+   "brand": "Barbie",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "40% off the regular Walmart price, with free shipping stated on the listing.",
+   "foundDate": "2026-12-08",
+   "id": "walmart-barbie-dream-camper-van-playset",
+   "imageUrl": "https://i5.walmartimages.com/seo/Barbie-Doll-DreamCamper-Van-Playset-with-Pets-Pool-Slide-Accessories-Toys-For-Ages-3-Years-Old-up_c8759c81-9fae-4c1d-80d3-6cb39a366cea.cc786ff93b5b7807904a3b21c6f38ff3.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
+   "kind": "new",
+   "originalPrice": 107.99,
+   "price": 65.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 65.0
+    }
+   ],
+   "shipping": 0,
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "Barbie Dream Camper Van Playset with Pets, Pool, Slide and Accessories",
+   "url": "https://www.walmart.com/ip/Barbie-Doll-DreamCamper-Van-Playset-with-Pets-Pool-Slide-Accessories-Toys-For-Ages-3-Years-Old-up/332647481?classType=REGULAR"
+  },
+  {
+   "brand": "LEGO",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "25% off the regular Walmart price.",
+   "foundDate": "2026-12-08",
+   "id": "walmart-lego-creator-surprising-spider-31159",
+   "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Creator-3-1-Wild-Animals-Surprising-Spider-Toy-Building-Toy-3-Build-Options-Spider-Scorpion-Snake-Animal-Figures-Kids-Boys-Girls-Ages-7-Birthday_370cc694-3e5d-4359-852d-3f84e58d32eb.4688a61f5d03b57c69493e35eb6d140b.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
+   "kind": "new",
+   "originalPrice": 12.0,
+   "price": 8.99,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 8.99
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "LEGO Creator 3 in 1 Wild Animals Surprising Spider 31159",
+   "url": "https://www.walmart.com/ip/LEGO-Creator-3-1-Wild-Animals-Surprising-Spider-Toy-Building-Toy-3-Build-Options-Spider-Scorpion-Snake-Animal-Figures-Kids-Boys-Girls-Ages-7-Birthday/6931616413?classType=VARIANT"
+  },
+  {
+   "brand": "Fisher-Price",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "40% off the regular Walmart price.",
+   "foundDate": "2026-12-08",
+   "id": "walmart-fisher-price-laugh-learn-dj-table",
+   "imageUrl": "https://i5.walmartimages.com/seo/Fisher-Price-Laugh-Learn-Mix-Learn-DJ-Table-Musical-Learning-Toy-for-Baby-Toddler_029cf206-6e87-4638-b7d8-dc4ac7291a1a.0938575b82a3ce8b8e41fd5836604e97.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
+   "kind": "new",
+   "originalPrice": 49.99,
+   "price": 29.99,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 29.99
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "Fisher-Price Laugh & Learn Mix & Learn DJ Table",
+   "url": "https://www.walmart.com/ip/Fisher-Price-Laugh-Learn-Mix-Learn-DJ-Table-Musical-Learning-Toy-for-Baby-Toddler/1047844294?classType=VARIANT"
+  },
+  {
+   "brand": "Bluey",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "33% off the regular Walmart price.",
+   "foundDate": "2026-12-08",
+   "id": "walmart-bluey-family-figure-4-pack",
+   "imageUrl": "https://i5.walmartimages.com/seo/Bluey-Family-Figure-4-Pack-with-Mum-Dad-Bingo-Bluey-Ages-3-Toddler-Toys_183dcb99-a6f1-4da0-9aed-bd0382ffc9f2.30f420f1d455018f119f8e96ccee98c7.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
+   "kind": "new",
+   "originalPrice": 15.99,
+   "price": 10.79,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 10.79
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "Bluey Family Figure 4-Pack with Mum, Dad, Bingo and Bluey",
+   "url": "https://www.walmart.com/ip/Bluey-Family-Figure-4-Pack-with-Mum-Dad-Bingo-Bluey-Ages-3-Toddler-Toys/679900953?classType=REGULAR"
+  },
+  {
+   "brand": "CAT",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "29% off the regular Walmart price, marked Rollback on the page.",
+   "foundDate": "2026-12-08",
+   "id": "walmart-cat-steel-dump-truck-16in",
+   "imageUrl": "https://i5.walmartimages.com/seo/CAT-Steel-Dump-Truck_d12a7a7a-fb6d-4414-bfe8-493a4e872bd9.066373915d24ffa3840155576783ee43.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
+   "kind": "new",
+   "originalPrice": 34.99,
+   "price": 24.97,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 24.97
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "CAT 16\" Steel Dump Truck Toy",
+   "url": "https://www.walmart.com/ip/CAT-Steel-Dump-Truck/427091502?classType=REGULAR"
+  },
+  {
+   "brand": "Melissa & Doug",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "58% off the regular Walmart price.",
+   "foundDate": "2026-12-08",
+   "id": "walmart-melissa-doug-top-bake-pizza-counter",
+   "imageUrl": "https://i5.walmartimages.com/seo/Melissa-Doug-Top-Bake-Wooden-Pizza-Counter-Play-Set-41-Pcs-FSC-Certified_ba8d0f14-eef0-4489-bc78-117bf62e1c0b.79725887e6a6b41892d83d33429a2534.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
+   "kind": "new",
+   "originalPrice": 59.99,
+   "price": 25.1,
+   "priceHistory": [
+    {
+     "date": "2026-12-08",
+     "price": 25.1
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2026-12-08",
+    "status": "in_stock"
+   },
+   "title": "Melissa & Doug Top & Bake Wooden Pizza Counter Play Set (41 Pieces)",
+   "url": "https://www.walmart.com/ip/Melissa-Doug-Top-and-Bake-Wooden-Pizza-Counter-Play-Food-Set/453094338?classType=REGULAR"
   }
  ],
- "gatheredOn": "2026-12-07"
+ "gatheredOn": "2026-12-08"
 }

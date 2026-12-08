@@ -2603,7 +2603,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_f975c65b-e40d-4593-9faa-df24ce5c6790?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 21.65,
-   "price": 14.99,
+   "price": 18.99,
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2612,12 +2612,16 @@
     {
      "date": "2026-12-07",
      "price": 14.99
+    },
+    {
+     "date": "2026-12-08",
+     "price": 18.99
     }
    ],
    "source": "Target",
    "stock": {
-    "checkedDate": "2026-12-07",
-    "status": "in_stock"
+    "status": "in_stock",
+    "checkedDate": "2026-12-08"
    },
    "title": "Joyfy 6 Pack Butter Slime Non-Sticky Mess-Free Stress Relief Slime Toys Party Favors For Kids Classroom Boys and Girls Birthday Gift Education Putty",
    "url": "https://www.target.com/p/joyfy-6-pack-butter-slime-non-sticky-mess-free-stress-relief-slime-toys-party-favors-for-kids-classroom-boys-and-girls-birthday-gift-education-putty/-/A-1003247127"
@@ -4269,17 +4273,21 @@
    "imageUrl": "https://media.kohlsimg.com/is/image/kohls/7914719_Black?wid=800&hei=800&op_sharpen=1",
    "kind": "new",
    "originalPrice": 65.0,
-   "price": 45.5,
+   "price": 39.0,
    "priceHistory": [
     {
      "date": "2026-11-20",
      "price": 45.5
+    },
+    {
+     "date": "2026-12-08",
+     "price": 39.0
     }
    ],
    "source": "Kohl's",
    "stock": {
-    "checkedDate": "2026-12-08",
-    "status": "sold"
+    "status": "in_stock",
+    "checkedDate": "2026-12-08"
    },
    "title": "Nine West Luela Crossbody Bag",
    "url": "https://www.kohls.com/product/prd-7914719/nine-west-luela-crossbody-bag.jsp?color=Black&topSkuId=73466971"
@@ -4331,7 +4339,7 @@
    "sizeGroup": "Baby",
    "source": "Kohl's",
    "stock": {
-    "checkedDate": "2026-12-07",
+    "checkedDate": "2026-12-08",
     "status": "sold"
    },
    "title": "Baby Carter's 3-Piece Axolotl Hooded Vest & Long Sleeve Top & Legging Set",

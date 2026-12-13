@@ -2137,10 +2137,10 @@
    "dealReason": "Pre-owned in good condition \u2014 seller describes it as in great condition.",
    "foundDate": "2026-11-13",
    "id": "poshmark-the-north-face-nuptse-womans-700-down-puffer",
-   "imageUrl": "https://di2ponv0v5otw.cloudfront.net/posts/2026/05/16/6a08b940c71ba1f1db29377a/s_6a08b944006e4335b5b6a0.jpg",
+   "imageUrl": "https://di2ponv0v5otw.cloudfront.net/posts/2026/05/16/6a08b940c71ba1f1db29377a/s_6a08b944006e4335b5b6b2a0.jpg",
    "kind": "secondhand",
    "originalPrice": null,
-   "price": 75.0,
+   "price": 67.0,
    "priceHistory": [
     {
      "date": "2026-11-13",
@@ -2153,6 +2153,10 @@
     {
      "date": "2026-12-03",
      "price": 75.0
+    },
+    {
+     "date": "2026-12-13",
+     "price": 67.0
     }
    ],
    "source": "Poshmark",

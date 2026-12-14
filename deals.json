@@ -12826,6 +12826,99 @@
    },
    "title": "Ray-Ban Meta (Gen 2), Wayfarer, Matte Black, Clear Lenses | Smart AI Glasses, Camera, Audio, Video",
    "url": "https://www.walmart.com/ip/19623220810"
+  },
+  {
+   "category": "Electronics",
+   "condition": "New",
+   "dealReason": "Viral wired earbuds: Justin Bieber's SKYLRK LED earbuds launched at Target Dec 6 and sold out almost immediately, and the live Target page shows 45k+ bought in the last month. Live page verified Dec 13: $24.99, Paper color low stock for pickup (only 2 left at the checked store), shipping not available, and the Frog and Lake colors out of stock, so check your store.",
+   "foundDate": "2026-12-13",
+   "id": "target-skylrk-led-in-ear-wired-headphones-paper",
+   "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_484ead13-ab4c-4107-bea1-54193ec09512?wid=800&hei=800&qlt=80&fmt=pjpeg",
+   "kind": "new",
+   "price": 24.99,
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 24.99
+    }
+   ],
+   "source": "Target",
+   "stock": {
+    "checkedDate": "2026-12-13",
+    "count": 2,
+    "status": "low_stock"
+   },
+   "title": "SKYLRK In-Ear Wired Headphones with Built-In LED Lighting with On/Off Control (USB-C) - Paper",
+   "url": "https://www.target.com/p/skylrk-led-in-ear-wired-headphones-built-in-led-lighting-with-on-off-control-usb-c/-/A-1015873619?preselect=1012061651"
+  },
+  {
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "Viral fishing game: Reel Big Catch videos have generated nearly 3 billion social views, and Target brought the updated version in for its Christmas Morning Magic promotion starting Dec 6. Live Target page verified Dec 13: $14.99, in stock for pickup and shipping arriving Dec 16, 2k+ bought in the last month.",
+   "foundDate": "2026-12-13",
+   "id": "target-educational-insights-reel-big-catch",
+   "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_c73dfd15-0fa1-4339-9fca-63be977055ee?wid=800&hei=800&qlt=80&fmt=pjpeg",
+   "kind": "new",
+   "price": 14.99,
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 14.99
+    }
+   ],
+   "source": "Target",
+   "stock": {
+    "checkedDate": "2026-12-13",
+    "status": "in_stock"
+   },
+   "title": "Educational Insights Reel Big Catch Board Game",
+   "url": "https://www.target.com/p/educational-insights-reel-big-catch-board-game/-/A-1011646714"
+  },
+  {
+   "category": "ASMR",
+   "condition": "New",
+   "dealReason": "The Dot Cake edition of the viral RMS Mystery Squishy Dumpling, with a rare sprinkle-covered Dot Cake dumpling to hunt for. Walmart had it in 10K+ carts with over 10K bought in a day this week. Live Walmart check Dec 13: $4.97, in stock for shipping, sold and shipped by Walmart.com, 4.5 stars with 2,229 ratings.",
+   "foundDate": "2026-12-13",
+   "id": "walmart-rms-dot-cake-dumpling",
+   "imageUrl": "https://i5.walmartimages.com/seo/MYSTERY-DOT-DUMPLING_10ab611e-c16a-4eb6-aaf9-1a591ae79903.fa91afbac6e82b98f3137df45dc91668.jpeg",
+   "kind": "new",
+   "price": 4.97,
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 4.97
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2026-12-13",
+    "status": "in_stock"
+   },
+   "title": "Viral Mystery Squishy Dumpling Dot Cake Edition Toy for Ages 3+, RMS",
+   "url": "https://www.walmart.com/ip/20661206199"
+  },
+  {
+   "category": "Home",
+   "condition": "New",
+   "dealReason": "The oversized 100 oz five-wick candle that went viral this fall, back in the spotlight Dec 13 as the affordable answer to the giant designer candles shoppers are hunting at T.J. Maxx. Live Walmart check Dec 13: $36.48, in stock, sold by Walmart.com, 4.6 stars with 3,027 ratings; several other scents were already out of stock, so check yours.",
+   "foundDate": "2026-12-13",
+   "id": "walmart-better-homes-gardens-100oz-candle-cashmere-marshmallow",
+   "imageUrl": "https://i5.walmartimages.com/seo/Better-Homes-Gardens-Cashmere-and-Marshmallow-Scented-Candle-100-oz-5-Wick-Cotton-Glass-Jar_9d5b428c-5d97-4630-a543-7dcd1fe08b0d.40a83e2c69d76172240bd9882778e563.jpeg",
+   "kind": "new",
+   "price": 36.48,
+   "priceHistory": [
+    {
+     "date": "2026-12-13",
+     "price": 36.48
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2026-12-13",
+    "status": "in_stock"
+   },
+   "title": "Better Homes & Gardens Cashmere and Marshmallow Scented Candle, 100 oz, 5-Wick Glass Jar",
+   "url": "https://www.walmart.com/ip/19947959873"
   }
  ],
  "gatheredOn": "2026-12-13"

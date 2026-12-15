@@ -485,7 +485,7 @@
       "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8004942?wid=390&hei=390&op_sharpen=1",
       "kind": "new",
       "originalPrice": 49.99,
-      "price": 17.99,
+      "price": 49.99,
       "priceHistory": [
         {
           "date": "2026-11-09",
@@ -498,12 +498,16 @@
         {
           "date": "2026-11-17",
           "price": 17.99
+        },
+        {
+          "date": "2026-12-15",
+          "price": 49.99
         }
       ],
       "source": "Kohl's",
       "stock": {
-        "checkedDate": "2026-12-11",
-        "status": "sold"
+        "checkedDate": "2026-12-15",
+        "status": "in_stock"
       },
       "title": "Amazon Fire TV Stick 4K Select with AI-Powered Search & Live TV",
       "url": "https://www.kohls.com/product/prd-8004942/amazon-fire-tv-stick-4k-select-with-ai-powered-search-live-tv.jsp"
@@ -13594,7 +13598,7 @@
       "source": "Walmart",
       "stock": {
         "checkedDate": "2026-12-15",
-        "status": "sold"
+        "status": "in_stock"
       },
       "title": "Toymendous Squishy Game Controller - Large Stress Relief Toy for Kids 3+",
       "url": "https://www.walmart.com/ip/10348005456"

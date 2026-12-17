@@ -227,11 +227,15 @@
    "imageUrl": "https://di2ponv0v5otw.cloudfront.net/posts/2026/09/18/6aad9c2eda3eeb9c9e23ef0f/l_6aad9c454941b50a882a4803.jpg",
    "kind": "secondhand",
    "originalPrice": null,
-   "price": 90.0,
+   "price": 55.0,
    "priceHistory": [
     {
      "date": "2026-11-06",
      "price": 90.0
+    },
+    {
+     "date": "2026-12-17",
+     "price": 55.0
     }
    ],
    "size": "XS",

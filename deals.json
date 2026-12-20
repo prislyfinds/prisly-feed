@@ -211,7 +211,7 @@
       "size": "XL",
       "source": "Poshmark",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "NWT Free People Small World Cable Knit Open Back Sweater Mini Dress, XL",
@@ -357,7 +357,7 @@
       "sizeGroup": "Baby",
       "source": "Poshmark",
       "stock": {
-        "checkedDate": "2026-12-19",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "Ralph Lauren Baby Set",
@@ -905,17 +905,21 @@
       "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Classic-Large-Creative-Brick-Box-10698-Play-Inspired-LEGO-Masters-Toy-Storage-Solution-Home-Classrooms-Interactive-Building-Toy-Kids-Boys-Girls_b62805ac-0fb8-44a4-b726-c293d8c3b533.3c8488daf5c3a4b045e2035e9d263987.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 59.99,
-      "price": 33.49,
+      "price": 39.97,
       "priceHistory": [
         {
           "date": "2026-11-11",
           "price": 33.49
+        },
+        {
+          "date": "2026-12-20",
+          "price": 39.97
         }
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-28",
-        "status": "low_stock"
+        "checkedDate": "2026-12-20",
+        "status": "in_stock"
       },
       "title": "LEGO Classic Large Creative Brick Box 10698",
       "url": "https://www.walmart.com/ip/LEGO-Classic-Large-Creative-Brick-Box/40996357"
@@ -955,7 +959,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/DEWALT-DCS356B-20V-Cordless-Electric-Multi-Tool-Oscillating-Power-Tool_ada635e3-55cd-41bf-bb7c-6b3340e7eb5a.ff414e903c045e9cd1304666bbc64e88.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 125.68,
-      "price": 96.9,
+      "price": 90.0,
       "priceHistory": [
         {
           "date": "2026-11-12",
@@ -964,13 +968,16 @@
         {
           "date": "2026-11-24",
           "price": 96.9
+        },
+        {
+          "date": "2026-12-20",
+          "price": 90.0
         }
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-28",
-        "count": 2,
-        "status": "low_stock"
+        "checkedDate": "2026-12-20",
+        "status": "in_stock"
       },
       "title": "DEWALT 20V Cordless Brushless Oscillating Multi-Tool (DCS356B)",
       "url": "https://www.walmart.com/ip/DEWALT-DCS356B-20V-Cordless-Electric-Multi-Tool-Oscillating-Power-Tool/5597801640"
@@ -1422,7 +1429,7 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-15",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "Hart 20-volt Cordless Rotary Tool With 33 Accessories (battery Not Included)",
@@ -2205,7 +2212,7 @@
       "size": "XL (14)",
       "source": "Poshmark",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "Patagonia Kids Better Sweater 1/4 Zip Fleece Pullover Gray XL 14",
@@ -2231,7 +2238,7 @@
       "size": "L",
       "source": "Poshmark",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "Ralph Lauren Sport Light Blue Zip-Up Cable Knit Sweater Cardigan L",
@@ -2309,7 +2316,7 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_b7cf1f50-dde6-444c-a154-8d6b14ceeac9?wid=300&hei=300&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 26.99,
-      "price": 25.99,
+      "price": 25.89,
       "priceHistory": [
         {
           "date": "2026-11-13",
@@ -2326,11 +2333,15 @@
         {
           "date": "2026-12-07",
           "price": 25.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 25.89
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-12-07",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "Allforpaws Interactive Dog Toy, Motion Activated Action Ball",
@@ -2346,16 +2357,20 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_0869454a-308d-4a10-9941-c9a6f4bf9b34?wid=300&hei=300&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 58.32,
-      "price": 34.99,
+      "price": 27.68,
       "priceHistory": [
         {
           "date": "2026-11-13",
           "price": 34.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 27.68
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-12-07",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "PICASSO-TILES 82PCS Magnetic Tiles for Kids – STEM Construction Building Blocks Set, Educational Creative Learning Toy for Boys & Girls",
@@ -2438,8 +2453,8 @@
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-11-14",
-        "status": "in_stock"
+        "checkedDate": "2026-12-20",
+        "status": "sold"
       },
       "title": "Slime Life Ramen DIY Slime Kit - Unboxing Ingredients to Make, Smash, and Stretch Your Food Slime",
       "url": "https://www.target.com/p/slime-life-ramen-diy-slime-kit-unboxing-ingredients-to-make-smash-and-stretch-your-food-slime/-/A-94614447"
@@ -2454,16 +2469,20 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_bac65d08-6a01-4138-ba90-c89a63e00c70?wid=800&hei=800&qlt=80&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 12.99,
-      "price": 10.99,
+      "price": 9.09,
       "priceHistory": [
         {
           "date": "2026-11-14",
           "price": 10.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 9.09
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-11-14",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "Kinetic Sand Crystal Pink Shimmer Sand 2lb",
@@ -2478,7 +2497,7 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_32e00a0c-b3cf-488b-a326-24871c6bfd64?wid=800&hei=800&qlt=80&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 42.99,
-      "price": 19.99,
+      "price": 29.99,
       "priceHistory": [
         {
           "date": "2026-11-14",
@@ -2487,11 +2506,15 @@
         {
           "date": "2026-11-16",
           "price": 19.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 29.99
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-11-14",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "MLB The Show 26 - PlayStation 5",
@@ -2640,7 +2663,7 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_b12cfea1-b9f4-4d78-a6ae-e52d9177c15f?wid=800&hei=800&qlt=80&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 34.99,
-      "price": 34.99,
+      "price": 24.99,
       "priceHistory": [
         {
           "date": "2026-11-15",
@@ -2649,11 +2672,15 @@
         {
           "date": "2026-12-07",
           "price": 34.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 24.99
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-12-07",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "WWE 2K26 - PlayStation 5",
@@ -2669,7 +2696,7 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_c89f307b-0dcf-44b7-b426-7c841d989f2f?wid=800&hei=800&qlt=80&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 67.99,
-      "price": 53.99,
+      "price": 29.99,
       "priceHistory": [
         {
           "date": "2026-11-15",
@@ -2678,11 +2705,15 @@
         {
           "date": "2026-12-07",
           "price": 53.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 29.99
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-12-07",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "NBA 2K27 - PlayStation 5",
@@ -2777,16 +2808,20 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_62d5f5a0-1f34-40b7-84c3-510638e76967?wid=800&hei=800&qlt=80&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 45.99,
-      "price": 27.99,
+      "price": 32.19,
       "priceHistory": [
         {
           "date": "2026-11-15",
           "price": 27.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 32.19
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-11-15",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "Allforpaws Heartbeat Dog Toys, Puppy Soothing Heartbeat Comfort Dog Sleep Aid Plush Toy, Dog Anti Anxiety Plush Buddy",
@@ -3019,16 +3054,20 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_bb3224cf-ec53-467f-befe-988b685ee32f?wid=800&hei=800&qlt=80&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 39.99,
-      "price": 29.99,
+      "price": 29.49,
       "priceHistory": [
         {
           "date": "2026-11-16",
           "price": 29.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 29.49
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-11-16",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "Sesame Street Tickle Me Elmo Giggle Max Interactive Plush Toy",
@@ -3439,7 +3478,7 @@
       "size": "XL",
       "source": "Kohl's",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "BARK Giant Jack Skellington Plush Pet Toy",
@@ -3578,16 +3617,20 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_5eb64900-3673-46d0-89b2-e14aa1ba3330?wid=800&hei=800&qlt=80&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 24.99,
-      "price": 17.49,
+      "price": 14.99,
       "priceHistory": [
         {
           "date": "2026-11-18",
           "price": 17.49
+        },
+        {
+          "date": "2026-12-20",
+          "price": 14.99
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-11-18",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "Ms. Rachel Speak & Sing Doll",
@@ -4138,7 +4181,7 @@
       ],
       "source": "Kohl's",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "Disney's Lilo & Stitch Kids' 30mm Flashing LCD Silicone Strap Watch - LAS4157KL",
@@ -4318,7 +4361,7 @@
       "sizeGroup": "Baby",
       "source": "Kohl's",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "Baby Carter's 3-Piece Axolotl Hooded Vest & Long Sleeve Top & Legging Set",
@@ -5661,34 +5704,6 @@
       "url": "https://www.walmart.com/ip/OEAK-Women-Jelly-Bra-Push-Up-Seamless-Wireless-T-shirt-Bra-Supportive-Full-Coverage-Size-S-to-5XL/20309671893"
     },
     {
-      "category": "Home",
-      "condition": "New",
-      "dealReason": "Viral tumbler: No. 5 on TokConnect's rising TikTok Shop US list, revenue up 524% in the 7 days to Nov 21, 2026 ($102.3K, 597 creators). On sale at Target, 4.6 stars with 415 reviews.",
-      "foundDate": "2026-11-23",
-      "id": "target-brumate-era-flip-40oz-java",
-      "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_8acf5b99-c636-4cf1-b5db-c80b2d2d0e5f?wid=800&hei=800&qlt=80&fmt=pjpeg",
-      "kind": "new",
-      "originalPrice": 47.99,
-      "price": 47.99,
-      "priceHistory": [
-        {
-          "date": "2026-11-23",
-          "price": 35.99
-        },
-        {
-          "date": "2026-12-07",
-          "price": 47.99
-        }
-      ],
-      "source": "Target",
-      "stock": {
-        "checkedDate": "2026-12-07",
-        "status": "in_stock"
-      },
-      "title": "BruMate 40 fl oz Stainless Steel Era Flip Straw Tumbler - Java",
-      "url": "https://www.target.com/p/brumate-era-flip-40fl-oz-100-leak-proof-straw-tumbler/-/A-1011054780"
-    },
-    {
       "brand": "PENN",
       "category": "Outdoor",
       "condition": "New",
@@ -6225,29 +6240,6 @@
       },
       "title": "Dr. Melaxin Calcium Multi Balm Ex Volume Glow 0.31 oz / 9 g",
       "url": "https://www.ebay.com/itm/168863165681"
-    },
-    {
-      "category": "Home",
-      "condition": "New",
-      "dealReason": "Viral tumbler: the HydroJug Traveler is No. 9 on TikTok Shop US one day Nov 25 with 3,964 sold (Deviantly Track) and 307.5K sold cumulative on TikTok Shop. New at Target, in stock for shipping, 4.1 stars with 144 reviews.",
-      "foundDate": "2026-11-25",
-      "id": "target-hydrojug-traveler-40oz-chestnut",
-      "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_264ba323-440f-43a9-9ced-15b9bca38de7?wid=800&hei=800&qlt=80&fmt=pjpeg",
-      "kind": "new",
-      "price": 39.99,
-      "priceHistory": [
-        {
-          "date": "2026-11-25",
-          "price": 39.99
-        }
-      ],
-      "source": "Target",
-      "stock": {
-        "checkedDate": "2026-11-27",
-        "status": "in_stock"
-      },
-      "title": "HydroJug 40oz Traveler Straw Tumbler Chestnut",
-      "url": "https://www.target.com/p/hydrojug-40oz-traveler-straw-tumbler/-/A-1014533840?preselect=95278560"
     },
     {
       "category": "Women",
@@ -7001,17 +6993,21 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Play-Doh-Cookie-Multicolor-Bakery-Playset-with-24-Pretend-Toy-Kitchen-Accessories-for-Kids-Ages-3_3cf8d3c1-78c2-441b-be30-9d1f94278543.7591d026ad7d867ab322cf0f0518f25d.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 29.99,
-      "price": 10.0,
+      "price": 10.84,
       "priceHistory": [
         {
           "date": "2026-11-27",
           "price": 10.0
+        },
+        {
+          "date": "2026-12-20",
+          "price": 10.84
         }
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-27",
-        "status": "low_stock"
+        "checkedDate": "2026-12-20",
+        "status": "in_stock"
       },
       "title": "Play-Doh Cookie Multicolor Bakery Playset, 24 Pretend Toy Kitchen Accessories for Kids, Creative Holiday Gift for Kids Ages 3+",
       "url": "https://www.walmart.com/ip/Play-Doh-Cookie-Multicolor-Bakery-Playset-with-24-Pretend-Toy-Kitchen-Accessories-for-Kids-Ages-3/19214466228"
@@ -7509,17 +7505,21 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Apple-iPad-11-inch-A16-Wi-Fi-128GB-Silver_706ac209-a7b5-4521-b1dd-524d9a351ef1.7063c7c69acafb1a5587a11ff59ec9e8.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 449.0,
-      "price": 379.0,
+      "price": 449.0,
       "priceHistory": [
         {
           "date": "2026-11-29",
           "price": 379.0
+        },
+        {
+          "date": "2026-12-20",
+          "price": 449.0
         }
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-29",
-        "status": "low_stock"
+        "checkedDate": "2026-12-20",
+        "status": "in_stock"
       },
       "title": "Apple iPad 11-inch, A16, Wi-Fi, 128GB, Silver",
       "url": "https://www.walmart.com/ip/Apple-iPad-11-inch-A16-Wi-Fi-128GB-Silver/15483805722"
@@ -7618,8 +7618,8 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-11-29",
-        "status": "low_stock"
+        "checkedDate": "2026-12-20",
+        "status": "sold"
       },
       "title": "Battat My First Barn Prairie Pink Foldable Farm Playset for 18 Months +",
       "url": "https://www.walmart.com/ip/Battat-My-First-Barn-Prairie-Pink-Foldable-Farm-Playset-for-18-Months/19386320258"
@@ -7948,7 +7948,7 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "NeeDoh Sensory Sampler",
@@ -7973,7 +7973,7 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "NeeDoh Stack Pack (Blue)",
@@ -8071,7 +8071,7 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "NeeDoh Stack Pack Variety",
@@ -9982,16 +9982,20 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_6e766e18-31cc-4bfd-b171-30efce5c493c?wid=800&hei=800&qlt=80&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 14.99,
-      "price": 8.99,
+      "price": 10.49,
       "priceHistory": [
         {
           "date": "2026-12-06",
           "price": 8.99
+        },
+        {
+          "date": "2026-12-20",
+          "price": 10.49
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-12-06",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "3 Row Chunky Chain Necklace - A New Day™ Gold",
@@ -10007,45 +10011,24 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_c5989038-1170-48cd-a9e6-1549cd275ee7?wid=800&hei=800&qlt=80&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 40.0,
-      "price": 24.0,
+      "price": 28.0,
       "priceHistory": [
         {
           "date": "2026-12-06",
           "price": 24.0
+        },
+        {
+          "date": "2026-12-20",
+          "price": 28.0
         }
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-12-06",
+        "checkedDate": "2026-12-20",
         "status": "in_stock"
       },
       "title": "Luv Aj The Pave Stripe & Monaco Huggie Earring Set 2pc - Gold",
       "url": "https://www.target.com/p/luv-aj-the-pave-stripe-38-monaco-huggie-earring-set-2pc-gold/-/A-1011697289"
-    },
-    {
-      "brand": "Ninja",
-      "category": "Home",
-      "condition": "New",
-      "dealReason": "Viral knife set: No. 30 on TokConnect's TikTok Shop US rising list, revenue up 362% in the 7 days to Nov 29, 2026 with about 5.5K sold at $149.99. Live Walmart page verified Dec 6: $149.00, in stock but low (only 5 left), sold and shipped by Walmart.com, Best seller.",
-      "foundDate": "2026-12-06",
-      "id": "walmart-ninja-neverdull-knife-system-11pc",
-      "imageUrl": "https://i5.walmartimages.com/seo/Ninja-NeverDull-Razor-Sharp-11-Piece-Knife-System-with-Removable-Sharpener-Laser-Cut-Blades-NK12011BL1-Cyberspace_40ba9a74-6999-499d-b960-cb4c19c13c62.219c9688c6082ac458228c5516c948f0.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
-      "kind": "new",
-      "price": 149.0,
-      "priceHistory": [
-        {
-          "date": "2026-12-06",
-          "price": 149.0
-        }
-      ],
-      "source": "Walmart",
-      "stock": {
-        "checkedDate": "2026-12-07",
-        "count": 5,
-        "status": "low_stock"
-      },
-      "title": "Ninja NeverDull 11-Piece Knife System with Removable Sharpener",
-      "url": "https://www.walmart.com/ip/Ninja-NeverDull-Razor-Sharp-11-Piece-Knife-System-with-Removable-Sharpener-Laser-Cut-Blades-NK12011BL1-Cyberspace/18150614339"
     },
     {
       "brand": "KitchenAid",
@@ -10285,7 +10268,7 @@
       ],
       "source": "Walmart",
       "stock": {
-        "checkedDate": "2026-12-11",
+        "checkedDate": "2026-12-20",
         "status": "sold"
       },
       "title": "KODAK Dock Plus 4x6 Instant Photo Printer",

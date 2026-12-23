@@ -905,7 +905,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Classic-Large-Creative-Brick-Box-10698-Play-Inspired-LEGO-Masters-Toy-Storage-Solution-Home-Classrooms-Interactive-Building-Toy-Kids-Boys-Girls_b62805ac-0fb8-44a4-b726-c293d8c3b533.3c8488daf5c3a4b045e2035e9d263987.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 59.99,
-      "price": 68.77,
+      "price": 39.97,
       "priceHistory": [
         {
           "date": "2026-11-11",
@@ -918,6 +918,10 @@
         {
           "date": "2026-12-23",
           "price": 68.77
+        },
+        {
+          "date": "2026-12-23",
+          "price": 39.97
         }
       ],
       "source": "Walmart",
@@ -938,7 +942,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/SOG-Power-Pint-Multi-Tool_2ac8200d-0f90-4782-83ac-9973a8b8efde.11fe8bb0d3e6361cffca34fcaefef700.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 59.99,
-      "price": 40.34,
+      "price": 40.29,
       "priceHistory": [
         {
           "date": "2026-11-12",
@@ -947,6 +951,10 @@
         {
           "date": "2026-12-23",
           "price": 40.34
+        },
+        {
+          "date": "2026-12-23",
+          "price": 40.29
         }
       ],
       "source": "Walmart",
@@ -967,7 +975,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/DEWALT-DCS356B-20V-Cordless-Electric-Multi-Tool-Oscillating-Power-Tool_ada635e3-55cd-41bf-bb7c-6b3340e7eb5a.ff414e903c045e9cd1304666bbc64e88.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 125.68,
-      "price": 88.19,
+      "price": 90.0,
       "priceHistory": [
         {
           "date": "2026-11-12",
@@ -984,6 +992,10 @@
         {
           "date": "2026-12-23",
           "price": 88.19
+        },
+        {
+          "date": "2026-12-23",
+          "price": 90.0
         }
       ],
       "source": "Walmart",
@@ -1368,7 +1380,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Speed-Champions-Pagani-Utopia-76915-Race-Car-Toy-Model-Building-Kit-Italian-Hypercar-Collectible-Racing-Vehicle-2023-Set_564eaffd-4349-44c5-8c82-e1a9686a107d.98eb71a1ddfcf776cf721b41dcc759b1.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 50.99,
-      "price": 35.99,
+      "price": 34.6,
       "priceHistory": [
         {
           "date": "2026-11-08",
@@ -1389,6 +1401,10 @@
         {
           "date": "2026-12-23",
           "price": 35.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 34.6
         }
       ],
       "source": "Walmart",
@@ -2281,7 +2297,7 @@
       "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_0869454a-308d-4a10-9941-c9a6f4bf9b34?wid=300&hei=300&fmt=pjpeg",
       "kind": "new",
       "originalPrice": 58.32,
-      "price": 34.99,
+      "price": 28.92,
       "priceHistory": [
         {
           "date": "2026-11-13",
@@ -2294,6 +2310,10 @@
         {
           "date": "2026-12-23",
           "price": 34.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 28.92
         }
       ],
       "source": "Target",
@@ -2385,8 +2405,8 @@
       ],
       "source": "Target",
       "stock": {
-        "checkedDate": "2026-12-21",
-        "status": "in_stock"
+        "checkedDate": "2026-12-23",
+        "status": "sold"
       },
       "title": "Slime Life Ramen DIY Slime Kit - Unboxing Ingredients to Make, Smash, and Stretch Your Food Slime",
       "url": "https://www.target.com/p/slime-life-ramen-diy-slime-kit-unboxing-ingredients-to-make-smash-and-stretch-your-food-slime/-/A-94614447"
@@ -3320,11 +3340,15 @@
       "id": "walmart-furby-furblets-derpy-tiger",
       "imageUrl": "https://i5.walmartimages.com/seo/Furby-Furblets-KPop-Demon-Hunters-Derpy-Tiger-Mini-Electronic-Plush-Toy_1e3336bb-134d-4fc7-88c9-dea08ece847b.eefcae91b52c92be4dd53d0afe314db5.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
-      "price": 14.97,
+      "price": 26.88,
       "priceHistory": [
         {
           "date": "2026-11-17",
           "price": 14.97
+        },
+        {
+          "date": "2026-12-23",
+          "price": 26.88
         }
       ],
       "source": "Walmart",
@@ -4893,7 +4917,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Dragon-Age-The-Veilguard-PlayStation-5_7cf58b4c-2773-411a-ac95-1aa7081020e9.c12424bdfd257c6eba0ab435b03a7d74.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 14.99,
-      "price": 16.95,
+      "price": 15.99,
       "priceHistory": [
         {
           "date": "2026-11-22",
@@ -4902,6 +4926,10 @@
         {
           "date": "2026-12-23",
           "price": 16.95
+        },
+        {
+          "date": "2026-12-23",
+          "price": 15.99
         }
       ],
       "source": "Walmart",
@@ -4922,7 +4950,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/PS5-LEGO-Horizon-Adventures_336586ef-d5f6-47a8-87ad-17b66cd75973.699eb845707f9e8f6a5c6eaba707e1ce.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 24.0,
-      "price": 20.01,
+      "price": 18.78,
       "priceHistory": [
         {
           "date": "2026-11-22",
@@ -4931,6 +4959,10 @@
         {
           "date": "2026-12-23",
           "price": 20.01
+        },
+        {
+          "date": "2026-12-23",
+          "price": 18.78
         }
       ],
       "source": "Walmart",
@@ -4950,11 +4982,15 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Royal-Oak-Red-Box-Tumbleweeds-All-Natural-Odorless-Fire-Starter-16-Pack_57b66708-adb9-402e-834f-1ed4d78e2427.19521174ee6813792fa25c79863cff72.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 13.1,
-      "price": 5.97,
+      "price": 14.99,
       "priceHistory": [
         {
           "date": "2026-11-22",
           "price": 5.97
+        },
+        {
+          "date": "2026-12-23",
+          "price": 14.99
         }
       ],
       "source": "Walmart",
@@ -5480,7 +5516,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Creator-3-1-Cute-Animals-Red-Panda-Building-Toy-Girls-Boys-Ages-8-3-Building-Options-Bookshelf-Bedroom-Decor-Gift-Idea-Kids-31394_d6b0d074-5d48-4c51-b34a-73db01e4ed45.960eb42b47850f30ffb93cfeab0ea694.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 29.99,
-      "price": 29.97,
+      "price": 29.99,
       "priceHistory": [
         {
           "date": "2026-11-23",
@@ -5489,6 +5525,10 @@
         {
           "date": "2026-12-23",
           "price": 29.97
+        },
+        {
+          "date": "2026-12-23",
+          "price": 29.99
         }
       ],
       "source": "Walmart",
@@ -5509,7 +5549,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Friends-Panda-Sanctuary-Animal-Care-Pretend-Play-Toy-Girls-Boys-Interactive-Storytelling-Building-Playset-Panda-Toys-Kids-Ages-7-Gift-Idea-Birth_9ae8838d-aa41-42a3-9077-4f4eb1a1a661.f2cbd99827beae85c4cbc777e1ce8249.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 29.99,
-      "price": 29.99,
+      "price": 31.05,
       "priceHistory": [
         {
           "date": "2026-11-23",
@@ -5518,6 +5558,10 @@
         {
           "date": "2026-12-23",
           "price": 29.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 31.05
         }
       ],
       "source": "Walmart",
@@ -5694,7 +5738,7 @@
       "source": "Walmart",
       "stock": {
         "checkedDate": "2026-12-23",
-        "status": "in_stock"
+        "status": "sold"
       },
       "title": "MOSHU Two Piece Womens Pajama Sets Button Down Shirts and Drawstring Pants with Pockets Solid Lounge Sets for Women",
       "url": "https://www.walmart.com/ip/MOSHU-Two-Piece-Womens-Pajama-Sets-Button-Down-Shirts-and-Drawstring-Pants-with-Pockets-Solid-Lounge-Sets-for-Women/7144558898"
@@ -5810,7 +5854,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Marvel-s-Spider-Man-2-Playstation-5_bc9d1cd3-253c-4cd2-a3a9-e90501bad288.cc69606b21cfed756b7065291eb73fff.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 69.99,
-      "price": 38.99,
+      "price": 30.94,
       "priceHistory": [
         {
           "date": "2026-11-24",
@@ -5819,6 +5863,10 @@
         {
           "date": "2026-12-23",
           "price": 38.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 30.94
         }
       ],
       "source": "Walmart",
@@ -5867,7 +5915,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Sony-PS5-DualSense-Wireless-Controller-Midnight-Black_2384fbb2-237e-4e16-89bb-f39d20777a0f.a6d2c857ba5ab080f212f44d72baf0f4.png?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 74.99,
-      "price": 74.88,
+      "price": 67.61,
       "priceHistory": [
         {
           "date": "2026-11-24",
@@ -5876,6 +5924,10 @@
         {
           "date": "2026-12-23",
           "price": 74.88
+        },
+        {
+          "date": "2026-12-23",
+          "price": 67.61
         }
       ],
       "shipping": 0,
@@ -6246,7 +6298,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Nex-Playground-Interactive-Game-System-64-GB-Multi-Color_067d67d8-9118-4c41-a0f6-947c9b42fa0a.9c5d6ad61e3c032620aa6896026742a9.png?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 299.0,
-      "price": 239.99,
+      "price": 190.99,
       "priceHistory": [
         {
           "date": "2026-11-25",
@@ -6255,6 +6307,10 @@
         {
           "date": "2026-12-23",
           "price": 239.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 190.99
         }
       ],
       "source": "Walmart",
@@ -6919,7 +6975,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/ASUS-Chromebook-CM15-Laptop-15-6-FHD-Display-MediaTek-Kompanio-540-Processor-64GB-Storage-4GB-RAM-ChromeOS-Pure-Grey-CM1505CM4A-WS44G_52d9484a-7a0f-49d0-bd44-4983157982c7.b707d30f34e086ac2bea253830fd2bed.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 249.0,
-      "price": 196.9,
+      "price": 198.0,
       "priceHistory": [
         {
           "date": "2026-11-27",
@@ -6928,6 +6984,10 @@
         {
           "date": "2026-12-23",
           "price": 196.9
+        },
+        {
+          "date": "2026-12-23",
+          "price": 198.0
         }
       ],
       "source": "Walmart",
@@ -6997,35 +7057,6 @@
       "url": "https://www.walmart.com/ip/Apple-Pencil-USB-C-Pixel-Perfect-Precision-Tilt-Sensitivity-Industry-Leading-Low-Latency-Note-Taking-Drawing-Signing-Documents-Attaches-Magnetically/5127015143"
     },
     {
-      "brand": "VIZIO",
-      "category": "Electronics",
-      "condition": "New",
-      "dealReason": "50.0% off at Walmart ($99.00, was $198.00): VIZIO 5.1 soundbar with Dolby Atmos, wireless surround speakers and a compact subwoofer. Black Friday Deal, sold and shipped by Walmart.com.",
-      "foundDate": "2026-11-27",
-      "id": "walmart-vizio-5-1-soundbar-sv510xw",
-      "imageUrl": "https://i5.walmartimages.com/seo/VIZIO-5-1-Soundbar-w-Dolby-Atmos-Wireless-Surround-Speakers-Compact-Subwoofer-QuickFit-Compatible-NEW-SV510XW-0906_8d89332e-5537-4302-a1bb-378bf37a5273.227bdefb259342f0ca7a6b3b64bb7b62.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
-      "kind": "new",
-      "originalPrice": 198.0,
-      "price": 276.99,
-      "priceHistory": [
-        {
-          "date": "2026-11-27",
-          "price": 99.0
-        },
-        {
-          "date": "2026-12-23",
-          "price": 276.99
-        }
-      ],
-      "source": "Walmart",
-      "stock": {
-        "checkedDate": "2026-12-23",
-        "status": "in_stock"
-      },
-      "title": "VIZIO 5.1 Soundbar w/ Dolby Atmos, Wireless Surround Speakers & Subwoofer, QuickFit Compatible (NEW 2026) SV510XW-09",
-      "url": "https://www.walmart.com/ip/VIZIO-5-1-Soundbar-w-Dolby-Atmos-Wireless-Surround-Speakers-Compact-Subwoofer-QuickFit-Compatible-NEW-SV510XW-0906/7763467944"
-    },
-    {
       "brand": "TCL",
       "category": "Electronics",
       "condition": "New",
@@ -7060,7 +7091,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Meta-Quest-3S-128GB-VR-Headset-Level-Double-Storage-2X-Graphical-Processing-Power-Virtual-Reality-Without-Wires-Access-40-Games-3-Month-Trial-Meta-Ho_74e3a5b8-4d80-4629-b4d8-a6753a19ac53.2eb44799f1b2e15fd5cccf296d6dae50.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 349.99,
-      "price": 443.0,
+      "price": 438.95,
       "priceHistory": [
         {
           "date": "2026-11-27",
@@ -7069,6 +7100,10 @@
         {
           "date": "2026-12-23",
           "price": 443.0
+        },
+        {
+          "date": "2026-12-23",
+          "price": 438.95
         }
       ],
       "source": "Walmart",
@@ -7089,7 +7124,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Play-Doh-Cookie-Multicolor-Bakery-Playset-with-24-Pretend-Toy-Kitchen-Accessories-for-Kids-Ages-3_3cf8d3c1-78c2-441b-be30-9d1f94278543.7591d026ad7d867ab322cf0f0518f25d.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 29.99,
-      "price": 30.0,
+      "price": 29.99,
       "priceHistory": [
         {
           "date": "2026-11-27",
@@ -7102,6 +7137,10 @@
         {
           "date": "2026-12-23",
           "price": 30.0
+        },
+        {
+          "date": "2026-12-23",
+          "price": 29.99
         }
       ],
       "source": "Walmart",
@@ -7111,35 +7150,6 @@
       },
       "title": "Play-Doh Cookie Multicolor Bakery Playset, 24 Pretend Toy Kitchen Accessories for Kids, Creative Holiday Gift for Kids Ages 3+",
       "url": "https://www.walmart.com/ip/Play-Doh-Cookie-Multicolor-Bakery-Playset-with-24-Pretend-Toy-Kitchen-Accessories-for-Kids-Ages-3/19214466228"
-    },
-    {
-      "brand": "Monster Jam",
-      "category": "Toys",
-      "condition": "New",
-      "dealReason": "39.6% off at Walmart ($15.00, was $24.82): Monster Jam 1:64 Truck Collection 4-Pack with 3 bonus Mini Jams vehicles for kids 3 and up. Black Friday Deal, sold and shipped by Walmart.com.",
-      "foundDate": "2026-11-27",
-      "id": "walmart-monster-jam-1-64-truck-collection-4pack",
-      "imageUrl": "https://i5.walmartimages.com/seo/Monster-Jam-1-64-Truck-Collection-4-Pack-with-3-Bonus-Mini-Jams-Vehicles-for-Kids-3-and-up_5e70e26e-62fc-4d27-ac48-d6c0bbeb0a2e.8f9818984e305aa62898183ec2d08edb.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
-      "kind": "new",
-      "originalPrice": 24.82,
-      "price": 27.0,
-      "priceHistory": [
-        {
-          "date": "2026-11-27",
-          "price": 15.0
-        },
-        {
-          "date": "2026-12-23",
-          "price": 27.0
-        }
-      ],
-      "source": "Walmart",
-      "stock": {
-        "checkedDate": "2026-12-23",
-        "status": "in_stock"
-      },
-      "title": "Monster Jam, 1:64 Truck Collection 4-Pack with 3 Bonus Mini Jams Vehicles, for Kids 3 and up",
-      "url": "https://www.walmart.com/ip/Monster-Jam-1-64-Truck-Collection-4-Pack-with-3-Bonus-Mini-Jams-Vehicles-for-Kids-3-and-up/19452058555"
     },
     {
       "category": "Kids",
@@ -7379,7 +7389,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Bellavita-Luxury-Honey-Oud-Unisex-Eau-De-Parfum-Long-Lasting-IFRA-Certified-Notes-of-Honey-Oud-Ambergris_55a0fd60-95aa-44bf-bec6-4464bfdb13a3.fbb433e50a6df19491d79ce96b9eed92.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 22.99,
-      "price": 20.99,
+      "price": 20.97,
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -7388,6 +7398,10 @@
         {
           "date": "2026-12-23",
           "price": 20.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 20.97
         }
       ],
       "source": "Walmart",
@@ -7646,7 +7660,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Bluey-Bluey-s-Beach-Family-Car-Trip-Toddler-Learning-Toy-Kids-4-Includes-Bluey-Bingo-Mum-Minifigures-Birthday-Gift-Boys-Girls-Ages-4-11202_37b09cb3-40b4-4f33-a80b-c9dd77e5b225.0d75e4de5375c98b7034bb28922b8eb3.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 29.99,
-      "price": 27.99,
+      "price": 27.95,
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -7655,6 +7669,10 @@
         {
           "date": "2026-12-23",
           "price": 27.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 27.95
         }
       ],
       "source": "Walmart",
@@ -8004,17 +8022,21 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Gerber-Suspension-NXT-15-in-1-Multi-Tool-EDC-Gear-and-Equipment-Silver_e1b61a33-0ed8-4636-868c-93ca609548d5.bc4acb4a49f10f9a526858e0488a398c.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 45.95,
-      "price": 31.12,
+      "price": 33.97,
       "priceHistory": [
         {
           "date": "2026-11-30",
           "price": 31.12
+        },
+        {
+          "date": "2026-12-23",
+          "price": 33.97
         }
       ],
       "source": "Walmart",
       "stock": {
         "checkedDate": "2026-12-23",
-        "status": "sold"
+        "status": "in_stock"
       },
       "title": "Gerber Suspension NXT 15-in-1 Multi-Tool, Silver",
       "url": "https://www.walmart.com/ip/Gerber-Suspension-NXT-15-in-1-Multi-Tool-EDC-Gear-and-Equipment-Silver/1088032087?classType=REGULAR&athbdg=L1103"
@@ -8592,11 +8614,15 @@
       "imageUrl": "https://i5.walmartimages.com/seo/NBA-2K25-PlayStation-5-Video-Game-Physical_8894953e-920e-45c0-934d-05c0b8037422.510afb4d1bad6b7e3a0bf946a35407e3.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 19.99,
-      "price": 9.99,
+      "price": 9.0,
       "priceHistory": [
         {
           "date": "2026-12-02",
           "price": 9.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 9.0
         }
       ],
       "source": "Walmart",
@@ -8617,7 +8643,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Marvel-s-Spider-Man-Miles-Morales-PlayStation-5_48f91ac3-daad-4843-9c84-d9dcac17e842.09def9894a9f8671a1f52f92e4b4f666.webp?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 49.0,
-      "price": 30.84,
+      "price": 29.95,
       "priceHistory": [
         {
           "date": "2026-12-02",
@@ -8626,6 +8652,10 @@
         {
           "date": "2026-12-23",
           "price": 30.84
+        },
+        {
+          "date": "2026-12-23",
+          "price": 29.95
         }
       ],
       "source": "Walmart",
@@ -8646,7 +8676,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Outward-Hound-Squeaker-Ballz-Dog-Toy-4-Pack-Multi-Medium_9a592fd9-f3cd-4064-9bca-add2b3aafd1d.b71208b8e103d0f6be44727122627bd7.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 6.35,
-      "price": 6.35,
+      "price": 6.25,
       "priceHistory": [
         {
           "date": "2026-12-02",
@@ -8655,6 +8685,10 @@
         {
           "date": "2026-12-23",
           "price": 6.35
+        },
+        {
+          "date": "2026-12-23",
+          "price": 6.25
         }
       ],
       "source": "Walmart",
@@ -8947,7 +8981,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/DEWALT-20V-MAX-5-0Ah-Lithium-Ion-Battery-Pack-2-Pack-DCB205-2-Extended-Runtime-Lightweight-Design-LED-Fuel-Gauge_7ea2ff52-0f03-4174-a2fb-6b21a2647ff5.ff5cc4e8082afdec167e59ab49be6222.png?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 119.99,
-      "price": 121.99,
+      "price": 122.14,
       "priceHistory": [
         {
           "date": "2026-12-03",
@@ -8956,6 +8990,10 @@
         {
           "date": "2026-12-23",
           "price": 121.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 122.14
         }
       ],
       "source": "Walmart",
@@ -8986,7 +9024,7 @@
       "source": "Walmart",
       "stock": {
         "checkedDate": "2026-12-23",
-        "status": "sold"
+        "status": "in_stock"
       },
       "title": "WORKPRO 125-Piece Auto Repair Tool Set,Mechanics Tool Set, General Household Home Repair Tool Kit with 3-Drawer Heavy Duty Box,Hand Tool Kit",
       "url": "https://www.walmart.com/ip/WORKPRO-125-Piece-Auto-Repair-Tool-Set-Mechanics-Tool-Set-General-Household-Home-Repair-Tool-Kit-with-3-Drawer-Heavy-Duty-Metal-Box-Hand-Tool-Kit/961710090"
@@ -9030,7 +9068,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Timex-Men-s-Easy-Reader-Bold-43mm-Watch-Silver-Tone-Case-Cream-Dial-with-Brown-Leather-Strap_e5768511-4bd9-4e97-9406-0da63c7d69d4.210e4552e36a57d844c025b343b9327c.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 40.76,
-      "price": 31.95,
+      "price": 38.99,
       "priceHistory": [
         {
           "date": "2026-12-03",
@@ -9039,6 +9077,10 @@
         {
           "date": "2026-12-23",
           "price": 31.95
+        },
+        {
+          "date": "2026-12-23",
+          "price": 38.99
         }
       ],
       "source": "Walmart",
@@ -9859,11 +9901,15 @@
       "id": "walmart-vs-pure-seduction-body-mist",
       "imageUrl": "https://i5.walmartimages.com/seo/Victoria-s-Secret-Pure-Seduction-by-Victoria-s-Secret-Fragrance-Mist-Spray-8-4-oz_05daee2b-6c94-4aa9-9eef-af0826632be3.d13e8e4570888ebb5be3a4f3add740b5.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
-      "price": 19.41,
+      "price": 21.0,
       "priceHistory": [
         {
           "date": "2026-12-05",
           "price": 19.41
+        },
+        {
+          "date": "2026-12-23",
+          "price": 21.0
         }
       ],
       "source": "Walmart",
@@ -10815,7 +10861,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Fisher-Price-Laugh-Learn-Mix-Learn-DJ-Table-Musical-Learning-Toy-for-Baby-Toddler_029cf206-6e87-4638-b7d8-dc4ac7291a1a.0938575b82a3ce8b8e41fd5836604e97.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
       "kind": "new",
       "originalPrice": 49.99,
-      "price": 50.97,
+      "price": 52.49,
       "priceHistory": [
         {
           "date": "2026-12-08",
@@ -10824,6 +10870,10 @@
         {
           "date": "2026-12-23",
           "price": 50.97
+        },
+        {
+          "date": "2026-12-23",
+          "price": 52.49
         }
       ],
       "source": "Walmart",
@@ -13344,7 +13394,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Grand-Theft-Auto-V-Rockstar-Games-Xbox-Series-X-710425598654_b9d78810-c4eb-4c2e-9d93-20b95e6436c6.a7cbb46d4c77852cf5ea0373c912431f.jpeg",
       "kind": "new",
       "originalPrice": 23.5,
-      "price": 17.0,
+      "price": 14.97,
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -13353,6 +13403,10 @@
         {
           "date": "2026-12-23",
           "price": 17.0
+        },
+        {
+          "date": "2026-12-23",
+          "price": 14.97
         }
       ],
       "source": "Walmart",
@@ -13373,11 +13427,15 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Undisputed-PlayStation-5_fcaaeeb8-0094-42cf-9e3e-c77df1d6cba4.51af4236f829cfb0212822bcaf760baf.jpeg",
       "kind": "new",
       "originalPrice": 29.99,
-      "price": 18.86,
+      "price": 36.89,
       "priceHistory": [
         {
           "date": "2026-12-15",
           "price": 18.86
+        },
+        {
+          "date": "2026-12-23",
+          "price": 36.89
         }
       ],
       "source": "Walmart",
@@ -13531,7 +13589,7 @@
       "imageUrl": "https://i5.walmartimages.com/seo/Turtle-Beach-Rematch-Wireless-Gaming-Controller-Koopa-Troop-Officially-Licensed-Nintendo-Switch-2-Nintendo-Switch-Customizable-Rechargeable-Battery_3ad3a610-5446-4aa5-abd0-69ad2be15720.d153b26206932cd69c5c2b2cc554704a.jpeg",
       "kind": "new",
       "originalPrice": 64.94,
-      "price": 49.99,
+      "price": 49.88,
       "priceHistory": [
         {
           "date": "2026-12-15",
@@ -13540,6 +13598,10 @@
         {
           "date": "2026-12-23",
           "price": 49.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 49.88
         }
       ],
       "source": "Walmart",
@@ -15492,11 +15554,15 @@
       "id": "walmart-ninja-crispi-pro-glass-air-fryer-as101dg-gray",
       "imageUrl": "https://i5.walmartimages.com/seo/Ninja-Crispi-Pro-Glass-Air-Fryer-6-Qt-2-5-Qt-6-in-1-Air-Fry-Bake-Dehydrate-Dishwasher-Safe-AS101DG-Gray_a8ddc0c5-36b2-4330-9285-776595fd518c.5b119195d178f9b84e4e6b76be4c55a9.jpeg",
       "kind": "new",
-      "price": 299.99,
+      "price": 274.99,
       "priceHistory": [
         {
           "date": "2026-12-21",
           "price": 299.99
+        },
+        {
+          "date": "2026-12-23",
+          "price": 274.99
         }
       ],
       "source": "Walmart",

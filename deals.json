@@ -17220,7 +17220,182 @@
    },
    "title": "Chemist at Play Exfoliating & Brightening Body Wash + AHA Lotion 8 fl oz x3",
    "url": "https://www.ebay.com/itm/880188847350"
+  },
+  {
+   "brand": "Nike",
+   "category": "Shoes",
+   "condition": "New",
+   "dealReason": "40% off the regular Kohl's price, verified live Dec 25: $44.97 sale vs $75.00 reg. in Light Smoke Gray Black, men's sizes 7-15 selectable (some sizes out). Free shipping with $49 purchase. Photo viewed (gray Nike runner, black swoosh).",
+   "foundDate": "2026-12-25",
+   "id": "kohls-nike-revolution-8-mens-running",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/7306399_Light_Smoke_Gray_Black?wid=390&hei=390&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 75.0,
+   "price": 44.97,
+   "priceHistory": [
+    {
+     "date": "2026-12-25",
+     "price": 44.97
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-25",
+    "status": "in_stock"
+   },
+   "title": "Nike Revolution 8 Men's Running Shoes",
+   "url": "https://www.kohls.com/product/prd-7306399/nike-revolution-8-mens-running-shoes.jsp"
+  },
+  {
+   "brand": "Nike",
+   "category": "Shoes",
+   "condition": "New",
+   "dealReason": "25% off the regular Kohl's price, verified live Dec 25: $63.75 sale vs $85.00 reg. in White, women's sizes 5-12 selectable. Free shipping with $49 purchase. Photo viewed (all-white Nike low-top).",
+   "foundDate": "2026-12-25",
+   "id": "kohls-nike-court-vision-next-nature-womens",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/5171119_White?wid=390&hei=390&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 85.0,
+   "price": 63.75,
+   "priceHistory": [
+    {
+     "date": "2026-12-25",
+     "price": 63.75
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-25",
+    "status": "in_stock"
+   },
+   "title": "Nike Court Vision Next Nature Women's Low-Top Shoes",
+   "url": "https://www.kohls.com/product/prd-5171119/nike-court-vision-next-nature-womens-low-top-shoes.jsp"
+  },
+  {
+   "brand": "Nike",
+   "category": "Shoes",
+   "condition": "New",
+   "dealReason": "25% off the regular Kohl's price, verified live Dec 25: $63.75 sale vs $85.00 reg. in Black White, men's sizes 7.5-13 selectable. Free shipping with $49 purchase. Photo viewed (black and white Nike low-top).",
+   "foundDate": "2026-12-25",
+   "id": "kohls-nike-court-vision-low-mens",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/4228910_Black_White?wid=390&hei=390&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 85.0,
+   "price": 63.75,
+   "priceHistory": [
+    {
+     "date": "2026-12-25",
+     "price": 63.75
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-25",
+    "status": "in_stock"
+   },
+   "title": "Men's Nike Court Vision Low Sneakers",
+   "url": "https://www.kohls.com/product/prd-4228910/mens-nike-court-vision-low-sneakers.jsp"
+  },
+  {
+   "brand": "Nike",
+   "category": "Shoes",
+   "condition": "New",
+   "dealReason": "30% off the regular Kohl's price, verified live Dec 25: $52.50 sale vs $75.00 reg. in Black White, women's sizes 5-12 selectable. Free shipping with $49 purchase. Photo viewed (black Nike runner, white swoosh).",
+   "foundDate": "2026-12-25",
+   "id": "kohls-nike-revolution-8-womens-running",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/7327148_Black_White?wid=390&hei=390&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 75.0,
+   "price": 52.5,
+   "priceHistory": [
+    {
+     "date": "2026-12-25",
+     "price": 52.5
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-25",
+    "status": "in_stock"
+   },
+   "title": "Nike Revolution 8 Women's Road Running Shoes",
+   "url": "https://www.kohls.com/product/prd-7327148/nike-revolution-8-womens-road-running-shoes.jsp"
+  },
+  {
+   "brand": "Nike",
+   "category": "Shoes",
+   "condition": "New",
+   "dealReason": "25% off the regular Kohl's price, verified live Dec 25: $63.75 sale vs $85.00 reg. in White, women's sizes 5-12 selectable. Free shipping with $49 purchase. Photo viewed (white Nike runner, black swoosh).",
+   "foundDate": "2026-12-25",
+   "id": "kohls-nike-run-swift-3-womens",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/5812215_White?wid=390&hei=390&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 85.0,
+   "price": 63.75,
+   "priceHistory": [
+    {
+     "date": "2026-12-25",
+     "price": 63.75
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-25",
+    "status": "in_stock"
+   },
+   "title": "Nike Run Swift 3 Women's Running Shoes",
+   "url": "https://www.kohls.com/product/prd-5812215/nike-run-swift-3-womens-running-shoes.jsp"
+  },
+  {
+   "brand": "Under Armour",
+   "category": "Shoes",
+   "condition": "New",
+   "dealReason": "25% off the original Kohl's price, verified live Dec 25: $56.25 sale vs $75.00 orig. in Black White, women's sizes 5-11 selectable. Free shipping with $49 purchase. Photo viewed (black Under Armour runners).",
+   "foundDate": "2026-12-25",
+   "id": "kohls-under-armour-charged-assert-11-womens",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/7603793_Black_White?wid=390&hei=390&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 75.0,
+   "price": 56.25,
+   "priceHistory": [
+    {
+     "date": "2026-12-25",
+     "price": 56.25
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-25",
+    "status": "in_stock"
+   },
+   "title": "Under Armour Charged+ Assert 11 Women's Running Shoes",
+   "url": "https://www.kohls.com/product/prd-7603793/under-armour-charged-assert-11-womens-running-shoes.jsp"
+  },
+  {
+   "brand": "Nike",
+   "category": "Shoes",
+   "condition": "New",
+   "dealReason": "25% off the regular Kohl's price, verified live Dec 25: $39.00 sale vs $52.00 reg. in Black Black, big kids sizes 4, 5, 6 and 7 selectable. Free shipping with $49 purchase. Photo viewed (black slip-on Nike runner).",
+   "foundDate": "2026-12-25",
+   "id": "kohls-nike-flex-runner-4-big-kids",
+   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/7480415_Black_Black?wid=390&hei=390&op_sharpen=1",
+   "kind": "new",
+   "originalPrice": 52.0,
+   "price": 39.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-25",
+     "price": 39.0
+    }
+   ],
+   "source": "Kohl's",
+   "stock": {
+    "checkedDate": "2026-12-25",
+    "status": "in_stock"
+   },
+   "title": "Nike Flex Runner 4 Big Kids Slip-On Running Shoes",
+   "url": "https://www.kohls.com/product/prd-7480415/nike-flex-runner-4-big-kids-slip-on-running-shoes.jsp"
   }
  ],
- "gatheredOn": "2026-12-24"
+ "gatheredOn": "2026-12-25"
 }

@@ -17779,7 +17779,234 @@
    },
    "title": "LADYSPOT SpinDuo PBT-08 Pink 2-in-1 Bikini & Body Trimmer",
    "url": "https://www.ebay.com/itm/407357943631"
+  },
+  {
+   "brand": "Craftsman",
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "40% off the stated was-price at Lowe's, live-verified Dec 26: $59.00 was $99.00, sale ends Jan 20, battery and charger included, free shipping as stated on the product page. Photo viewed (red CRAFTSMAN V20 drill with battery).",
+   "foundDate": "2026-12-26",
+   "id": "lowes-craftsman-v20-drill-cmcd702d1",
+   "imageUrl": "https://mobileimages.lowes.com/productimages/b1245ee8-42e3-4927-83e5-ed7f550d0c6f/81781632.jpeg?size=pdhism",
+   "kind": "new",
+   "originalPrice": 99.0,
+   "price": 59.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-26",
+     "price": 59.0
+    }
+   ],
+   "shipping": 0,
+   "source": "Lowe's",
+   "stock": {
+    "checkedDate": "2026-12-26",
+    "status": "in_stock"
+   },
+   "title": "CRAFTSMAN V20 20-Volt 1/2-in Keyless Cordless Drill Kit CMCD702D1",
+   "url": "https://www.lowes.com/pd/CRAFTSMAN-20-volt-Max-1-2-in-Keyless-Cordless-Drill-1-Batteries-Included-and-Charger-Included/5018700285"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "20% off the stated was-price at Lowe's, live-verified Dec 26: $79.00 was $99.00, sale ends Jan 20, 2.0Ah battery and charger included, free shipping as stated. Photo viewed (blue Kobalt 24V drill with battery). No brand field: Kobalt is not in the app vocabulary.",
+   "foundDate": "2026-12-26",
+   "id": "lowes-kobalt-24v-drill-kddp2224as1",
+   "imageUrl": "https://mobileimages.lowes.com/productimages/fbd7d99c-1076-4bf6-8576-d8c83c290fb1/103559622.jpeg?size=pdhism",
+   "kind": "new",
+   "originalPrice": 99.0,
+   "price": 79.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-26",
+     "price": 79.0
+    }
+   ],
+   "shipping": 0,
+   "source": "Lowe's",
+   "stock": {
+    "checkedDate": "2026-12-26",
+    "status": "in_stock"
+   },
+   "title": "Kobalt 24-Volt Max 1/2-in Brushless Cordless Drill/Driver Kit KDDP 2224AS1",
+   "url": "https://www.lowes.com/pd/Kobalt-1-2-in-Keyless-Brushless-Cordless-Drill-Charger-Included/5019790395"
+  },
+  {
+   "brand": "DEWALT",
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "45% off the stated was-price at Lowe's, live-verified Dec 26: $99.00 was $179.00, sale ends Jan 20, battery, charger and soft bag included, free shipping as stated. Photo viewed (yellow DEWALT impact driver with battery and charger).",
+   "foundDate": "2026-12-26",
+   "id": "lowes-dewalt-impact-driver-dcf840d1",
+   "imageUrl": "https://mobileimages.lowes.com/productimages/232ab693-d49f-497c-b565-f0b0a9e45e4e/74509364.tiff?size=pdhism",
+   "kind": "new",
+   "originalPrice": 179.0,
+   "price": 99.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-26",
+     "price": 99.0
+    }
+   ],
+   "shipping": 0,
+   "source": "Lowe's",
+   "stock": {
+    "checkedDate": "2026-12-26",
+    "status": "in_stock"
+   },
+   "title": "DEWALT 20-Volt Max 1/4-in Brushless Cordless Impact Driver Kit DCF840D1",
+   "url": "https://www.lowes.com/pd/DEWALT-20V-Max-20-volt-Max-Brushless-Impact-Driver-1-Battery-Included-Charger-Included-and-Soft-Bag-included/5014148439"
+  },
+  {
+   "brand": "Craftsman",
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "41% off the stated was-price at Lowe's, live-verified Dec 26: $99.00 was $169.00, sale ends Jan 20, drill and impact driver with two batteries, charger and soft case, free shipping as stated. Photo viewed (red CRAFTSMAN drill and impact driver pair).",
+   "foundDate": "2026-12-26",
+   "id": "lowes-craftsman-v20-2tool-cmck201d2",
+   "imageUrl": "https://mobileimages.lowes.com/productimages/63371437-7635-4262-bf57-e0939ccea794/100979424.jpeg?size=pdhism",
+   "kind": "new",
+   "originalPrice": 169.0,
+   "price": 99.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-26",
+     "price": 99.0
+    }
+   ],
+   "shipping": 0,
+   "source": "Lowe's",
+   "stock": {
+    "checkedDate": "2026-12-26",
+    "status": "in_stock"
+   },
+   "title": "CRAFTSMAN V20 20-Volt Max 2-Tool Power Tool Combo Kit CMCK201D2",
+   "url": "https://www.lowes.com/pd/CRAFTSMAN-V20-20-volt-max-2-Tool-Power-Tool-Combo-Kit-with-Soft-Case-2-Batteries-Included-and-Charger-Included/5016104983"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "35% off the stated was-price at Lowe's, live-verified Dec 26: $129.00 was $199.00, sale ends Dec 30, two batteries, charger and soft case included, free shipping as stated. Photo viewed (green Metabo HPT drill and impact driver with bag). No brand field: Metabo HPT is not in the app vocabulary.",
+   "foundDate": "2026-12-26",
+   "id": "lowes-metabo-hpt-2tool-kc18dexqbm",
+   "imageUrl": "https://mobileimages.lowes.com/productimages/16680a42-5db4-43f6-aa88-1550b11c2ac5/62500214.jpg?size=pdhism",
+   "kind": "new",
+   "originalPrice": 199.0,
+   "price": 129.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-26",
+     "price": 129.0
+    }
+   ],
+   "shipping": 0,
+   "source": "Lowe's",
+   "stock": {
+    "checkedDate": "2026-12-26",
+    "status": "in_stock"
+   },
+   "title": "Metabo HPT MultiVolt 18-Volt 2-Tool Brushless Combo Kit KC18DEXQBM",
+   "url": "https://www.lowes.com/pd/Metabo-HPT-MultiVolt-2-Tool-18-volt-Brushless-Power-Tool-Combo-Kit-with-Soft-Case-2-Li-ion-Batteries-Included-and-Charger-Included/5014248535"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "32% off the stated was-price at Lowe's, live-verified Dec 26: $149.00 was $219.00, sale ends Jan 27, two batteries, charger and soft case included, free shipping as stated. Photo viewed (blue Bosch drill and impact driver with bag, batteries and charger). No brand field: Bosch is not in the app vocabulary.",
+   "foundDate": "2026-12-26",
+   "id": "lowes-bosch-18v-2tool-gxl18v27b22",
+   "imageUrl": "https://mobileimages.lowes.com/productimages/8bc77d85-c71a-456f-983f-dd24730c4f63/108889746.jpeg?size=pdhism",
+   "kind": "new",
+   "originalPrice": 219.0,
+   "price": 149.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-26",
+     "price": 149.0
+    }
+   ],
+   "shipping": 0,
+   "source": "Lowe's",
+   "stock": {
+    "checkedDate": "2026-12-26",
+    "status": "in_stock"
+   },
+   "title": "Bosch 18-Volt 2-Tool Brushless Power Tool Combo Kit GXL18V-27B22",
+   "url": "https://www.lowes.com/pd/Bosch-2-Tool-18-volt-Brushless-Power-Tool-Combo-Kit-with-Soft-Case-2-Li-ion-Batteries-Included-and-Charger-Included/5013844271"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "48% off the stated was-price at Lowe's, live-verified Dec 26: $149.00 was $289.00, sale ends Jan 1, 4.0Ah battery and charger included, free shipping as stated (8 available for shipping at check). Photo viewed (blue Kobalt high-torque impact wrench with battery). No brand field: Kobalt is not in the app vocabulary.",
+   "foundDate": "2026-12-26",
+   "id": "lowes-kobalt-impact-wrench-khtiw1424at2",
+   "imageUrl": "https://mobileimages.lowes.com/productimages/21e6a2d4-8937-42d3-a942-3d48cf8717be/103559499.jpeg?size=pdhism",
+   "kind": "new",
+   "originalPrice": 289.0,
+   "price": 149.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-26",
+     "price": 149.0
+    }
+   ],
+   "shipping": 0,
+   "source": "Lowe's",
+   "stock": {
+    "checkedDate": "2026-12-26",
+    "status": "in_stock"
+   },
+   "title": "Kobalt 24-Volt Max 1/2-in Brushless High-Torque Impact Wrench Kit KHTIW 1424AT2",
+   "url": "https://www.lowes.com/pd/Kobalt-Variable-Speed-Brushless-Cordless-Impact-Wrench-Battery-Included-and-Charger-Included/5018580149"
+  },
+  {
+   "brand": "Craftsman",
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "50% off the stated was-price at Lowe's, live-verified Dec 26: $59.00 was $119.00, sale ends Jan 13, tool only with battery not included. No shipping figure stated on the product page, so shipping is left off. Photo viewed (red CRAFTSMAN cordless belt sander).",
+   "foundDate": "2026-12-26",
+   "id": "lowes-craftsman-v20-belt-sander-cmcw211b",
+   "imageUrl": "https://mobileimages.lowes.com/productimages/59dbd1a7-2dd8-4d39-a043-ca4e686ec4b7/106682380.jpeg?size=pdhism",
+   "kind": "new",
+   "originalPrice": 119.0,
+   "price": 59.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-26",
+     "price": 59.0
+    }
+   ],
+   "source": "Lowe's",
+   "stock": {
+    "checkedDate": "2026-12-26",
+    "status": "in_stock"
+   },
+   "title": "CRAFTSMAN V20 Cordless Variable Speed Belt Sander CMCW211B (Tool Only)",
+   "url": "https://www.lowes.com/pd/CRAFTSMAN-20-Volt-Cordless-Variable-Speed-Belt-Sander-with-Dust-Management/5014734107"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "20% off the stated was-price at Lowe's, live-verified Dec 26: $79.00 was $99.00, sale ends Jan 28, battery and charger included. Page showed shipping unavailable with pickup/fast delivery, so shipping is left off. Photo viewed (Dremel rotary tool with case and accessories). No brand field: Dremel is not in the app vocabulary.",
+   "foundDate": "2026-12-26",
+   "id": "lowes-dremel-8240-rotary-kit",
+   "imageUrl": "https://mobileimages.lowes.com/productimages/d869db2d-64cb-4f4e-abda-808e3b6cc506/66380208.jpeg?size=pdhism",
+   "kind": "new",
+   "originalPrice": 99.0,
+   "price": 79.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-26",
+     "price": 79.0
+    }
+   ],
+   "source": "Lowe's",
+   "stock": {
+    "checkedDate": "2026-12-26",
+    "status": "in_stock"
+   },
+   "title": "Dremel 8240 12-Volt Cordless Rotary Tool Kit 8240-5",
+   "url": "https://www.lowes.com/pd/Dremel-8240-Variable-speed-12-volt-2-Amp-Multipurpose-Cordless-Rotary-Tool-Kit-Battery-Included-and-Charger-Included/5013253853"
   }
  ],
- "gatheredOn": "2026-12-25"
+ "gatheredOn": "2026-12-26"
 }

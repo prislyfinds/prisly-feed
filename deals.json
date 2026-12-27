@@ -905,7 +905,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Classic-Large-Creative-Brick-Box-10698-Play-Inspired-LEGO-Masters-Toy-Storage-Solution-Home-Classrooms-Interactive-Building-Toy-Kids-Boys-Girls_b62805ac-0fb8-44a4-b726-c293d8c3b533.3c8488daf5c3a4b045e2035e9d263987.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 59.99,
-   "price": 74.99,
+   "price": 39.97,
    "priceHistory": [
     {
      "date": "2026-11-11",
@@ -942,6 +942,10 @@
     {
      "date": "2026-12-26",
      "price": 74.99
+    },
+    {
+     "date": "2026-12-27",
+     "price": 39.97
     }
    ],
    "source": "Walmart",
@@ -1448,7 +1452,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Speed-Champions-Pagani-Utopia-76915-Race-Car-Toy-Model-Building-Kit-Italian-Hypercar-Collectible-Racing-Vehicle-2023-Set_564eaffd-4349-44c5-8c82-e1a9686a107d.98eb71a1ddfcf776cf721b41dcc759b1.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 50.99,
-   "price": 34.79,
+   "price": 34.6,
    "priceHistory": [
     {
      "date": "2026-11-08",
@@ -1485,6 +1489,10 @@
     {
      "date": "2026-12-26",
      "price": 34.79
+    },
+    {
+     "date": "2026-12-27",
+     "price": 34.6
     }
    ],
    "source": "Walmart",
@@ -2336,7 +2344,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_b7cf1f50-dde6-444c-a154-8d6b14ceeac9?wid=300&hei=300&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 26.99,
-   "price": 25.89,
+   "price": 25.99,
    "priceHistory": [
     {
      "date": "2026-11-13",
@@ -2357,6 +2365,10 @@
     {
      "date": "2026-12-20",
      "price": 25.89
+    },
+    {
+     "date": "2026-12-27",
+     "price": 25.99
     }
    ],
    "source": "Target",
@@ -2468,7 +2480,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_0537ad1c-08d8-4d39-afb0-a1749e520058?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 27.49,
-   "price": 19.24,
+   "price": 27.49,
    "priceHistory": [
     {
      "date": "2026-11-14",
@@ -2481,6 +2493,10 @@
     {
      "date": "2026-12-21",
      "price": 19.24
+    },
+    {
+     "date": "2026-12-27",
+     "price": 27.49
     }
    ],
    "source": "Target",
@@ -2501,7 +2517,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_bac65d08-6a01-4138-ba90-c89a63e00c70?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 12.99,
-   "price": 8.99,
+   "price": 12.99,
    "priceHistory": [
     {
      "date": "2026-11-14",
@@ -2514,6 +2530,10 @@
     {
      "date": "2026-12-23",
      "price": 8.99
+    },
+    {
+     "date": "2026-12-27",
+     "price": 12.99
     }
    ],
    "source": "Target",
@@ -2844,7 +2864,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_62d5f5a0-1f34-40b7-84c3-510638e76967?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 45.99,
-   "price": 32.19,
+   "price": 27.99,
    "priceHistory": [
     {
      "date": "2026-11-15",
@@ -2853,6 +2873,10 @@
     {
      "date": "2026-12-20",
      "price": 32.19
+    },
+    {
+     "date": "2026-12-27",
+     "price": 27.99
     }
    ],
    "source": "Target",
@@ -3681,7 +3705,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_5eb64900-3673-46d0-89b2-e14aa1ba3330?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 24.99,
-   "price": 14.99,
+   "price": 24.99,
    "priceHistory": [
     {
      "date": "2026-11-18",
@@ -3690,6 +3714,10 @@
     {
      "date": "2026-12-20",
      "price": 14.99
+    },
+    {
+     "date": "2026-12-27",
+     "price": 24.99
     }
    ],
    "source": "Target",
@@ -5037,7 +5065,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Dragon-Age-The-Veilguard-PlayStation-5_7cf58b4c-2773-411a-ac95-1aa7081020e9.c12424bdfd257c6eba0ab435b03a7d74.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 14.99,
-   "price": 15.41,
+   "price": 15.99,
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5062,6 +5090,10 @@
     {
      "date": "2026-12-26",
      "price": 15.41
+    },
+    {
+     "date": "2026-12-27",
+     "price": 15.99
     }
    ],
    "source": "Walmart",
@@ -5082,7 +5114,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/PS5-LEGO-Horizon-Adventures_336586ef-d5f6-47a8-87ad-17b66cd75973.699eb845707f9e8f6a5c6eaba707e1ce.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 24.0,
-   "price": 18.78,
+   "price": 18.76,
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5103,6 +5135,10 @@
     {
      "date": "2026-12-24",
      "price": 18.78
+    },
+    {
+     "date": "2026-12-27",
+     "price": 18.76
     }
    ],
    "source": "Walmart",
@@ -5713,7 +5749,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Friends-Panda-Sanctuary-Animal-Care-Pretend-Play-Toy-Girls-Boys-Interactive-Storytelling-Building-Playset-Panda-Toys-Kids-Ages-7-Gift-Idea-Birth_9ae8838d-aa41-42a3-9077-4f4eb1a1a661.f2cbd99827beae85c4cbc777e1ce8249.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 29.99,
-   "price": 29.99,
+   "price": 32.26,
    "priceHistory": [
     {
      "date": "2026-11-23",
@@ -5730,6 +5766,10 @@
     {
      "date": "2026-12-24",
      "price": 29.99
+    },
+    {
+     "date": "2026-12-27",
+     "price": 32.26
     }
    ],
    "source": "Walmart",
@@ -7179,7 +7219,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/ASUS-Chromebook-CM15-Laptop-15-6-FHD-Display-MediaTek-Kompanio-540-Processor-64GB-Storage-4GB-RAM-ChromeOS-Pure-Grey-CM1505CM4A-WS44G_52d9484a-7a0f-49d0-bd44-4983157982c7.b707d30f34e086ac2bea253830fd2bed.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 249.0,
-   "price": 199.99,
+   "price": 197.4,
    "priceHistory": [
     {
      "date": "2026-11-27",
@@ -7204,6 +7244,10 @@
     {
      "date": "2026-12-26",
      "price": 199.99
+    },
+    {
+     "date": "2026-12-27",
+     "price": 197.4
     }
    ],
    "source": "Walmart",
@@ -7912,7 +7956,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Bluey-Bluey-s-Beach-Family-Car-Trip-Toddler-Learning-Toy-Kids-4-Includes-Bluey-Bingo-Mum-Minifigures-Birthday-Gift-Boys-Girls-Ages-4-11202_37b09cb3-40b4-4f33-a80b-c9dd77e5b225.0d75e4de5375c98b7034bb28922b8eb3.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 29.99,
-   "price": 27.99,
+   "price": 28.49,
    "priceHistory": [
     {
      "date": "2026-11-29",
@@ -7933,6 +7977,10 @@
     {
      "date": "2026-12-24",
      "price": 27.99
+    },
+    {
+     "date": "2026-12-27",
+     "price": 28.49
     }
    ],
    "source": "Walmart",
@@ -9076,7 +9124,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Pupstages-Cool-Teething-Stick-Dental-Dog-Chew-Toy-Soak-Freeze-8-5_1b405543-311e-4049-bcec-12e1b35abfc6.9606f5581747603e86b4389bb18f927d.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 7.99,
-   "price": 5.04,
+   "price": 4.99,
    "priceHistory": [
     {
      "date": "2026-12-02",
@@ -9085,6 +9133,10 @@
     {
      "date": "2026-12-23",
      "price": 5.04
+    },
+    {
+     "date": "2026-12-27",
+     "price": 4.99
     }
    ],
    "source": "Walmart",
@@ -10197,7 +10249,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Victoria-s-Secret-PINK-Cool-Bright-Fragrance-Body-Mist-for-Women-8-4-fl-oz_796e3e34-5514-4ad4-8f20-795eeeec5a85.1abcb1e62a205e13f3f335a42ed7ff02.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 22.9,
-   "price": 23.12,
+   "price": 24.31,
    "priceHistory": [
     {
      "date": "2026-12-05",
@@ -10222,6 +10274,10 @@
     {
      "date": "2026-12-26",
      "price": 23.12
+    },
+    {
+     "date": "2026-12-27",
+     "price": 24.31
     }
    ],
    "source": "Walmart",
@@ -10241,7 +10297,7 @@
    "id": "walmart-vs-pure-seduction-body-mist",
    "imageUrl": "https://i5.walmartimages.com/seo/Victoria-s-Secret-Pure-Seduction-by-Victoria-s-Secret-Fragrance-Mist-Spray-8-4-oz_05daee2b-6c94-4aa9-9eef-af0826632be3.d13e8e4570888ebb5be3a4f3add740b5.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
-   "price": 20.79,
+   "price": 21.0,
    "priceHistory": [
     {
      "date": "2026-12-05",
@@ -10270,6 +10326,10 @@
     {
      "date": "2026-12-26",
      "price": 20.79
+    },
+    {
+     "date": "2026-12-27",
+     "price": 21.0
     }
    ],
    "source": "Walmart",
@@ -10610,11 +10670,15 @@
    "imageUrl": "https://i5.walmartimages.com/seo/KitchenAid-5-5-Quart-Bowl-Lift-Stand-Mixer-Contour-Silver_579e89cb-6058-4417-a7db-384744c1d46a.7c731c931bdce832ebef7930a32c4e5c.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 389.0,
-   "price": 299.0,
+   "price": 299.99,
    "priceHistory": [
     {
      "date": "2026-12-06",
      "price": 299.0
+    },
+    {
+     "date": "2026-12-27",
+     "price": 299.99
     }
    ],
    "source": "Walmart",
@@ -11249,7 +11313,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Fisher-Price-Laugh-Learn-Mix-Learn-DJ-Table-Musical-Learning-Toy-for-Baby-Toddler_029cf206-6e87-4638-b7d8-dc4ac7291a1a.0938575b82a3ce8b8e41fd5836604e97.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 49.99,
-   "price": 51.5,
+   "price": 49.0,
    "priceHistory": [
     {
      "date": "2026-12-08",
@@ -11274,6 +11338,10 @@
     {
      "date": "2026-12-26",
      "price": 51.5
+    },
+    {
+     "date": "2026-12-27",
+     "price": 49.0
     }
    ],
    "source": "Walmart",
@@ -12461,17 +12529,21 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Vibrant-Life-Orthopedic-Dog-Bed-Medium-Grey-28-x-20_f39d72a8-5596-43c7-a330-635d98cbfe64.57fa4a2f21e3420922c8dfdb88c210eb.jpeg",
    "kind": "new",
    "originalPrice": 7.94,
-   "price": 6.78,
+   "price": 6.48,
    "priceHistory": [
     {
      "date": "2026-12-11",
      "price": 6.78
+    },
+    {
+     "date": "2026-12-27",
+     "price": 6.48
     }
    ],
    "source": "Walmart",
    "stock": {
-    "checkedDate": "2026-12-23",
-    "status": "sold"
+    "checkedDate": "2026-12-27",
+    "status": "in_stock"
    },
    "title": "Vibrant Life Medium Orthopedic Foam Mat Dog Bed, Grey, 28 in x 20 in",
    "url": "https://www.walmart.com/ip/5502415389"
@@ -13891,7 +13963,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Undisputed-PlayStation-5_fcaaeeb8-0094-42cf-9e3e-c77df1d6cba4.51af4236f829cfb0212822bcaf760baf.jpeg",
    "kind": "new",
    "originalPrice": 29.99,
-   "price": 36.89,
+   "price": 29.99,
    "priceHistory": [
     {
      "date": "2026-12-15",
@@ -13900,6 +13972,10 @@
     {
      "date": "2026-12-23",
      "price": 36.89
+    },
+    {
+     "date": "2026-12-27",
+     "price": 29.99
     }
    ],
    "source": "Walmart",
@@ -14249,7 +14325,7 @@
    "id": "walmart-kodak-charmera-millenium-edition-blind-box",
    "imageUrl": "https://i5.walmartimages.com/seo/Kodak-Charmera-Millenium-Edition-1-6MP-Keychain-Digital-Camera-Blind-Box_96dc678e-3833-43c0-8f1b-688f70b00e2c.42014d31aff946b494ae47c1de829061.jpeg",
    "kind": "new",
-   "price": 39.99,
+   "price": 44.99,
    "priceHistory": [
     {
      "date": "2026-12-15",
@@ -14258,6 +14334,10 @@
     {
      "date": "2026-12-23",
      "price": 39.99
+    },
+    {
+     "date": "2026-12-27",
+     "price": 44.99
     }
    ],
    "source": "Walmart",
@@ -14611,8 +14691,8 @@
    ],
    "source": "Walmart",
    "stock": {
-    "checkedDate": "2026-12-25",
-    "status": "sold"
+    "checkedDate": "2026-12-27",
+    "status": "in_stock"
    },
    "title": "Joyfy Arcade Basketball Game for Kids,Adjustable Height 44\"-55\"Indoor Basketball Hoop Set with 4 Balls, Christmas, Birthday Gift Toy for Boys Teens Ages 3-12, Blue",
    "url": "https://www.walmart.com/ip/16849373086"
@@ -15181,11 +15261,15 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Ninja-Creami-Ice-Cream-Maker-for-Mix-ins-Milkshakes-Sorbet-5-One-Touch-Programs-2-16-Oz-Pint-Containers-Lids-NC350-White_f80dcefb-65b1-40cf-9f85-8b7ff5dc917f.6f1c0d3f6813ecf31538ce81e1439365.jpeg",
    "kind": "new",
    "originalPrice": 169.0,
-   "price": 149.0,
+   "price": 175.0,
    "priceHistory": [
     {
      "date": "2026-12-18",
      "price": 149.0
+    },
+    {
+     "date": "2026-12-27",
+     "price": 175.0
     }
    ],
    "source": "Walmart",

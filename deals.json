@@ -445,8 +445,8 @@
    "sizeGroup": "Kids",
    "source": "Poshmark",
    "stock": {
-    "checkedDate": "2026-11-08",
-    "status": "in_stock"
+    "checkedDate": "2026-12-30",
+    "status": "sold"
    },
    "title": "Tutu Du Monde Dahlia Tulle Dress, Illusion Blue",
    "url": "https://poshmark.com/listing/Tutu-Du-Monde-Dahlia-embellished-tulle-dress-Illusion-Blue-WORE-ONCE-Size-67-6a3ac0b0006e43853b5ab88a"
@@ -1168,7 +1168,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Lancome-La-Vie-Est-Belle-Eau-De-Parfum-Spray-for-Women-1-oz_42d11dc4-57b7-4f63-adad-47e03feddd4a.4a93e627b712acbacc2067b4b29916a9.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 85.0,
-   "price": 70.48,
+   "price": 67.55,
    "priceHistory": [
     {
      "date": "2026-11-12",
@@ -1201,6 +1201,10 @@
     {
      "date": "2026-12-30",
      "price": 70.48
+    },
+    {
+     "date": "2026-12-30",
+     "price": 67.55
     }
    ],
    "source": "Walmart",
@@ -1454,7 +1458,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Speed-Champions-Pagani-Utopia-76915-Race-Car-Toy-Model-Building-Kit-Italian-Hypercar-Collectible-Racing-Vehicle-2023-Set_564eaffd-4349-44c5-8c82-e1a9686a107d.98eb71a1ddfcf776cf721b41dcc759b1.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 50.99,
-   "price": 35.99,
+   "price": 34.6,
    "priceHistory": [
     {
      "date": "2026-11-08",
@@ -1511,6 +1515,10 @@
     {
      "date": "2026-12-30",
      "price": 35.99
+    },
+    {
+     "date": "2026-12-30",
+     "price": 34.6
     }
    ],
    "source": "Walmart",
@@ -5107,7 +5115,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Dragon-Age-The-Veilguard-PlayStation-5_7cf58b4c-2773-411a-ac95-1aa7081020e9.c12424bdfd257c6eba0ab435b03a7d74.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 14.99,
-   "price": 15.99,
+   "price": 15.9,
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5144,6 +5152,10 @@
     {
      "date": "2026-12-29",
      "price": 15.99
+    },
+    {
+     "date": "2026-12-30",
+     "price": 15.9
     }
    ],
    "source": "Walmart",
@@ -5164,7 +5176,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/PS5-LEGO-Horizon-Adventures_336586ef-d5f6-47a8-87ad-17b66cd75973.699eb845707f9e8f6a5c6eaba707e1ce.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 24.0,
-   "price": 19.99,
+   "price": 18.78,
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -5201,6 +5213,10 @@
     {
      "date": "2026-12-30",
      "price": 19.99
+    },
+    {
+     "date": "2026-12-30",
+     "price": 18.78
     }
    ],
    "source": "Walmart",
@@ -7198,7 +7214,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/ASUS-Chromebook-CM15-Laptop-15-6-FHD-Display-MediaTek-Kompanio-540-Processor-64GB-Storage-4GB-RAM-ChromeOS-Pure-Grey-CM1505CM4A-WS44G_52d9484a-7a0f-49d0-bd44-4983157982c7.b707d30f34e086ac2bea253830fd2bed.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 249.0,
-   "price": 199.99,
+   "price": 191.0,
    "priceHistory": [
     {
      "date": "2026-11-27",
@@ -7239,6 +7255,10 @@
     {
      "date": "2026-12-30",
      "price": 199.99
+    },
+    {
+     "date": "2026-12-30",
+     "price": 191.0
     }
    ],
    "source": "Walmart",
@@ -7259,7 +7279,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/XBOX-Wireless-Controller-Carbon-Black-for-XBOX-Series-X-S-XBOX-One-PCs-TVs-mobile-and-more_fe68c095-7c16-4838-adaa-d4c5e34bb09b.8a20623dcc1e93efedcbe37497075d5a.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 64.0,
-   "price": 64.0,
+   "price": 49.06,
    "priceHistory": [
     {
      "date": "2026-11-27",
@@ -7280,6 +7300,10 @@
     {
      "date": "2026-12-30",
      "price": 64.0
+    },
+    {
+     "date": "2026-12-30",
+     "price": 49.06
     }
    ],
    "source": "Walmart",
@@ -7354,7 +7378,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Meta-Quest-3S-128GB-VR-Headset-Level-Double-Storage-2X-Graphical-Processing-Power-Virtual-Reality-Without-Wires-Access-40-Games-3-Month-Trial-Meta-Ho_74e3a5b8-4d80-4629-b4d8-a6753a19ac53.2eb44799f1b2e15fd5cccf296d6dae50.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 349.99,
-   "price": 489.0,
+   "price": 494.99,
    "priceHistory": [
     {
      "date": "2026-11-27",
@@ -7407,6 +7431,10 @@
     {
      "date": "2026-12-30",
      "price": 489.0
+    },
+    {
+     "date": "2026-12-30",
+     "price": 494.99
     }
    ],
    "source": "Walmart",
@@ -10672,7 +10700,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/KitchenAid-5-5-Quart-Bowl-Lift-Stand-Mixer-Contour-Silver_579e89cb-6058-4417-a7db-384744c1d46a.7c731c931bdce832ebef7930a32c4e5c.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 389.0,
-   "price": 342.36,
+   "price": 342.38,
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -10697,6 +10725,10 @@
     {
      "date": "2026-12-30",
      "price": 342.36
+    },
+    {
+     "date": "2026-12-30",
+     "price": 342.38
     }
    ],
    "source": "Walmart",
@@ -10745,7 +10777,7 @@
    "id": "walmart-skullcandy-crusher-1080-anc-cement",
    "imageUrl": "https://i5.walmartimages.com/seo/Skullcandy-Crusher-1080-ANC-Wireless-Bluetooth-Over-Ear-Headphones-Cement_7411b8bf-a2f2-4d63-ad9f-ebbb566a44f1.0fd610e8507c24e27c94996a409c8eff.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
-   "price": 279.99,
+   "price": 284.99,
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -10770,6 +10802,10 @@
     {
      "date": "2026-12-29",
      "price": 279.99
+    },
+    {
+     "date": "2026-12-30",
+     "price": 284.99
     }
    ],
    "source": "Walmart",
@@ -12149,33 +12185,6 @@
    "url": "https://www.walmart.com/ip/10212008376"
   },
   {
-   "category": "Home",
-   "condition": "New",
-   "dealReason": "Viral on TikTok Shop: No. 18 Kitchen product in one day, Dec 10, 2026 with 458 units sold at $62.03 (Deviantly Track). Live Walmart check Dec 10: $62.99, in stock for free shipping arriving Mon, Dec 14, sold and shipped by DBIO (Pro Seller, 4.4 stars, 61 seller reviews), 4.7 stars with 316 ratings, no was price stated. White granite 12-piece set; Black also $62.99.",
-   "foundDate": "2026-12-10",
-   "id": "walmart-soday-12-piece-granite-cookware-set-white",
-   "imageUrl": "https://i5.walmartimages.com/seo/SODAY-11Pcs-Granite-Cookware-Non-Stick-Skillet-Frying-Pan-Kitchen-Cooking-Set-White_8344c5bf-0034-45b7-8dbb-89a1c80f2a99.559d6fd39e3150ad78808c5323aaa6e4.jpeg",
-   "kind": "new",
-   "price": 64.99,
-   "priceHistory": [
-    {
-     "date": "2026-12-10",
-     "price": 62.99
-    },
-    {
-     "date": "2026-12-23",
-     "price": 64.99
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2026-12-23",
-    "status": "in_stock"
-   },
-   "title": "SODAY 12Pcs Pots and Pans Set Granite Cookware Non-Stick Skillet Frying Pan Kitchen Cooking Set, White",
-   "url": "https://www.walmart.com/ip/11098163584"
-  },
-  {
    "brand": "Pyrex",
    "category": "Home",
    "condition": "Used - Like New",
@@ -13056,17 +13065,21 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Mellow-Sleep-MarshMellow-Comforter-Double-Stuffed-All-Season-White-King-Cali-King_ded6fa52-7920-434d-a9b3-2137157bf693.601a8544344a7b2e1ad5da8fda536220.jpeg",
    "kind": "new",
    "originalPrice": 120.0,
-   "price": 107.99,
+   "price": 209.95,
    "priceHistory": [
     {
      "date": "2026-12-12",
      "price": 107.99
+    },
+    {
+     "date": "2026-12-30",
+     "price": 209.95
     }
    ],
    "source": "Walmart",
    "stock": {
-    "checkedDate": "2026-12-23",
-    "status": "sold"
+    "checkedDate": "2026-12-30",
+    "status": "in_stock"
    },
    "title": "Mellow Sleep MarshMellow Comforter, Double-Stuffed All-Season - White - King/Cali King",
    "url": "https://www.walmart.com/ip/19845766182"
@@ -13841,7 +13854,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Elden-Ring-PlayStation-5_924723e4-8c42-45cc-9659-128f3b0bafa7.8f36ab9cea2e8c147247b46d99098388.jpeg",
    "kind": "new",
    "originalPrice": 59.0,
-   "price": 36.92,
+   "price": 36.86,
    "priceHistory": [
     {
      "date": "2026-12-15",
@@ -13874,6 +13887,10 @@
     {
      "date": "2026-12-30",
      "price": 36.92
+    },
+    {
+     "date": "2026-12-30",
+     "price": 36.86
     }
    ],
    "source": "Walmart",
@@ -18882,11 +18899,15 @@
    "id": "walmart-joyfy-valentine-mochi-squishy-28pack",
    "imageUrl": "https://i5.walmartimages.com/seo/SYNCFUN-28-Packs-Valentines-Day-Gift-Cards-with-Mochi-Squishy-Toys-Stress-Relief-Fidget-Toys-for-Kids-Valentine-Classroom-Favors_9a7bf19f-62f5-4bbf-9869-8e7ab1b4e50c.6d7bb7014b606c7bbe1ca8e0006455b8.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
-   "price": 14.39,
+   "price": 14.99,
    "priceHistory": [
     {
      "date": "2026-12-28",
      "price": 14.39
+    },
+    {
+     "date": "2026-12-30",
+     "price": 14.99
     }
    ],
    "source": "Walmart",

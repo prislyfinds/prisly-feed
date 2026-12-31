@@ -19037,6 +19037,81 @@
    },
    "title": "Nike Heritage 2.0 Waist Pack",
    "url": "https://www.kohls.com/product/prd-8393065/nike-heritage-20-waist-pack.jsp?color=Steam"
+  },
+  {
+   "brand": "Cuisinart",
+   "category": "Home",
+   "condition": "New",
+   "dealReason": "Viral Cuisinart Chef's Classic stainless set: on TikAlly's Dec 31, 2026 fastest-growing TikTok Shop list, +3,610 units this week, up 103%, at $233.94 there. Live Walmart listing verified Dec 31: $170.95, no was price stated, in stock for shipping with free shipping as stated, sold by the Cuisinart brand storefront (4.7 stars, 1,098 seller reviews), 4.3 stars with 2,826 ratings. Kohl's charges $199.99 for the same set. Photo viewed (real stainless pots, pans, lids and steamer insert).",
+   "foundDate": "2026-12-31",
+   "id": "walmart-cuisinart-chefs-classic-stainless-11pc",
+   "imageUrl": "https://i5.walmartimages.com/seo/Cuisinart-Chef-s-Classic-Stainless-Cookware-11-Piece-Set-77-11G_40b04be2-5980-425f-bc5d-1240251afc63.04c22674b04ffd87b3677062ffc41e7d.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
+   "kind": "new",
+   "price": 170.95,
+   "priceHistory": [
+    {
+     "date": "2026-12-31",
+     "price": 170.95
+    }
+   ],
+   "shipping": 0,
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2026-12-31",
+    "status": "in_stock"
+   },
+   "title": "Cuisinart Chef's Classic Stainless Steel Cookware Set, 11-Piece Pots and Pans Set",
+   "url": "https://www.walmart.com/ip/24188062"
+  },
+  {
+   "brand": "Burberry",
+   "category": "Beauty",
+   "condition": "New with box",
+   "dealReason": "Viral Burberry Touch: TokConnect's Dec 31, 2026 rising list puts the 3.3 oz Eau de Parfum up 178% in the 7 days to Dec 29 ($158.1K at a $129.92 average). Live eBay listing verified Dec 31: $33.29, list price $94.99 as the listing states, free shipping exactly as stated, New with box, 3,508 sold, item specifics list Brand Burberry, from seller Perfume Empire Fragrance Store, 99.7% positive with 6.9M items sold. Photo viewed (real Burberry Touch for Women 100 ml bottle and box).",
+   "foundDate": "2026-12-31",
+   "id": "ebay-burberry-touch-edp-women-3-3oz",
+   "imageUrl": "https://i.ebayimg.com/images/g/sbgAAeSwYldrNnAG/s-l1600.webp",
+   "kind": "new",
+   "originalPrice": 94.99,
+   "price": 33.29,
+   "priceHistory": [
+    {
+     "date": "2026-12-31",
+     "price": 33.29
+    }
+   ],
+   "shipping": 0,
+   "source": "eBay",
+   "stock": {
+    "checkedDate": "2026-12-31",
+    "status": "in_stock"
+   },
+   "title": "BURBERRY TOUCH By Burberry Perfume for Women EDP 3.3 / 3.4 oz New In Box",
+   "url": "https://www.ebay.com/itm/294302516311?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339241665&toolid=10001&customid=prisly-ebay-burberry-touch-edp-women-3-3oz"
+  },
+  {
+   "category": "Beauty",
+   "condition": "New",
+   "dealReason": "Viral Ulike Air 10 IPL device: TokConnect's Dec 31, 2026 rising list puts it up 76% in the 7 days to Dec 29 ($117.9K at a $221.19 average). Live eBay listing verified Dec 31: exact Air 10 Model UI20 DB, Purple, $229.00 or Best Offer, no was price stated, free shipping exactly as stated, New, item specifics list Brand Ulike, from US seller biro795 (New York, NY), 99.2% positive with 1,706 feedback. Walmart's brand storefront charges $349.00. Photo viewed (sealed Ulike IPL Hair Removal Device box). No brand field: Ulike is not in the app vocabulary.",
+   "foundDate": "2026-12-31",
+   "id": "ebay-ulike-air-10-ipl-hair-removal",
+   "imageUrl": "https://i.ebayimg.com/images/g/19IAAeSwDR9qyJub/s-l1600.webp",
+   "kind": "new",
+   "price": 229.0,
+   "priceHistory": [
+    {
+     "date": "2026-12-31",
+     "price": 229.0
+    }
+   ],
+   "shipping": 0,
+   "source": "eBay",
+   "stock": {
+    "checkedDate": "2026-12-31",
+    "status": "in_stock"
+   },
+   "title": "Ulike Air 10 IPL Hair Removal Device Model UI20 DB New in Box Purple Color",
+   "url": "https://www.ebay.com/itm/960040207157?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339241665&toolid=10001&customid=prisly-ebay-ulike-air-10-ipl-hair-removal"
   }
  ],
  "gatheredOn": "2026-12-31"

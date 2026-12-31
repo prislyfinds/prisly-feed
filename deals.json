@@ -867,67 +867,6 @@
    "url": "https://www.kohls.com/product/prd-8553268/mens-columbia-rapid-rivers-ii-long-sleeve-shirt.jsp"
   },
   {
-   "brand": "LEGO",
-   "category": "Toys",
-   "condition": "New",
-   "dealReason": "44% off the regular Walmart price.",
-   "foundDate": "2026-11-11",
-   "id": "walmart-lego-classic-brick-box-10698",
-   "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Classic-Large-Creative-Brick-Box-10698-Play-Inspired-LEGO-Masters-Toy-Storage-Solution-Home-Classrooms-Interactive-Building-Toy-Kids-Boys-Girls_b62805ac-0fb8-44a4-b726-c293d8c3b533.3c8488daf5c3a4b045e2035e9d263987.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
-   "kind": "new",
-   "originalPrice": 59.99,
-   "price": 39.97,
-   "priceHistory": [
-    {
-     "date": "2026-11-11",
-     "price": 33.49
-    },
-    {
-     "date": "2026-12-20",
-     "price": 39.97
-    },
-    {
-     "date": "2026-12-23",
-     "price": 68.77
-    },
-    {
-     "date": "2026-12-23",
-     "price": 39.97
-    },
-    {
-     "date": "2026-12-24",
-     "price": 68.76
-    },
-    {
-     "date": "2026-12-25",
-     "price": 59.99
-    },
-    {
-     "date": "2026-12-25",
-     "price": 59.87
-    },
-    {
-     "date": "2026-12-26",
-     "price": 59.79
-    },
-    {
-     "date": "2026-12-26",
-     "price": 74.99
-    },
-    {
-     "date": "2026-12-27",
-     "price": 39.97
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2026-12-23",
-    "status": "in_stock"
-   },
-   "title": "LEGO Classic Large Creative Brick Box 10698",
-   "url": "https://www.walmart.com/ip/LEGO-Classic-Large-Creative-Brick-Box/40996357"
-  },
-  {
    "brand": "SOG",
    "category": "Tools",
    "condition": "New",
@@ -1006,7 +945,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/DEWALT-DCS356B-20V-Cordless-Electric-Multi-Tool-Oscillating-Power-Tool_ada635e3-55cd-41bf-bb7c-6b3340e7eb5a.ff414e903c045e9cd1304666bbc64e88.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 125.68,
-   "price": 90.0,
+   "price": 89.99,
    "priceHistory": [
     {
      "date": "2026-11-12",
@@ -1035,6 +974,10 @@
     {
      "date": "2026-12-29",
      "price": 90.0
+    },
+    {
+     "date": "2026-12-31",
+     "price": 89.99
     }
    ],
    "source": "Walmart",
@@ -1143,7 +1086,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Lancome-La-Vie-Est-Belle-Eau-De-Parfum-Spray-for-Women-1-oz_42d11dc4-57b7-4f63-adad-47e03feddd4a.4a93e627b712acbacc2067b4b29916a9.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 85.0,
-   "price": 69.57,
+   "price": 69.67,
    "priceHistory": [
     {
      "date": "2026-11-12",
@@ -1184,6 +1127,10 @@
     {
      "date": "2026-12-31",
      "price": 69.57
+    },
+    {
+     "date": "2026-12-31",
+     "price": 69.67
     }
    ],
    "source": "Walmart",
@@ -1437,7 +1384,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Speed-Champions-Pagani-Utopia-76915-Race-Car-Toy-Model-Building-Kit-Italian-Hypercar-Collectible-Racing-Vehicle-2023-Set_564eaffd-4349-44c5-8c82-e1a9686a107d.98eb71a1ddfcf776cf721b41dcc759b1.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 50.99,
-   "price": 34.6,
+   "price": 35.24,
    "priceHistory": [
     {
      "date": "2026-11-08",
@@ -1498,6 +1445,10 @@
     {
      "date": "2026-12-30",
      "price": 34.6
+    },
+    {
+     "date": "2026-12-31",
+     "price": 35.24
     }
    ],
    "source": "Walmart",
@@ -4078,23 +4029,27 @@
    "brand": "COWIN",
    "category": "Electronics",
    "condition": "New",
-   "dealReason": "53% off the price stated on the listing for active noise cancelling Bluetooth headphones.",
+   "dealReason": "30% off the price stated on the listing for active noise cancelling Bluetooth headphones.",
    "foundDate": "2026-11-19",
    "id": "walmart-cowin-anc-headphones",
    "imageUrl": "https://i5.walmartimages.com/seo/COWIN-Active-Noise-Cancelling-Headphones-Bluetooth-Headphones-Wireless-Headphones-Ear-Mic-Aptx-Comfortable-Protein-Earpads-30H-Playtime-Foldable-Head_78820d8a-740d-4094-9106-c4c3472162ef.291323ed7534de33591fea07807cbf54.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 39.99,
-   "price": 18.97,
+   "price": 27.99,
    "priceHistory": [
     {
      "date": "2026-11-19",
      "price": 18.97
+    },
+    {
+     "date": "2026-12-31",
+     "price": 27.99
     }
    ],
    "source": "Walmart",
    "stock": {
-    "checkedDate": "2026-12-23",
-    "status": "sold"
+    "checkedDate": "2026-12-31",
+    "status": "in_stock"
    },
    "title": "Cowin Active Noise Cancelling Headphones Bluetooth Headphones Wireless Headphones over Ear with Mic/Aptx, Comfortable Protein Earpads 30H Playtime, Foldable Headphones for Travel/Work - Black",
    "url": "https://www.walmart.com/ip/COWIN-Active-Noise-Cancelling-Headphones-Bluetooth-Headphones-Wireless-Headphones-Ear-Mic-Aptx-Comfortable-Protein-Earpads-30H-Playtime-Foldable-Head/855059121"
@@ -5680,7 +5635,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/AirPods-Pro-3_bbf7d96e-0ea2-4adc-93cc-f2aefe9c9fad.5094bad5696a875c3e764810e9670083.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 249.0,
-   "price": 227.0,
+   "price": 199.0,
    "priceHistory": [
     {
      "date": "2026-11-23",
@@ -5689,6 +5644,10 @@
     {
      "date": "2026-12-24",
      "price": 227.0
+    },
+    {
+     "date": "2026-12-31",
+     "price": 199.0
     }
    ],
    "source": "Walmart",
@@ -6976,51 +6935,6 @@
    "url": "https://www.walmart.com/ip/ASUS-Chromebook-CM15-Laptop-15-6-FHD-Display-MediaTek-Kompanio-540-Processor-64GB-Storage-4GB-RAM-ChromeOS-Pure-Grey-CM1505CM4A-WS44G/20242407400"
   },
   {
-   "brand": "XBOX",
-   "category": "Gaming",
-   "condition": "New",
-   "dealReason": "23.4% off at Walmart ($49.00, was $64.00): Xbox Wireless Controller in Carbon Black for Xbox Series X|S, Xbox One, PC, TVs and mobile. Black Friday Deal, sold and shipped by Walmart.com.",
-   "foundDate": "2026-11-27",
-   "id": "walmart-xbox-wireless-controller-carbon-black",
-   "imageUrl": "https://i5.walmartimages.com/seo/XBOX-Wireless-Controller-Carbon-Black-for-XBOX-Series-X-S-XBOX-One-PCs-TVs-mobile-and-more_fe68c095-7c16-4838-adaa-d4c5e34bb09b.8a20623dcc1e93efedcbe37497075d5a.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
-   "kind": "new",
-   "originalPrice": 64.0,
-   "price": 49.06,
-   "priceHistory": [
-    {
-     "date": "2026-11-27",
-     "price": 49.0
-    },
-    {
-     "date": "2026-12-23",
-     "price": 42.0
-    },
-    {
-     "date": "2026-12-25",
-     "price": 64.0
-    },
-    {
-     "date": "2026-12-28",
-     "price": 49.06
-    },
-    {
-     "date": "2026-12-30",
-     "price": 64.0
-    },
-    {
-     "date": "2026-12-30",
-     "price": 49.06
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2026-12-23",
-    "status": "in_stock"
-   },
-   "title": "XBOX Wireless Controller – Carbon Black – for XBOX Series X|S, XBOX One, PCs, TVs, mobile, and more",
-   "url": "https://www.walmart.com/ip/XBOX-Wireless-Controller-Carbon-Black-for-XBOX-Series-X-S-XBOX-One-PCs-TVs-mobile-and-more/15060559533"
-  },
-  {
    "brand": "Apple",
    "category": "Electronics",
    "condition": "New",
@@ -7547,39 +7461,6 @@
    },
    "title": "Napier Backroadz SUV Tent",
    "url": "https://www.basspro.com/p/napier-backroadz-series-suv-tent-100306174"
-  },
-  {
-   "brand": "Apple",
-   "category": "Electronics",
-   "condition": "New",
-   "dealReason": "15.6% off at Walmart ($379.00, was $449.00): Apple iPad 11-inch with A16 chip, Wi-Fi, 128GB in Silver. Black Friday Deal, sold and shipped by Walmart.com.",
-   "foundDate": "2026-11-29",
-   "id": "walmart-apple-ipad-11-a16-128gb-silver",
-   "imageUrl": "https://i5.walmartimages.com/seo/Apple-iPad-11-inch-A16-Wi-Fi-128GB-Silver_706ac209-a7b5-4521-b1dd-524d9a351ef1.7063c7c69acafb1a5587a11ff59ec9e8.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
-   "kind": "new",
-   "originalPrice": 449.0,
-   "price": 439.0,
-   "priceHistory": [
-    {
-     "date": "2026-11-29",
-     "price": 379.0
-    },
-    {
-     "date": "2026-12-20",
-     "price": 449.0
-    },
-    {
-     "date": "2026-12-24",
-     "price": 439.0
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2026-12-20",
-    "status": "in_stock"
-   },
-   "title": "Apple iPad 11-inch, A16, Wi-Fi, 128GB, Silver",
-   "url": "https://www.walmart.com/ip/Apple-iPad-11-inch-A16-Wi-Fi-128GB-Silver/15483805722"
   },
   {
    "brand": "LEGO",
@@ -8610,7 +8491,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Marvel-s-Spider-Man-Miles-Morales-PlayStation-5_48f91ac3-daad-4843-9c84-d9dcac17e842.09def9894a9f8671a1f52f92e4b4f666.webp?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 49.0,
-   "price": 31.99,
+   "price": 29.94,
    "priceHistory": [
     {
      "date": "2026-12-02",
@@ -8635,6 +8516,10 @@
     {
      "date": "2026-12-28",
      "price": 31.99
+    },
+    {
+     "date": "2026-12-31",
+     "price": 29.94
     }
    ],
    "source": "Walmart",
@@ -9092,31 +8977,6 @@
    },
    "title": "Kinetic Sand Sandbox Set with Green Sand, Tools & Storage",
    "url": "https://www.walmart.com/ip/Kinetic-Sand-Sandbox-Set-with-Green-Sand-Tools-Storage/2479048110"
-  },
-  {
-   "brand": "Skullcandy",
-   "category": "Electronics",
-   "condition": "New",
-   "dealReason": "Viral bass headphones: the Crusher Evo is No. 22 on TokConnect's TikTok Shop US best sellers by 30-day revenue to Nov 29, 2026 with about 18K sold and growth over 999% (1,343 creators), TikTok average price $100.08. Walmart's live listing is the Evo XT generation, sold and shipped by Walmart.com, 4.6 stars with 1,311 ratings, 100+ bought since yesterday, low stock.",
-   "foundDate": "2026-12-03",
-   "id": "walmart-skullcandy-crusher-evo-xt-black",
-   "imageUrl": "https://i5.walmartimages.com/seo/Skullcandy-Crusher-Evo-XT-over-Ear-Headphones-Black_ad5adcac-a21c-4482-a90b-c98f468d26a7.18f5025eef764f5e95dfd95f9e24aec1.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
-   "kind": "new",
-   "originalPrice": 149.0,
-   "price": 99.0,
-   "priceHistory": [
-    {
-     "date": "2026-12-03",
-     "price": 99.0
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2026-12-04",
-    "status": "low_stock"
-   },
-   "title": "Skullcandy Crusher Evo XT Wireless over-Ear Headphones, Black",
-   "url": "https://www.walmart.com/ip/Skullcandy-Crusher-Evo-XT-over-Ear-Headphones-in-Black/1006012037"
   },
   {
    "brand": "Shark",
@@ -9788,7 +9648,7 @@
    "id": "walmart-vs-pure-seduction-body-mist",
    "imageUrl": "https://i5.walmartimages.com/seo/Victoria-s-Secret-Pure-Seduction-by-Victoria-s-Secret-Fragrance-Mist-Spray-8-4-oz_05daee2b-6c94-4aa9-9eef-af0826632be3.d13e8e4570888ebb5be3a4f3add740b5.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
-   "price": 21.0,
+   "price": 20.79,
    "priceHistory": [
     {
      "date": "2026-12-05",
@@ -9825,6 +9685,10 @@
     {
      "date": "2026-12-28",
      "price": 21.0
+    },
+    {
+     "date": "2026-12-31",
+     "price": 20.79
     }
    ],
    "source": "Walmart",
@@ -10140,7 +10004,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/KitchenAid-5-5-Quart-Bowl-Lift-Stand-Mixer-Contour-Silver_579e89cb-6058-4417-a7db-384744c1d46a.7c731c931bdce832ebef7930a32c4e5c.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 389.0,
-   "price": 342.39,
+   "price": 342.4,
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -10173,6 +10037,10 @@
     {
      "date": "2026-12-31",
      "price": 342.39
+    },
+    {
+     "date": "2026-12-31",
+     "price": 342.4
     }
    ],
    "source": "Walmart",
@@ -11895,8 +11763,7 @@
    ],
    "source": "Walmart",
    "stock": {
-    "checkedDate": "2026-12-31",
-    "status": "in_stock"
+    "status": "sold"
    },
    "title": "Vibrant Life Medium Orthopedic Foam Mat Dog Bed, Grey, 28 in x 20 in",
    "url": "https://www.walmart.com/ip/5502415389"
@@ -12325,7 +12192,7 @@
    "id": "walmart-bedlore-bamboo-mattress-topper-full",
    "imageUrl": "https://i5.walmartimages.com/seo/Bamboo-Mattress-Topper-Full-Size-Pillow-Top-Pad-for-Back-Pain-Relief-Thick-Soft-Mattress-Cover-with-Deep-Pockets-6-15-inch-White_c8950536-209e-4730-ba91-26c81bd647f9.7ff8b340f5d225bc1216737edda2d42a.jpeg",
    "kind": "new",
-   "price": 48.99,
+   "price": 68.99,
    "priceHistory": [
     {
      "date": "2026-12-12",
@@ -12338,6 +12205,10 @@
     {
      "date": "2026-12-26",
      "price": 48.99
+    },
+    {
+     "date": "2026-12-31",
+     "price": 68.99
     }
    ],
    "source": "Walmart",
@@ -13145,7 +13016,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Elden-Ring-PlayStation-5_924723e4-8c42-45cc-9659-128f3b0bafa7.8f36ab9cea2e8c147247b46d99098388.jpeg",
    "kind": "new",
    "originalPrice": 59.0,
-   "price": 36.61,
+   "price": 36.86,
    "priceHistory": [
     {
      "date": "2026-12-15",
@@ -13186,6 +13057,10 @@
     {
      "date": "2026-12-31",
      "price": 36.61
+    },
+    {
+     "date": "2026-12-31",
+     "price": 36.86
     }
    ],
    "source": "Walmart",
@@ -13600,7 +13475,7 @@
    "id": "walmart-kodak-charmera-millenium-edition-blind-box",
    "imageUrl": "https://i5.walmartimages.com/seo/Kodak-Charmera-Millenium-Edition-1-6MP-Keychain-Digital-Camera-Blind-Box_96dc678e-3833-43c0-8f1b-688f70b00e2c.42014d31aff946b494ae47c1de829061.jpeg",
    "kind": "new",
-   "price": 39.99,
+   "price": 34.99,
    "priceHistory": [
     {
      "date": "2026-12-15",
@@ -13617,6 +13492,10 @@
     {
      "date": "2026-12-28",
      "price": 39.99
+    },
+    {
+     "date": "2026-12-31",
+     "price": 34.99
     }
    ],
    "source": "Walmart",
@@ -13992,7 +13871,7 @@
    "id": "walmart-tub-works-emergency-cars-light-up-bath-toys-6pack",
    "imageUrl": "https://i5.walmartimages.com/seo/Tub-Works-Emergency-Cars-Light-Up-Bath-Toys-6-Pack-Water-Activated-Light-Up-Toys-Flash-Change-Color_38e1a530-5f3b-46b2-8057-dcb5ef918498.72de613b4e786eed8002826d354ad53b.jpeg",
    "kind": "new",
-   "price": 14.39,
+   "price": 15.99,
    "priceHistory": [
     {
      "date": "2026-12-16",
@@ -14001,6 +13880,10 @@
     {
      "date": "2026-12-23",
      "price": 14.39
+    },
+    {
+     "date": "2026-12-31",
+     "price": 15.99
     }
    ],
    "source": "Walmart",
@@ -14435,29 +14318,6 @@
    },
    "title": "LC Lauren Conrad Blair Crossbody Bag",
    "url": "https://www.kohls.com/product/prd-4981446/lc-lauren-conrad-blair-crossbody-bag.jsp?color=Saddle&topSkuId=71509882"
-  },
-  {
-   "category": "Beauty",
-   "condition": "New",
-   "dealReason": "Viral grace & stella under-eye masks, on E! Insider's Dec 17, 2026 TikTok teen holiday wish list roundup. Live Walmart check Dec 18 (connector, ZIP 72401): $4.94, in stock for shipping arriving by Mon, Dec 21, sold and shipped by Walmart.com, 4.9 stars with 16 reviews, no was price stated.",
-   "foundDate": "2026-12-18",
-   "id": "walmart-grace-stella-illuminating-eye-masks-gold-ornament-2pack",
-   "imageUrl": "https://i5.walmartimages.com/seo/Grace-Stella-Gold-Eye-Mask-Ornament-2-pairs_9c087698-ea11-40aa-b21c-41df5a8d4d71.398e1fb0d26851960e168ca63e71b7c9.jpeg",
-   "kind": "new",
-   "price": 4.94,
-   "priceHistory": [
-    {
-     "date": "2026-12-18",
-     "price": 4.94
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2026-12-18",
-    "status": "in_stock"
-   },
-   "title": "grace & stella Illuminating Eye Masks, Gold Ornament, 2 Pack",
-   "url": "https://www.walmart.com/ip/20203466431"
   },
   {
    "category": "Beauty",
@@ -15750,42 +15610,6 @@
    },
    "title": "Jeffree Star Eye Shadow Artistry Singles Punk Couture 0.05 Oz. NEW NIB",
    "url": "https://www.ebay.com/itm/189019589699?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339241665&toolid=10001&customid=prisly-ebay-jeffree-star-artistry-singles-punk-couture"
-  },
-  {
-   "brand": "Victoria's Secret",
-   "category": "Beauty",
-   "condition": "New",
-   "dealReason": "Viral Victoria's Secret Body Mist: No. 18 overall on Rising Trends' Dec 22, 2026 TikTok Shop US list with 110K sold. Verified live at Walmart Dec 22: Velvet Petals 8.4 fl oz, $20.80, in stock with free shipping, sold by Discount Mart (4.5 stars, 595 seller reviews), 4.9 stars with 1,215 ratings.",
-   "foundDate": "2026-12-22",
-   "id": "walmart-vs-velvet-petals-body-mist",
-   "imageUrl": "https://i5.walmartimages.com/seo/Victoria-s-Secret-Velvet-Petals-Body-Mist-8-4-oz_36c55b86-8e0e-4b2d-9904-87c819851c68.4de2725cfb2051f34f9f730a8f6ea144.jpeg",
-   "kind": "new",
-   "price": 26.67,
-   "priceHistory": [
-    {
-     "date": "2026-12-22",
-     "price": 20.8
-    },
-    {
-     "date": "2026-12-24",
-     "price": 26.59
-    },
-    {
-     "date": "2026-12-28",
-     "price": 20.8
-    },
-    {
-     "date": "2026-12-30",
-     "price": 26.67
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2026-12-22",
-    "status": "in_stock"
-   },
-   "title": "Victoria's Secret Body Fragrance Mist, Velvet Petals - 8.4 fl oz",
-   "url": "https://www.walmart.com/ip/Victoria-s-Secret-Velvet-Petals-Body-Mist-8-4-oz/17059512328"
   },
   {
    "brand": "Stanley",

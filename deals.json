@@ -1086,7 +1086,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Lancome-La-Vie-Est-Belle-Eau-De-Parfum-Spray-for-Women-1-oz_42d11dc4-57b7-4f63-adad-47e03feddd4a.4a93e627b712acbacc2067b4b29916a9.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 85.0,
-   "price": 69.67,
+   "price": 75.94,
    "priceHistory": [
     {
      "date": "2026-11-12",
@@ -1131,6 +1131,10 @@
     {
      "date": "2026-12-31",
      "price": 69.67
+    },
+    {
+     "date": "2027-01-01",
+     "price": 75.94
     }
    ],
    "source": "Walmart",
@@ -1384,7 +1388,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Speed-Champions-Pagani-Utopia-76915-Race-Car-Toy-Model-Building-Kit-Italian-Hypercar-Collectible-Racing-Vehicle-2023-Set_564eaffd-4349-44c5-8c82-e1a9686a107d.98eb71a1ddfcf776cf721b41dcc759b1.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 50.99,
-   "price": 35.24,
+   "price": 35.99,
    "priceHistory": [
     {
      "date": "2026-11-08",
@@ -1449,6 +1453,10 @@
     {
      "date": "2026-12-31",
      "price": 35.24
+    },
+    {
+     "date": "2027-01-01",
+     "price": 35.99
     }
    ],
    "source": "Walmart",
@@ -8491,7 +8499,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Marvel-s-Spider-Man-Miles-Morales-PlayStation-5_48f91ac3-daad-4843-9c84-d9dcac17e842.09def9894a9f8671a1f52f92e4b4f666.webp?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 49.0,
-   "price": 29.94,
+   "price": 31.99,
    "priceHistory": [
     {
      "date": "2026-12-02",
@@ -8520,6 +8528,10 @@
     {
      "date": "2026-12-31",
      "price": 29.94
+    },
+    {
+     "date": "2027-01-01",
+     "price": 31.99
     }
    ],
    "source": "Walmart",
@@ -9648,7 +9660,7 @@
    "id": "walmart-vs-pure-seduction-body-mist",
    "imageUrl": "https://i5.walmartimages.com/seo/Victoria-s-Secret-Pure-Seduction-by-Victoria-s-Secret-Fragrance-Mist-Spray-8-4-oz_05daee2b-6c94-4aa9-9eef-af0826632be3.d13e8e4570888ebb5be3a4f3add740b5.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
-   "price": 20.79,
+   "price": 21.0,
    "priceHistory": [
     {
      "date": "2026-12-05",
@@ -9689,6 +9701,10 @@
     {
      "date": "2026-12-31",
      "price": 20.79
+    },
+    {
+     "date": "2027-01-01",
+     "price": 21.0
     }
    ],
    "source": "Walmart",
@@ -10004,7 +10020,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/KitchenAid-5-5-Quart-Bowl-Lift-Stand-Mixer-Contour-Silver_579e89cb-6058-4417-a7db-384744c1d46a.7c731c931bdce832ebef7930a32c4e5c.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 389.0,
-   "price": 342.4,
+   "price": 349.0,
    "priceHistory": [
     {
      "date": "2026-12-06",
@@ -10041,6 +10057,10 @@
     {
      "date": "2026-12-31",
      "price": 342.4
+    },
+    {
+     "date": "2027-01-01",
+     "price": 349.0
     }
    ],
    "source": "Walmart",
@@ -13016,7 +13036,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Elden-Ring-PlayStation-5_924723e4-8c42-45cc-9659-128f3b0bafa7.8f36ab9cea2e8c147247b46d99098388.jpeg",
    "kind": "new",
    "originalPrice": 59.0,
-   "price": 36.86,
+   "price": 36.53,
    "priceHistory": [
     {
      "date": "2026-12-15",
@@ -13061,6 +13081,10 @@
     {
      "date": "2026-12-31",
      "price": 36.86
+    },
+    {
+     "date": "2027-01-01",
+     "price": 36.53
     }
    ],
    "source": "Walmart",
@@ -14110,8 +14134,7 @@
    ],
    "source": "Walmart",
    "stock": {
-    "checkedDate": "2026-12-30",
-    "status": "in_stock"
+    "status": "sold"
    },
    "title": "Alden Design 54\" Cat Tree with Hammock, Basket and Scratching Post Tower, Light Gray",
    "url": "https://www.walmart.com/ip/936881344"
@@ -15355,8 +15378,7 @@
    ],
    "source": "Walmart",
    "stock": {
-    "checkedDate": "2026-12-22",
-    "status": "in_stock"
+    "status": "sold"
    },
    "title": "Carlson 24-Inch 4-Panel Plastic Pet Playpen with Door - White",
    "url": "https://www.walmart.com/ip/15462203171"
@@ -16213,7 +16235,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Best-Choice-Products-1-24-Officially-Licensed-RC-Lamborghini-Veneno-Sport-Racing-Car-w-2-4GHz-Remote-Control-Red_44fe1f61-951c-4083-8ada-a08554e7168c.62901fadff4dc6b0b9254f7a907ff861.jpeg",
    "kind": "new",
    "originalPrice": 39.99,
-   "price": 24.99,
+   "price": 22.99,
    "priceHistory": [
     {
      "date": "2026-12-24",
@@ -16226,6 +16248,10 @@
     {
      "date": "2026-12-25",
      "price": 24.99
+    },
+    {
+     "date": "2027-01-01",
+     "price": 22.99
     }
    ],
    "source": "Walmart",
@@ -18964,5 +18990,5 @@
    "url": "https://www.ebay.com/itm/900080733903?mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339241665&toolid=10001&customid=prisly-ebay-tarte-bb-blur-tinted-moisturizer-rich"
   }
  ],
- "gatheredOn": "2026-12-31"
+ "gatheredOn": "2027-01-01"
 }

@@ -1354,7 +1354,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Ninja-Air-Fryer-Pro-4-in-1-5-QT-Capacity-AF141_7b1cdd3c-89a6-4fdd-8e9d-00da24128f04.a79e962bce447218a2795258bfb20766.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 129.99,
-   "price": 89.99,
+   "price": 100.03,
    "priceHistory": [
     {
      "date": "2026-11-08",
@@ -1371,6 +1371,10 @@
     {
      "date": "2026-12-25",
      "price": 89.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 100.03
     }
    ],
    "source": "Walmart",
@@ -2418,7 +2422,7 @@
    "imageUrl": "https://target.scene7.com/is/image/Target/GUEST_bac65d08-6a01-4138-ba90-c89a63e00c70?wid=800&hei=800&qlt=80&fmt=pjpeg",
    "kind": "new",
    "originalPrice": 12.99,
-   "price": 8.99,
+   "price": 9.29,
    "priceHistory": [
     {
      "date": "2026-11-14",
@@ -2439,6 +2443,10 @@
     {
      "date": "2026-12-29",
      "price": 8.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 9.29
     }
    ],
    "source": "Target",
@@ -3138,7 +3146,7 @@
    "imageUrl": "https://i5.walmartimages.com/asr/ad8d5e82-31ee-40f3-9f9d-ea715f8c479f.0c742df68ff33615817677f386ce3692.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 17.99,
-   "price": 12.99,
+   "price": 11.69,
    "priceHistory": [
     {
      "date": "2026-11-17",
@@ -3151,6 +3159,10 @@
     {
      "date": "2026-12-25",
      "price": 12.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 11.69
     }
    ],
    "source": "Walmart",
@@ -3275,7 +3287,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/UVQYC-Wired-Gaming-Headset-PS5-PS4-Xbox-PC-Noise-Reducing-Microphone-RGB-LED-Lights-40mm-Drivers-Memory-Foam-Ear-Cushions-3-5mm-Audio-Jack-White_433dd8eb-6aef-44c6-a6dc-7f0a64c00fa9.08a1816a4ebf3428f7c466c11082537a.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 29.99,
-   "price": 22.99,
+   "price": 22.89,
    "priceHistory": [
     {
      "date": "2026-11-17",
@@ -3288,6 +3300,10 @@
     {
      "date": "2026-12-25",
      "price": 22.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 22.89
     }
    ],
    "source": "Walmart",
@@ -3331,7 +3347,7 @@
    "id": "walmart-furby-furblets-derpy-tiger",
    "imageUrl": "https://i5.walmartimages.com/seo/Furby-Furblets-KPop-Demon-Hunters-Derpy-Tiger-Mini-Electronic-Plush-Toy_1e3336bb-134d-4fc7-88c9-dea08ece847b.eefcae91b52c92be4dd53d0afe314db5.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
-   "price": 26.88,
+   "price": 25.99,
    "priceHistory": [
     {
      "date": "2026-11-17",
@@ -3348,6 +3364,10 @@
     {
      "date": "2027-01-01",
      "price": 26.88
+    },
+    {
+     "date": "2027-01-02",
+     "price": 25.99
     }
    ],
    "source": "Walmart",
@@ -3805,7 +3825,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Pet-Deluxe-Dog-Puzzle-Toys-Treat-Dispensing-Dog-Enrichment-Toys-IQ-Training-Brain-Stimulation-Interactive-Mentally-Stimulating-Toys-Gifts-Puppies-Cat_7009bb6e-660c-46ac-838f-37047583567d.f652449a69dca74bfbb41dc7f1a5b0fb.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 21.99,
-   "price": 10.97,
+   "price": 10.96,
    "priceHistory": [
     {
      "date": "2026-11-19",
@@ -3822,6 +3842,10 @@
     {
      "date": "2026-12-26",
      "price": 10.97
+    },
+    {
+     "date": "2027-01-02",
+     "price": 10.96
     }
    ],
    "source": "Walmart",
@@ -3843,7 +3867,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Pet-Deluxe-Dog-Toys-Super-Aggresive-Chewers-Indestructible-Interactive-Tough-Dog-Chew-Crocodile-Toy-Heavy-Duty-Durable-Toys-Teeth-Cleaning-Large-Medi_3cac77ab-d6d4-4084-8428-5dc289ac4d78.ad5019df8235f67bea4889a3474253cc.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 19.99,
-   "price": 11.99,
+   "price": 11.59,
    "priceHistory": [
     {
      "date": "2026-11-19",
@@ -3856,6 +3880,10 @@
     {
      "date": "2026-12-25",
      "price": 11.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 11.59
     }
    ],
    "source": "Walmart",
@@ -3959,7 +3987,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Fixerfall-152-Piece-Cordless-Drill-Tool-Kit-12V-Rechargeable-Power-Drill-25-1-Torque-Electric-Drill-Driver-Household-Home-Repair-Tool-Set-Storage-Cas_29334e32-fd05-4d87-a553-0cef9a61fbfb.5d3b93a358bca86a65f24ca44453444f.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 87.98,
-   "price": 43.99,
+   "price": 43.79,
    "priceHistory": [
     {
      "date": "2026-11-19",
@@ -3972,6 +4000,10 @@
     {
      "date": "2026-12-26",
      "price": 43.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 43.79
     }
    ],
    "source": "Walmart",
@@ -4740,7 +4772,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/FEPPO-Warming-Mat-Food-XXL-36-x17-Electric-Warming-Tray-19-Levels-Adjustable-Temperature-6-Hours-Timer-500W-Fast-Heating-Rollable-Large-Food-Warming_0aba80a8-f022-4885-92e4-38cfec61439a.6382c09447ebb05a54793fe621650df6.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 89.99,
-   "price": 49.99,
+   "price": 59.99,
    "priceHistory": [
     {
      "date": "2026-11-21",
@@ -4757,6 +4789,10 @@
     {
      "date": "2026-12-26",
      "price": 49.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 59.99
     }
    ],
    "source": "Walmart",
@@ -4902,7 +4938,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Dog-Toys-Aggressive-Chewers-3-Pack-Stuffing-Plush-Dog-Toys-Squeaky-Crinkle-Durable-Dog-Chew-Toys-Small-Medium-Large-Dogs-Teeth-Cleaning-Boredom-Relie_80c1a74d-fe27-4b26-80b5-47b0d44e1ffa.602f940b6aa0aa2fa353d9bf7b3edd97.png?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 29.99,
-   "price": 15.99,
+   "price": 15.98,
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4919,6 +4955,10 @@
     {
      "date": "2026-12-25",
      "price": 15.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 15.98
     }
    ],
    "source": "Walmart",
@@ -4939,7 +4979,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/PS5-LEGO-Horizon-Adventures_336586ef-d5f6-47a8-87ad-17b66cd75973.699eb845707f9e8f6a5c6eaba707e1ce.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 24.0,
-   "price": 18.78,
+   "price": 19.95,
    "priceHistory": [
     {
      "date": "2026-11-22",
@@ -4980,6 +5020,10 @@
     {
      "date": "2026-12-30",
      "price": 18.78
+    },
+    {
+     "date": "2027-01-02",
+     "price": 19.95
     }
    ],
    "source": "Walmart",
@@ -5715,7 +5759,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/OEAK-Women-Jelly-Bra-Push-Up-Seamless-Wireless-T-shirt-Bra-Supportive-Full-Coverage-Size-S-to-5XL_88d41817-a138-4953-ada8-714981679cc3.d8c73e1f3f48ce3eb35c51f4ef6aaa40.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 29.99,
-   "price": 18.96,
+   "price": 18.98,
    "priceHistory": [
     {
      "date": "2026-11-23",
@@ -5724,6 +5768,10 @@
     {
      "date": "2027-01-01",
      "price": 18.96
+    },
+    {
+     "date": "2027-01-02",
+     "price": 18.98
     }
    ],
    "source": "Walmart",
@@ -5964,7 +6012,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Ophanie-Orthopedic-Dog-Bed-for-Large-Dogs-with-Removable-Washable-Cover-Non-Slip-Bottom-Waterproof-Liner-Suitable-for-Crates-35-x22-x3-5-Gray_a0add9e8-f872-4b5a-b1f9-9e911fa609d9.40b4363f365ceb5584b28a3877df5e63.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 38.99,
-   "price": 23.99,
+   "price": 20.99,
    "priceHistory": [
     {
      "date": "2026-11-24",
@@ -5977,6 +6025,10 @@
     {
      "date": "2026-12-25",
      "price": 23.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 20.99
     }
    ],
    "source": "Walmart",
@@ -7377,7 +7429,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Bluey-Bluey-s-Beach-Family-Car-Trip-Toddler-Learning-Toy-Kids-4-Includes-Bluey-Bingo-Mum-Minifigures-Birthday-Gift-Boys-Girls-Ages-4-11202_37b09cb3-40b4-4f33-a80b-c9dd77e5b225.0d75e4de5375c98b7034bb28922b8eb3.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 29.99,
-   "price": 22.49,
+   "price": 22.0,
    "priceHistory": [
     {
      "date": "2026-11-29",
@@ -7414,6 +7466,10 @@
     {
      "date": "2026-12-31",
      "price": 22.49
+    },
+    {
+     "date": "2027-01-02",
+     "price": 22.0
     }
    ],
    "source": "Walmart",
@@ -9203,35 +9259,6 @@
    "url": "https://www.walmart.com/ip/Shark-Steam-Pickup-3-in-1-Mop-Picks-up-Debris-Scrubs-Steam-Sanitizes-Sealed-Hard-Floors-SD201QRD/6004076012"
   },
   {
-   "brand": "Shark",
-   "category": "Home",
-   "condition": "New",
-   "dealReason": "Viral 3-in-1 wet vac, dry vac and stain remover: No. 34 on TokConnect's TikTok Shop US best sellers by 30-day revenue to Nov 29, 2026, new on the list, with about 7.7K sold, growth over 999%, at a $199.82 TikTok average price. Live Walmart page verified 2026-12-04: $129.99, was $199.99, in stock, sold and shipped by Walmart.com, 4.5 stars with 1,015 ratings.",
-   "foundDate": "2026-12-04",
-   "id": "walmart-shark-everymess-vx101",
-   "imageUrl": "https://i5.walmartimages.com/seo/Shark-EveryMess-3-in-1-Wet-Vac-Dry-Vac-and-Stain-System-Blue-VX101_4b834513-71ad-4a11-a8c5-3b11909c27c2.b159a6556aabf6e182ee4eb4dbd7588f.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
-   "kind": "new",
-   "originalPrice": 199.99,
-   "price": 149.99,
-   "priceHistory": [
-    {
-     "date": "2026-12-04",
-     "price": 129.99
-    },
-    {
-     "date": "2026-12-23",
-     "price": 149.99
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2026-12-23",
-    "status": "in_stock"
-   },
-   "title": "Shark EveryMess 3-in-1 Wet Vac, Dry Vac, and Stain System, Blue VX101",
-   "url": "https://www.walmart.com/ip/Shark-EveryMess-3-in-1-Wet-Vac-Dry-Vac-and-Stain-System-Blue-VX101/16508965741"
-  },
-  {
    "brand": "Samsung",
    "category": "Electronics",
    "condition": "New",
@@ -9273,7 +9300,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Roborock-Qrevo-series-S-Pro-SE-Robot-Vacuum-Mop-18-000Pa-Suction-Multifunctional-Dock-167-Mop-Self-Cleaning-Smart-Obstacle-Avoidance-Anti-Tangle-Brus_fe73f4d2-6abe-47c3-b72f-099f6fca666e.e6a3c1a29fd80055b52bd4475624abaa.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 699.99,
-   "price": 549.99,
+   "price": 449.99,
    "priceHistory": [
     {
      "date": "2026-12-04",
@@ -9282,6 +9309,10 @@
     {
      "date": "2026-12-23",
      "price": 549.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 449.99
     }
    ],
    "source": "Walmart",
@@ -9302,7 +9333,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/UMAY-Walking-Pad-Treadmill-40-Incline-Foldable-with-Dual-Handle-Bars-350-lbs-Capacity-3HP-Quiet-Motor-6-2-MPH-Tablet-Holder_79629a0c-b1a1-447a-ae8a-88267528375c.0d60680aea411611e17ba1f43cbaf9f9.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 229.99,
-   "price": 199.99,
+   "price": 195.99,
    "priceHistory": [
     {
      "date": "2026-12-04",
@@ -9311,6 +9342,10 @@
     {
      "date": "2026-12-25",
      "price": 199.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 195.99
     }
    ],
    "source": "Walmart",
@@ -9483,7 +9518,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Deli-12V-Max-Lithium-Ion-Cordless-Impact-Drill-Driver-Set-Electric-Screwdriver-Driver-Tool-Kit-3-8-Keyless-Chuck-with-2-0Ah-Battery-Charger_4eca7329-1e80-4d56-85d9-e30b3aeac798.292b639a8cbe5f7248991baf295220be.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
    "originalPrice": 28.99,
-   "price": 15.99,
+   "price": 19.99,
    "priceHistory": [
     {
      "date": "2026-12-05",
@@ -9496,6 +9531,10 @@
     {
      "date": "2026-12-26",
      "price": 15.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 19.99
     }
    ],
    "source": "Walmart",
@@ -9540,7 +9579,7 @@
    "id": "walmart-vs-pure-seduction-body-mist",
    "imageUrl": "https://i5.walmartimages.com/seo/Victoria-s-Secret-Pure-Seduction-by-Victoria-s-Secret-Fragrance-Mist-Spray-8-4-oz_05daee2b-6c94-4aa9-9eef-af0826632be3.d13e8e4570888ebb5be3a4f3add740b5.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
-   "price": 20.79,
+   "price": 21.0,
    "priceHistory": [
     {
      "date": "2026-12-05",
@@ -9589,6 +9628,10 @@
     {
      "date": "2027-01-01",
      "price": 20.79
+    },
+    {
+     "date": "2027-01-02",
+     "price": 21.0
     }
    ],
    "source": "Walmart",
@@ -12037,7 +12080,7 @@
    "id": "walmart-bedlore-bamboo-mattress-topper-full",
    "imageUrl": "https://i5.walmartimages.com/seo/Bamboo-Mattress-Topper-Full-Size-Pillow-Top-Pad-for-Back-Pain-Relief-Thick-Soft-Mattress-Cover-with-Deep-Pockets-6-15-inch-White_c8950536-209e-4730-ba91-26c81bd647f9.7ff8b340f5d225bc1216737edda2d42a.jpeg",
    "kind": "new",
-   "price": 68.99,
+   "price": 63.99,
    "priceHistory": [
     {
      "date": "2026-12-12",
@@ -12054,6 +12097,10 @@
     {
      "date": "2026-12-31",
      "price": 68.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 63.99
     }
    ],
    "source": "Walmart",
@@ -12723,7 +12770,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/MERACH-Compact-Vibration-Plate-Exercise-Machine-Mini-Whole-Body-Shake-Platform-Exercise-Machine-with-Remote-Control_2c66716c-81c8-4543-972d-ba93eb252760.00f2c74e6b56e1d615919ca589b698d2.jpeg",
    "kind": "new",
    "originalPrice": 139.99,
-   "price": 94.99,
+   "price": 89.99,
    "priceHistory": [
     {
      "date": "2026-12-14",
@@ -12732,6 +12779,10 @@
     {
      "date": "2026-12-25",
      "price": 94.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 89.99
     }
    ],
    "source": "Walmart",
@@ -13279,11 +13330,15 @@
    "id": "walmart-pretihom-auto-rotating-curling-iron-h208",
    "imageUrl": "https://i5.walmartimages.com/seo/PretiHom-28mm-Auto-Rotating-Hair-Curling-Iron-Anti-Scald-Negative-Ion-Ceramic-Curling-Wand-H208_13a29ce4-078d-44eb-b37e-1a0ed13d95ab.feaa1be17de3c7434924c9db97f9560e.jpeg",
    "kind": "new",
-   "price": 21.99,
+   "price": 39.99,
    "priceHistory": [
     {
      "date": "2026-12-15",
      "price": 21.99
+    },
+    {
+     "date": "2027-01-02",
+     "price": 39.99
     }
    ],
    "source": "Walmart",
@@ -13727,7 +13782,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/Pawz-Road-Cat-Tree-for-Large-Cats-56-Tall-Cat-Tower-Condo-with-Scratching-Post-for-Indoor-Cats-Gray_cb72deb8-0553-4399-8257-dbc2e354fdae.d5530d4cb880626ec5490c435c59fd80.jpeg",
    "kind": "new",
    "originalPrice": 99.98,
-   "price": 49.89,
+   "price": 49.99,
    "priceHistory": [
     {
      "date": "2026-12-17",
@@ -13740,6 +13795,10 @@
     {
      "date": "2026-12-26",
      "price": 49.89
+    },
+    {
+     "date": "2027-01-02",
+     "price": 49.99
     }
    ],
    "source": "Walmart",
@@ -13760,7 +13819,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/PAWZ-Road-34-Coconut-Palm-Cat-Scratching-Post-with-Interactive-Balls-for-Indoor-Cats-Brown_24bae490-d5e3-485a-9b9f-5f359194317e.486bf05bfe4ca1ec767c447194b27211.jpeg",
    "kind": "new",
    "originalPrice": 59.99,
-   "price": 26.89,
+   "price": 26.99,
    "priceHistory": [
     {
      "date": "2026-12-17",
@@ -13773,6 +13832,10 @@
     {
      "date": "2026-12-26",
      "price": 26.89
+    },
+    {
+     "date": "2027-01-02",
+     "price": 26.99
     }
    ],
    "source": "Walmart",
@@ -13843,7 +13906,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/PAWZ-Road-Enclosed-Cat-Litter-Box-Large-with-Lid-Drawer-Type-Easy-to-Clean-Gray_c92117fa-7d5d-42a6-9d13-60db0107a166.9893c6357847eca5ab92f886831a4092.jpeg",
    "kind": "new",
    "originalPrice": 54.99,
-   "price": 24.89,
+   "price": 24.99,
    "priceHistory": [
     {
      "date": "2026-12-17",
@@ -13856,6 +13919,10 @@
     {
      "date": "2026-12-26",
      "price": 24.89
+    },
+    {
+     "date": "2027-01-02",
+     "price": 24.99
     }
    ],
    "source": "Walmart",
@@ -15100,7 +15167,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/PAWZ-Road-42-Cat-Tree-Tower-Cat-Condo-With-Large-Perch-Scratching-Posts-for-Indoor-Cats-Dark-Gray_9c1474b0-3522-47d2-ad54-ad05b73d6f4f.dc5f426119ff405ff36023bc3d903372.jpeg",
    "kind": "new",
    "originalPrice": 79.99,
-   "price": 38.89,
+   "price": 38.99,
    "priceHistory": [
     {
      "date": "2026-12-22",
@@ -15113,6 +15180,10 @@
     {
      "date": "2026-12-26",
      "price": 38.89
+    },
+    {
+     "date": "2027-01-02",
+     "price": 38.99
     }
    ],
    "source": "Walmart",
@@ -15133,7 +15204,7 @@
    "imageUrl": "https://i5.walmartimages.com/seo/PAWZ-Road-Tall-Cat-Tree-Cactus-Floor-to-Ceiling-Cat-Tower-95-108-Sisal-Scratching-Post-for-Indoor-Cats_e980af8b-dd89-4624-b6c3-ff7278fed575.9db47072be3c2638f4a3416ecfcbd6fb.jpeg",
    "kind": "new",
    "originalPrice": 79.99,
-   "price": 45.89,
+   "price": 45.99,
    "priceHistory": [
     {
      "date": "2026-12-22",
@@ -15146,6 +15217,10 @@
     {
      "date": "2026-12-26",
      "price": 45.89
+    },
+    {
+     "date": "2027-01-02",
+     "price": 45.99
     }
    ],
    "source": "Walmart",
@@ -17211,11 +17286,15 @@
    "imageUrl": "https://i5.walmartimages.com/seo/G4Free-Yoga-Pants-Women-Wide-Leg-Pants-with-Pockets-High-Waist-Stretch-Dress-Casual-Sweatpants-Petite-Regular-Tall_a0371b21-4724-4c84-827d-fb3db8282d33.132e661ec03ae4b6031306283f2d3dd1.jpeg",
    "kind": "new",
    "originalPrice": 37.0,
-   "price": 31.44,
+   "price": 31.34,
    "priceHistory": [
     {
      "date": "2026-12-27",
      "price": 31.44
+    },
+    {
+     "date": "2027-01-02",
+     "price": 31.34
     }
    ],
    "shipping": 0,
@@ -18116,9 +18195,6 @@
     }
    ],
    "source": "Target",
-   "stock": {
-    "status": "sold"
-   },
    "title": "LEGO Creator 3 in 1 Cute Hamster with a Flower 31376",
    "url": "https://www.target.com/p/lego-creator-3-in-1-cute-hamster-with-a-flower-31376/-/A-94756824"
   },
@@ -18602,7 +18678,7 @@
    "id": "walmart-cuisinart-chefs-classic-stainless-11pc",
    "imageUrl": "https://i5.walmartimages.com/seo/Cuisinart-Chef-s-Classic-Stainless-Cookware-11-Piece-Set-77-11G_40b04be2-5980-425f-bc5d-1240251afc63.04c22674b04ffd87b3677062ffc41e7d.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
    "kind": "new",
-   "price": 170.0,
+   "price": 160.0,
    "priceHistory": [
     {
      "date": "2026-12-31",
@@ -18611,6 +18687,10 @@
     {
      "date": "2027-01-01",
      "price": 170.0
+    },
+    {
+     "date": "2027-01-02",
+     "price": 160.0
     }
    ],
    "shipping": 0,
@@ -18824,31 +18904,6 @@
    "url": "https://www.walmart.com/ip/5126097179"
   },
   {
-   "brand": "Pawz Road",
-   "category": "Pets",
-   "condition": "New",
-   "dealReason": "17% under its regular Walmart price. Sold by PAWZ Road official store on Walmart, 4.4 stars (780 ratings), in stock for shipping Jan 1.",
-   "foundDate": "2027-01-01",
-   "id": "walmart-pawz-road-pet-stairs-3-step-dark-gray",
-   "imageUrl": "https://i5.walmartimages.com/seo/PAWZ-Road-Pet-Stairs-3-Step-Dog-Ramp-Ladder-with-Storage-Boxes-Folding-Ramp-for-Small-Medium-Dogs-Dark-Gray_c5bec913-687c-47a8-a005-4eabf50ccf49.28a132d5ff4b70df817cd284550809e9.jpeg",
-   "kind": "new",
-   "originalPrice": 35.99,
-   "price": 29.79,
-   "priceHistory": [
-    {
-     "date": "2027-01-01",
-     "price": 29.79
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2027-01-01",
-    "status": "in_stock"
-   },
-   "title": "PAWZ Road Pet Stairs 3-Step Dog Ramp Ladder with Storage Boxes Folding Ramp for Small Medium Dogs, Dark Gray",
-   "url": "https://www.walmart.com/ip/2059220931"
-  },
-  {
    "brand": "Conlun",
    "category": "Pets",
    "condition": "New",
@@ -18872,31 +18927,6 @@
    },
    "title": "Conlun Cat Scratcher Cardboard with Premium Scratch Textures Design, Durable, Reversible",
    "url": "https://www.walmart.com/ip/2685121892"
-  },
-  {
-   "brand": "TARARIUM",
-   "category": "Pets",
-   "condition": "New",
-   "dealReason": "10% under its regular Walmart price. Sold by TARARIUM on Walmart Marketplace, 4.5 stars (146 ratings), in stock for shipping Jan 1.",
-   "foundDate": "2027-01-01",
-   "id": "walmart-tararium-aquarium-filter-260gph",
-   "imageUrl": "https://i5.walmartimages.com/seo/TARARIUM-Aquarium-Filter-Powerful-260GPH-35-75-Gallon-Fish-Tank-Small-Pond-Fountain-Wave-Maker-Submersible-Water-Pump-Turtle-Tank-Filter-Saltwater-Fr_76c101b5-0b05-4dd5-9ab2-29d853f5800b.4bf16293e25e305337c5efc007aaa847.jpeg",
-   "kind": "new",
-   "originalPrice": 27.9,
-   "price": 25.11,
-   "priceHistory": [
-    {
-     "date": "2027-01-01",
-     "price": 25.11
-    }
-   ],
-   "source": "Walmart",
-   "stock": {
-    "checkedDate": "2027-01-01",
-    "status": "in_stock"
-   },
-   "title": "TARARIUM Powerful Aquarium Filter 260GPH for 35-75 Gallon Fish Tank Small Pond Fountain, Wave-Maker Submersible Water Pump Turtle Tank Filter for Freshwater & Saltwater",
-   "url": "https://www.walmart.com/ip/18922222617"
   },
   {
    "category": "Beauty",

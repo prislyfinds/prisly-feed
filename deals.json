@@ -480,43 +480,6 @@
    "url": "https://poshmark.com/listing/Nike-Air-force-toddler-boy-size-9-672ac23de0f2cedcbc61c42d"
   },
   {
-   "brand": "Amazon",
-   "category": "Electronics",
-   "condition": "New",
-   "dealReason": "56% under its regular Kohl's price.",
-   "foundDate": "2026-11-09",
-   "id": "kohls-fire-tv-stick-4k-select",
-   "imageUrl": "https://media.kohlsimg.com/is/image/kohls/8004942?wid=390&hei=390&op_sharpen=1",
-   "kind": "new",
-   "originalPrice": 49.99,
-   "price": 49.99,
-   "priceHistory": [
-    {
-     "date": "2026-11-09",
-     "price": 21.99
-    },
-    {
-     "date": "2026-11-11",
-     "price": 49.99
-    },
-    {
-     "date": "2026-11-17",
-     "price": 17.99
-    },
-    {
-     "date": "2026-12-15",
-     "price": 49.99
-    }
-   ],
-   "source": "Kohl's",
-   "stock": {
-    "checkedDate": "2026-12-23",
-    "status": "sold"
-   },
-   "title": "Amazon Fire TV Stick 4K Select with AI-Powered Search & Live TV",
-   "url": "https://www.kohls.com/product/prd-8004942/amazon-fire-tv-stick-4k-select-with-ai-powered-search-live-tv.jsp"
-  },
-  {
    "brand": "Blink",
    "category": "Electronics",
    "condition": "New",
@@ -19096,7 +19059,203 @@
    },
    "title": "goPure Firming Face & Neck Serum - 1 fl oz",
    "url": "https://www.target.com/p/gopure-skin-tightening-and-firming-face-38-neck-serum-night-and-day-cream-travel-size-1-fl-oz/-/A-1011191464"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "Prisly Tools (Electrical): breaker finder with GFCI outlet tester and NCV detection up to 1000V, the viral panel-labeling tool. Live Walmart page verified Jan 2, 2027: $28.48, was $34.99, in stock for shipping arriving by Tue, Jan 5, sold by NOYAFA Factory Store (4.53 stars, 156 seller ratings), 4.4 stars. Photo viewed (red NOYAFA NF-827 finder and GFCI tester). Safety: NCV and breaker finders do not prove a circuit is dead; verify with a rated tester and leave panel work to a licensed electrician.",
+   "foundDate": "2027-01-02",
+   "id": "walmart-noyafa-nf827-circuit-breaker-finder",
+   "imageUrl": "https://i5.walmartimages.com/seo/NOYAFA-NF-827-Circuit-Breaker-Finder-with-GFCI-Outlet-Tester-and-NCV-Detection-up-to-1000V_ba04b570-bb94-4c33-beae-f952553f7679.af24a4f3f1f2e46181e53b957c01ce77.jpeg",
+   "kind": "new",
+   "originalPrice": 34.99,
+   "price": 28.48,
+   "priceHistory": [
+    {
+     "date": "2027-01-02",
+     "price": 28.48
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2027-01-02",
+    "status": "in_stock"
+   },
+   "title": "NOYAFA NF-827 Circuit Breaker Finder with GFCI Outlet Tester and NCV Detection up to 1000V",
+   "url": "https://www.walmart.com/ip/8577403330"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "Prisly Tools (Electrical): Klein Tools MM400 auto-ranging 600V digital multimeter. Live Walmart page verified Jan 2, 2027: $52.99, was $67.80, in stock with free shipping arriving by Sat, Jan 9, sold by The TOOL GUY (4.66 stars, 640 seller ratings); Home Depot lists the MM400 at $64.98, so the was price checks out. Photo viewed (orange Klein MM400 meter). Safety: use within its 600V rating and category, inspect leads before use, and leave live panel work to a licensed electrician.",
+   "foundDate": "2027-01-02",
+   "id": "walmart-klein-tools-mm400-multimeter",
+   "imageUrl": "https://i5.walmartimages.com/seo/Klein-Tools-409-MM400-Auto-Ranging-Multimeter_82c3acbe-985e-4a88-8f03-593f6beb8846.daea739d7cef56c721107ad0d82f4f28.jpeg",
+   "kind": "new",
+   "originalPrice": 67.8,
+   "price": 52.99,
+   "priceHistory": [
+    {
+     "date": "2027-01-02",
+     "price": 52.99
+    }
+   ],
+   "shipping": 0,
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2027-01-02",
+    "status": "in_stock"
+   },
+   "title": "Klein Tools MM400 Digital Multimeter, Auto-Ranging, 600V",
+   "url": "https://www.walmart.com/ip/50749322"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "Prisly Tools (Hand Tools): Zircon StudSensor Basic electronic stud finder. Live Walmart page verified Jan 2, 2027: $10.99, was $12.99, in stock for shipping arriving by Mon, Jan 4, sold by ZirconCorporation and fulfilled by Walmart (4.71 stars, 85 seller ratings), 4.25 stars. Photo viewed (black Zircon StudSensor). Safety: a stud finder does not rule out wires or pipes in the wall; scan carefully and shut off power before drilling near outlets.",
+   "foundDate": "2027-01-02",
+   "id": "walmart-zircon-studsensor-basic-stud-finder",
+   "imageUrl": "https://i5.walmartimages.com/seo/Zircon-StudSensor-Basic-Electronic-Stud-Finder_e2f80b94-67df-4479-b76f-a72cd465a40b.8a3444b340128162a43428c626ae9e84.jpeg",
+   "kind": "new",
+   "originalPrice": 12.99,
+   "price": 10.99,
+   "priceHistory": [
+    {
+     "date": "2027-01-02",
+     "price": 10.99
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2027-01-02",
+    "status": "in_stock"
+   },
+   "title": "Zircon StudSensor\u2122 Basic Electronic Stud Finder Tool Scanner Detector for Walls",
+   "url": "https://www.walmart.com/ip/18931257314"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "Prisly Tools (Pressure Washing): Greenworks 15-inch surface cleaner attachment with extension, model 5210902. Live Walmart page verified Jan 2, 2027: $38.99, was $44.99, in stock with free shipping arriving by Tue, Jan 12, sold by Greenworks Tools (4.59 stars, 1,825 seller ratings), 4.3 stars. Photo viewed (black and green Greenworks surface cleaner with wand). Safety: match the attachment to your washer's PSI and GPM ratings, wear eye protection and closed shoes, and never point the wand at people or pets.",
+   "foundDate": "2027-01-02",
+   "id": "walmart-greenworks-15in-surface-cleaner-5210902",
+   "imageUrl": "https://i5.walmartimages.com/seo/GreenWorks-5210902-15-Extension-Included-Surface-Cleaner-Green_9b5e2981-4ebe-4163-888a-39d7f7a4ccd0.e899bb52f9966faa62bed51e419d2137.jpeg",
+   "kind": "new",
+   "originalPrice": 44.99,
+   "price": 38.99,
+   "priceHistory": [
+    {
+     "date": "2027-01-02",
+     "price": 38.99
+    }
+   ],
+   "shipping": 0,
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2027-01-02",
+    "status": "in_stock"
+   },
+   "title": "Greenworks 5210902 15\" Extension Included Surface Cleaner, Green",
+   "url": "https://www.walmart.com/ip/5290533202"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "Prisly Tools (Automotive): BN-LINK battery-powered fuel transfer pump, 2.4 GPM with extra-long hose, for cars, RVs, generators and mowers. Live Walmart page verified Jan 2, 2027: $20.99, was $34.99, tagged Clearance, in stock for shipping arriving by Mon, Jan 4, sold by BN-LINK and fulfilled by Walmart (4.59 stars, 11,802 seller ratings), 4.75 stars. Photo viewed (orange and black pump with clear hose). Safety: transfer fuel outdoors away from ignition sources, ground containers, and never leave a running pump unattended.",
+   "foundDate": "2027-01-02",
+   "id": "walmart-bn-link-fuel-transfer-pump-2-4gpm",
+   "imageUrl": "https://i5.walmartimages.com/seo/Portable-Fuel-Transfer-Pump-for-Cars-RVs_5c6291f7-71af-47ea-a4a1-19f08815a7a7.b3a8c953e07f2c3c9a9adebef491a612.jpeg",
+   "kind": "new",
+   "originalPrice": 34.99,
+   "price": 20.99,
+   "priceHistory": [
+    {
+     "date": "2027-01-02",
+     "price": 20.99
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2027-01-02",
+    "status": "in_stock"
+   },
+   "title": "BN-LINK Fuel Transfer Pump Battery Powered, Cordless Fuel Pump with 2.4 GPM Flow & Extra Long Hose Hose, Multi-Use Gas Pump for Cars, RVs, Generators & Lawn Mowers",
+   "url": "https://www.walmart.com/ip/21055104600"
+  },
+  {
+   "category": "Tools",
+   "condition": "New",
+   "dealReason": "Prisly Tools (Jobsite/PPE gear): ToughBuilt Technician 6-pocket pouch, Large, clip-on tool storage. Live Walmart page verified Jan 2, 2027: $27.99, was $31.99, in stock with free shipping arriving by Mon, Jan 11, sold by 19th Hole Deals (4.53 stars, 70 seller ratings), 5.0 stars. Photo viewed (black and orange ToughBuilt pouch with clip). Safety: keep sharp tools sheathed in the pouch and do not overload it past a comfortable belt weight.",
+   "foundDate": "2027-01-02",
+   "id": "walmart-toughbuilt-technician-6-pocket-pouch-large",
+   "imageUrl": "https://i5.walmartimages.com/seo/TOUGHBUILT-Technician-6-Pocket-Pouch-Large_f50c43dc-019c-4f4f-88f9-47fb72ef465e_1.36ee5ade502b90fb82f6e60e2c36b9f5.jpeg",
+   "kind": "new",
+   "originalPrice": 31.99,
+   "price": 27.99,
+   "priceHistory": [
+    {
+     "date": "2027-01-02",
+     "price": 27.99
+    }
+   ],
+   "shipping": 0,
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2027-01-02",
+    "status": "in_stock"
+   },
+   "title": "TOUGHBUILT Technician 6-Pocket Pouch - Large",
+   "url": "https://www.walmart.com/ip/173829084"
+  },
+  {
+   "brand": "LEGO",
+   "category": "Toys",
+   "condition": "New",
+   "dealReason": "LEGO Creator 3 in 1 Magical Unicorn 31140, 145 pieces, ages 7+, builds a unicorn, seahorse or peacock. Live Walmart page verified Jan 2, 2027: $9.97, was $18.99, in stock, sold and shipped by Walmart.com, 4.7 stars. Photo viewed (white unicorn build with rainbow mane and box).",
+   "foundDate": "2027-01-02",
+   "id": "walmart-lego-creator-magical-unicorn-31140",
+   "imageUrl": "https://i5.walmartimages.com/seo/LEGO-Creator-3-1-Magical-Unicorn-Building-Toy-Set-3-Building-Options-Unicorn-Seahorse-Peacock-Learning-Toy-Kids-Girls-Boys-Ages-7-Easter-Basket-Stuff_d7baf25a-c929-430d-ba1e-9b6abebefd9b.a62fb427b72cf828ae145f1fe3f5174d.jpeg",
+   "kind": "new",
+   "originalPrice": 18.99,
+   "price": 9.97,
+   "priceHistory": [
+    {
+     "date": "2027-01-02",
+     "price": 9.97
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2027-01-02",
+    "status": "in_stock"
+   },
+   "title": "LEGO Creator 3 in 1 Magical Unicorn 31140 Building Toy Set, 145 Pieces, Ages 7+",
+   "url": "https://www.walmart.com/ip/1177728319"
+  },
+  {
+   "category": "Gaming",
+   "condition": "New",
+   "dealReason": "Disney Dreamlight Valley Cozy Edition for Nintendo Switch, physical copy. Live Walmart page verified Jan 2, 2027: $29.97, was $39.00, in stock, sold and shipped by Walmart.com, 4.5 stars. Photo viewed (Switch game case).",
+   "foundDate": "2027-01-02",
+   "id": "walmart-disney-dreamlight-valley-cozy-edition-switch",
+   "imageUrl": "https://i5.walmartimages.com/seo/Disney-Dreamlight-Valley-Cozy-Edition-CIB-Nintendo-Switch_99699d18-260d-4bc3-992a-af527a190f6c.246f51e2f2ffb097216a968dd880eb84.png",
+   "kind": "new",
+   "originalPrice": 39.0,
+   "price": 29.97,
+   "priceHistory": [
+    {
+     "date": "2027-01-02",
+     "price": 29.97
+    }
+   ],
+   "source": "Walmart",
+   "stock": {
+    "checkedDate": "2027-01-02",
+    "status": "in_stock"
+   },
+   "title": "Disney Dreamlight Valley Cozy Edition CIB, Nintendo Switch",
+   "url": "https://www.walmart.com/ip/5000026198"
   }
  ],
- "gatheredOn": "2027-01-01"
+ "gatheredOn": "2027-01-02"
 }
